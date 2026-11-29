@@ -1,5 +1,48 @@
 [
  {
+  "id": "55645470c8",
+  "datum": "2026-11-29",
+  "tijd": "01:06",
+  "nieuw": true,
+  "titel": "Dieven verstoppen voor 10.000 euro aan gestolen boodschappen in vakantiehuisje",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "stal",
+   "supermarkt",
+   "vakantiepark"
+  ],
+  "samenvatting": "Twee mannen zijn aangehouden nadat zij voor 10.000 euro aan boodschappen hadden gestolen uit meerdere supermarkten. De dieven stalden de tassen vol met verpakkingen Grana Padano, chocoladerepen en nootjes in een huisje op een vakantiepark in de gemeente Loon op Zand. Woensdag werden tijdens werkzaamheden in het vakanti",
+  "link": "https://nos.nl/l/2641472"
+ },
+ {
+  "id": "527de8561b",
+  "datum": "2026-11-28",
+  "tijd": "19:17",
+  "nieuw": true,
+  "titel": "Dieven stelen 10.000 euro aan boodschappen en slaan het op in Loon op Zand",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "stal",
+   "supermarkt"
+  ],
+  "samenvatting": "Twee mannen zijn woensdag opgepakt voor het stelen van 10.000 euro aan chocoladerepen, kaas en nootjes. De mannen sloegen hun slag in supermarkten en stalden de gestolen boodschappen in een vakantiehuisje in Loon op Zand. De mannen huurden het vakantiehuisje. Tijdens werkzaamheden in het huisje , waarbij de mannen zelf",
+  "link": "https://www.omroepbrabant.nl/nieuws/6036628/dieven-stelen-10000-euro-aan-boodschappen-en-slaan-het-op-in-loon-op-zand"
+ },
+ {
   "id": "7a24d0d9c2",
   "datum": "2026-11-28",
   "tijd": "18:35",
@@ -10,14 +53,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Criminele samenwerkingsverbanden",
-   "Jeugd & jonge aanwas",
-   "Vastgoed & huisvesting"
+   "Criminele samenwerkingsverbanden"
   ],
   "tags": [
-   "jongeren",
-   "leider",
-   "woning"
+   "leider"
   ],
   "samenvatting": "Yesilgöz erkent fouten op VVD-congres Op het VVD-congres in Den Bosch stak VVD-leider Dilan Yesilgöz de hand in eigen boezem: met haar scherpe en harde stijl zou ze zaken te hard hebben aangepakt. Op het congres werd onder andere gestemd over drie moties om de partijkoers te herijken. In de studio schuift aan: politiek",
   "link": "https://nos.nl/l/2641423"
@@ -134,11 +173,9 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Vastgoed & huisvesting",
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "pand",
    "vuurwerk"
   ],
   "samenvatting": "De politie heeft gisteravond een inval gedaan in een bar in Maarssen, nadat er tips waren binnengekomen over drugshandel en illegale gokpraktijken. Bij de inval is een 54-jarige Utrechter aangehouden. In de stad Utrecht is een grote partij illegaal vuurwerk gevonden, de politie vermoedt dat er een verband is. De aangeh",
@@ -223,31 +260,10 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6036579/fietser-zwaargewond-na-botsing-in-tilburg-autobestuurder-aangehouden"
  },
  {
-  "id": "b524ca2215",
-  "datum": "2026-11-28",
-  "tijd": "05:30",
-  "nieuw": true,
-  "titel": "Opnieuw brand in wijk Heuvel in Breda: ondergrondse container in brand",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Cocaine, haven & logistiek",
-   "Milieucriminaliteit & afval"
-  ],
-  "tags": [
-   "container",
-   "grond"
-  ],
-  "samenvatting": "De brandweer heeft in de nacht van vrijdag op zaterdag opnieuw moeten uitrukken voor een brand in de Bredase wijk Heuvel. Aan de Maarten de Vriesstraat stond een ondergrondse container in brand. Het is al het zoveelste brandje in de wijk, die al maanden wordt geteisterd door branden. Het vuur was snel onder controle. D",
-  "link": "https://www.omroepbrabant.nl/nieuws/6036575/opnieuw-brand-in-wijk-heuvel-in-breda-ondergrondse-container-in-brand"
- },
- {
   "id": "9569fac0da",
   "datum": "2026-11-28",
   "tijd": "04:56",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Nieuwe stap voor waterstofnetwerk: aanleg in Overijssel vanaf 2027 gepland",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -268,7 +284,7 @@
   "id": "ceb405103b",
   "datum": "2026-11-28",
   "tijd": "02:43",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Blussen bij broeiende silo in Drachten heeft effect: temperatuur daalt",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -289,7 +305,7 @@
   "id": "7be3a07d9e",
   "datum": "2026-11-28",
   "tijd": "02:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Terwijl hij mogelijk een miljoenenerfenis misloopt, zwijgt verdachte Clen V. in alle toonaarden over de dood van zijn vrouw Leonie - Het Parool",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -308,7 +324,7 @@
   "id": "c918438b49",
   "datum": "2026-11-28",
   "tijd": "02:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Als Clen V. wordt veroordeeld voor de moord op zijn vrouw Leonie, verliest hij behalve zijn vrijheid ook het recht op haar vermogen - Het Parool",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -327,7 +343,7 @@
   "id": "0e66f42876",
   "datum": "2026-11-27",
   "tijd": "21:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - Jeugdhulporganisatie IMD onder vuur, Almere wil samenwerking stoppen",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -351,7 +367,7 @@
   "id": "e9c449b970",
   "datum": "2026-11-27",
   "tijd": "19:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gelderse jongeren over politiek: 'Wij voelen ons niet gehoord'",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -373,7 +389,7 @@
   "id": "359e0925ef",
   "datum": "2026-11-27",
   "tijd": "19:50",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Explosiegevaar door al dagen woedende silobrand in Drachten, bedrijf ontruimd",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -645,25 +661,6 @@
   ],
   "samenvatting": "Een bestuurder van een fatbike is donderdag op de vlucht geslagen voor handhavers in Helmond nadat hij een stopteken kreeg. Tijdens zijn vlucht liet hij de opgevoerde fiets achter en klom hij over een hek. Daarbij raakte hij gewond aan zijn hand. Uiteindelijk wisten de handhavers hem aan te houden. De fatbiker kreeg ee",
   "link": "https://www.omroepbrabant.nl/nieuws/6036550/bestuurder-opgevoerde-fatbike-vlucht-voor-handhaving-in-helmond"
- },
- {
-  "id": "fd3ec316e5",
-  "datum": "2026-11-27",
-  "tijd": "15:16",
-  "nieuw": false,
-  "titel": "Meer ruimte voor dronevliegers, regels rond vijf luchthavens versoepeld",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Cocaine, haven & logistiek"
-  ],
-  "tags": [
-   "haven"
-  ],
-  "samenvatting": "Hobbyisten en professionele dronevliegers mogen sinds gisteren op veel meer plekken in Nederland hun drone de lucht in sturen. Dat komt door een versoepeling van de regels voor het vliegen rond vijf niet-militaire luchthavens. Door de invoering van de nieuwe regels mogen dronevliegers nu in grote delen van Amsterdam, R",
-  "link": "https://nos.nl/l/2641257"
  },
  {
   "id": "f698032540",
