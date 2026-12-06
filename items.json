@@ -1,5 +1,67 @@
 [
  {
+  "id": "933091059c",
+  "datum": "2026-12-06",
+  "tijd": "23:37",
+  "nieuw": true,
+  "titel": "Lelystad - Steekincident in woning Grietenij Lelystad, politie houdt verdachte aan",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Bij een steekpartij in een flatwoning aan de Grietenij in Lelystad is zondag een verdachte aangehouden. Of er ook mensen gewond zijn geraakt, is niet duidelijk. Wel waren twee ambulances opgeroepen voor medische hulpverlening. Het incident werd om 21.45 uur gemeld. Snel na de melding wisten agenten iemand in of bij de ",
+  "link": "https://www.omroepflevoland.nl/nieuws/534280/steekincident-in-woning-grietenij-lelystad-politie-houdt-verdachte-aan"
+ },
+ {
+  "id": "e2675d1f57",
+  "datum": "2026-12-06",
+  "tijd": "19:34",
+  "nieuw": true,
+  "titel": "Automobilist gebruikt lachgas achter het stuur op de snelweg",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder"
+  ],
+  "samenvatting": "Een automobilist met een auto vol lachgas is zondag aangehouden op de Rijksweg A67 bij Veldhoven. De man gebruikte zelf ook lachgas terwijl hij achter het stuur zat. Een oplettende bestuurder zag de man verdovende middelen gebruiken en belde de politie. Die ging erop af en gaf de bestuurder een stopteken toen ze hem za",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037609/automobilist-gebruikt-lachgas-achter-het-stuur-op-de-snelweg"
+ },
+ {
+  "id": "b67ef49585",
+  "datum": "2026-12-06",
+  "tijd": "17:38",
+  "nieuw": true,
+  "titel": "Vast in het buitenland en tandartspraktijk dicht: dit gebeurde deze week",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Jeugd & jonge aanwas",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "erf",
+   "school",
+   "stal",
+   "woning"
+  ],
+  "samenvatting": "Een 14-jarige leerling zit al een jaar thuis na een conflict met haar school en tandarts Bas E. heeft zijn praktijk gesloten na de Zembla-uitzending over neonazi's. Er gebeurde deze week weer een hoop in Brabant. Dit zijn de vijf verhalen die je gelezen moet hebben. Het gerechtshof vindt dat het Norbertuscollege een 14",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037602/vast-in-het-buitenland-en-tandartspraktijk-dicht-dit-gebeurde-deze-week"
+ },
+ {
   "id": "48056df208",
   "datum": "2026-12-06",
   "tijd": "16:00",
@@ -44,7 +106,7 @@
    "explosie",
    "woning"
   ],
-  "samenvatting": "Bewoners van het Jozef Israëlplantsoen in Drunen zijn flink geschrokken van wat er zaterdagnacht in hun straat gebeurd is: een auto stond en brand en er werden explosieven gevonden bij een woning. Dit huis werd eerder dit jaar al werd beschoten en ontplofte een brandbom. \"Mijn dochter voelt zich heel onveilig\", zegt bu",
+  "samenvatting": "Bewoners van het Jozef Israëlplantsoen in Drunen zijn flink geschrokken van wat er zaterdagnacht in hun straat gebeurd is: een auto stond in brand en er werden explosieven gevonden bij een woning. Dit huis werd eerder dit jaar al beschoten en er ontplofte een brandbom. \"Mijn dochter voelt zich heel onveilig\", zegt buur",
   "link": "https://www.omroepbrabant.nl/nieuws/6037591/buren-gefrustreerd-na-autobrand-en-explosieven-drunen-al-een-jaar-bezig"
  },
  {
@@ -213,21 +275,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Buitengebied & recreatie",
-   "Cocaine, haven & logistiek",
-   "Criminele samenwerkingsverbanden",
-   "Drugsproductie & labs",
-   "Geweld, liquidaties & bedreiging",
-   "Goudhandel & edelmetalen",
-   "Wapens, explosieven & vuurwerk"
+   "Geweld, liquidaties & bedreiging"
   ],
   "tags": [
-   "geweld",
-   "goud",
-   "haven",
-   "leider",
-   "loods",
-   "moord"
+   "geweld"
   ],
   "samenvatting": "Meer dan veertig verdachten zijn inmiddels aangehouden voor betrokkenheid bij het geweld in Overasselt, afgelopen najaar. Nog steeds worden er mensen gezocht , bleek afgelopen week. Dinsdag start de rechtszaak tegen de groep die het huis van drugscrimineel Jan G. belaagde, daar een beveiliger doodschoot en het vuur ope",
   "link": "https://nos.nl/l/2642532"
@@ -255,7 +306,7 @@
   "id": "1d22d4aa63",
   "datum": "2026-12-06",
   "tijd": "09:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Wie zijn de mannen die op de stoep stonden bij Jan G.?",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -274,7 +325,7 @@
   "id": "5a44de8807",
   "datum": "2026-12-06",
   "tijd": "07:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Wat voor paddenstoel is er de tuin van Marja gaan groeien?",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -298,7 +349,7 @@
   "id": "5e80cbba93",
   "datum": "2026-12-06",
   "tijd": "07:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Illegale rave onder A59: gewonde naar ziekenhuis, man en vrouw aangehouden",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -317,7 +368,7 @@
   "id": "39d8eeee86",
   "datum": "2026-12-06",
   "tijd": "06:52",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Twee personen overleden na botsing tegen boom in Diffelen",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -336,7 +387,7 @@
   "id": "6b83964753",
   "datum": "2026-12-06",
   "tijd": "06:39",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Lange dagen, weinig hulp en taalprobleem: dit is waarom arbeidsmigranten vastlopen",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -357,7 +408,7 @@
   "id": "b2f5dc95b3",
   "datum": "2026-12-06",
   "tijd": "06:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Straat loopt onder water na leidingbreuk | Man (30) opgepakt voor vuurwapenbezit",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -376,7 +427,7 @@
   "id": "76f686018f",
   "datum": "2026-12-06",
   "tijd": "06:05",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Van legendarische discotheek naar nieuwe woonplek: de Bierton krijgt een tweede leven",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -395,7 +446,7 @@
   "id": "1406267dd5",
   "datum": "2026-12-06",
   "tijd": "05:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "'Dikke teef': Waarom seksisme in de politiek ons allemaal aangaat",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -414,7 +465,7 @@
   "id": "420f0ed534",
   "datum": "2026-12-06",
   "tijd": "05:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "'Ze hadden zeker een vrouw nodig': seksisme in de politiek raakt iedereen",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -433,7 +484,7 @@
   "id": "3f39f17cb8",
   "datum": "2026-12-06",
   "tijd": "04:39",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "'Dit is beschermde natuur hè?' Organisaties naar rechter vanwege Defensie-brand",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -563,25 +614,6 @@
   ],
   "samenvatting": "Bij station Utrecht Centraal zijn vanavond veel politieagenten ingezet na meerdere meldingen over een man die mensen in een trein zou hebben bedreigd met een wapen. Eén man is aangehouden. Er zijn veel agenten met beschermende vesten op het station aanwezig, meldt de politie. Er wordt onderzocht wat er is gebeurd. Over",
   "link": "https://nos.nl/l/2642446"
- },
- {
-  "id": "0ad341102a",
-  "datum": "2026-12-05",
-  "tijd": "16:42",
-  "nieuw": false,
-  "titel": "Klanten overmeesteren overvaller met mes bij tankstation Oss: 'Heldhaftig'",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "wapen"
-  ],
-  "samenvatting": "Een gewapende man heeft zaterdagmiddag geprobeerd om een tankstation in Oss te overvallen. De overvaller bedreigde een medewerker met twee messen en kreeg geld mee, maar klanten wisten de man vervolgens te overmeesteren. \"Heel fijn dat zij zo heldhaftig zijn geweest\", reageert regiomanager Sander van de Ven. De overval",
-  "link": "https://www.omroepbrabant.nl/nieuws/6037551/klanten-overmeesteren-overvaller-met-mes-bij-tankstation-oss-heldhaftig"
  },
  {
   "id": "6ccd0dee66",
@@ -2552,6 +2584,25 @@
   ],
   "samenvatting": "Duo veroordeeld voor handel in synthetische drugs: “Ze verkochten aan heel jonge mensen” HLN",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLUFENUJPQmx4MmpEWnJWZlg0R0ppcF94bkx4N3NJZXUtVFN1Rm9XcnN5bEltdXdjWmx4WS1ZOTVORktVUXVWN21rT1pkMl9xMGFHTmFpM0M2djBsVVlHOXVLVFBSNk1Famd5QWlNYjVKeVI4c0FOb1plWEhuOV9VYkoweGw3NE1DdjNROG40Y25SNzFLTWRXeGVLU1pmdm5LTlF0ejlQYzF0cmJRaTdvR3I1UEI2QThMYnFHQzNYY3lZM2s?oc=5"
+ },
+ {
+  "id": "aed04ce00b",
+  "datum": "2026-12-03",
+  "tijd": "10:37",
+  "nieuw": false,
+  "titel": "Getuige vertrouwt het niet: politie ontdekt drugslab en houdt meerdere verdachten aan",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "drugslab"
+  ],
+  "samenvatting": "Getuige vertrouwt het niet: politie ontdekt drugslab en houdt meerdere verdachten aan Omroep Gelderland",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzdrQVMxY1R3RlJqMVd3WUlzdEVxcDZOUnNxWmZncXdBWmp5ZVYtVUIybTFRSGFHZjlZRzNtdzRHMW1OZ01NSTh5Q0Iyd0ZDMUIwc2VxeWRnTkpYdG9MMXNMajhEcDhXbm8xQlc3aGZGMzFDZnNaa2hmMGFUUkUzbWlHNUJ1NFhWemJJTUJ4Z2ZOc2pmLXQwUTFEUENtTi1MenRMRjFMWXM5S1g0QXNBcW1OWjU4UXpmSlE?oc=5"
  },
  {
   "id": "98b0af941e",
@@ -4811,6 +4862,25 @@
   ],
   "samenvatting": "De politie doet onderzoek in de omgeving van basisschool De Wendakker in Zwolle. In het gebouw brak vanavond brand uit. Mogelijk was vuurwerk de oorzaak.",
   "link": "https://www.oost.nl/nieuws/3725188/brand-in-basisschool-in-zwolle-mogelijk-is-vuurwerk-de-oorzaak"
+ },
+ {
+  "id": "839ae0041e",
+  "datum": "2026-11-30",
+  "tijd": "18:35",
+  "nieuw": false,
+  "titel": "OM eist celstraf tegen moeder en zus van 'Bolle' Jos om witwassen",
+  "bron": "ZeelandNet, startpagina van Zeeland",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "OM eist celstraf tegen moeder en zus van 'Bolle' Jos om witwassen ZeelandNet, startpagina van Zeeland",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQtYUVWRWppOEVCeUxUZ1BhWWpVa3Q5endBSWZoZTlWVzNHYWpUZmlRUE1lcHNPR0hwQmNLZnFyUUx0N2Yzd3Z0UHYxcUtyT3RPTUE0Y0gxbWFwQTNDaFZzbEo2cWFWeGpCdk5vVWNjX1JrX3JxQThKbWJnSXdiZFNyVlJOWTlobU1SWmxrLVhEV2prSWhOd3pxOXg?oc=5"
  },
  {
   "id": "cb977dd712",
@@ -31986,6 +32056,27 @@
   ],
   "samenvatting": "Dertig jaar cel voor succesvolle vastgoedbroers na veroordeling wegens mensenhandel en verkrachting Brabants Dagblad",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXdLazZtNXVZNzI5MmhBNTAwRlFkOEZ2ckZnU0dlS0dqdmstb052WjVIOTlzc2JWelhtQjFvYzJCbUVuR2phMzRzdmxlZFRZb3JpS0lCS3dxNHl3NEhvSHZaQ3Z6SlRJOENWSERQSXlVc1VuZWQ4dmdGd0ZPNmFmYzV6bVZlZFB2WFYyUjJBVDdvckVSSU5RQ0ljaFNrN0ZBV2x5Z2RKZU5IOWd1dUY1R1BaTmZ6NDUwV0ZCd3B6WFZ2SXVtVFZORlRkUHgwcVdvNTNiUg?oc=5"
+ },
+ {
+  "id": "d8169beae0",
+  "datum": "2026-10-27",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Ondernemersbijeenkomst over ondermijning: experts delen voorbeelden en tips om criminele activiteiten te herkennen",
+  "bron": "westfrieslandinbedrijf.nl",
+  "verzameld_via": "Nieuws — Beleid, wetgeving & toezicht",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Ondernemers & weerbaarheid"
+  ],
+  "tags": [
+   "ondermijning",
+   "ondernemers"
+  ],
+  "samenvatting": "Ondernemersbijeenkomst over ondermijning: experts delen voorbeelden en tips om criminele activiteiten te herkennen westfrieslandinbedrijf.nl",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcGluaHN0WURkMk54dWE3UUJqNFp5TXhnUVNzVVMtbmdwc2RvVWFobGlsTnJaWW80Wm5vRl92aXZFZFFISHdRaEpQQ2JpamtJWUZSUmJEYnh5UTZyLV91aV9ITGNsZHg4Y3BuaFY0RnNSNDFZcHlSWDR3OFFLYk9fenN0bjVxQU00Ul9ESVRjRURna1V0c2h0V0FmTmFVNkVDaGxJMU5PS1FsRml5dkZVT3ZlWnNnWWQ4SDd5RS1UUlhseENKV0F1QlBoNGE5bHlnQVdkLWhDNDhNVlQxTjVrYzB6V0tRZHZmQkhqQUJyeFVVSmUyYXdfX1lfcWhQc1RXZmhVbFBmbDFEZw?oc=5"
  },
  {
   "id": "2af8b3c686",
