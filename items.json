@@ -1,5 +1,87 @@
 [
  {
+  "id": "28dd306c9e",
+  "datum": "2026-12-05",
+  "tijd": "22:01",
+  "nieuw": true,
+  "titel": "Fietser gewond bij aanrijding met auto in Breda",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder"
+  ],
+  "samenvatting": "Bij een ongeluk op de Tramsingel in Breda is zaterdagavond een fietser gewond geraakt. Een auto botste op de fietser. Het ongeluk gebeurde rond tien uur 's avonds. De bestuurder van de auto kwam met de schrik vrij. Een rijbaan werd gedeeltelijk afgesloten om de hulpdiensten de ruimte te geven. Wie er geen voorrang heef",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037567/fietser-gewond-bij-aanrijding-met-auto-in-breda"
+ },
+ {
+  "id": "f4deabb6ab",
+  "datum": "2026-12-05",
+  "tijd": "20:55",
+  "nieuw": true,
+  "titel": "Bestuurder aangehouden • woning flink beschadigd",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "bestuurder",
+   "woning"
+  ],
+  "samenvatting": "Het actuele 112-nieuws uit Gelderland van deze dag bundelen we in een liveblog. Je leest en ziet hier een overzicht van ongelukken, branden, vermissingen en misdrijven in onze provincie.",
+  "link": "https://www.gld.nl/nieuws/8555037/bestuurder-aangehouden-woning-flink-beschadigd"
+ },
+ {
+  "id": "a03af91d5e",
+  "datum": "2026-12-05",
+  "tijd": "20:52",
+  "nieuw": true,
+  "titel": "Man gewond bij steekpartij in Moerdijk, vrouw aangehouden",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "arbeidsmigranten"
+  ],
+  "samenvatting": "Bij een woonlocatie voor arbeidsmigranten aan de Blokdijk in Moerdijk is zaterdagavond een man neergestoken. De melding van de steekpartij kwam rond half negen bij de politie binnen. De politie trof de man gewond aan, maar hij wilde volgens een woordvoerder niet mee naar het ziekenhuis. Er is een vrouw aangehouden. Wat",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037565/man-gewond-bij-steekpartij-in-moerdijk-vrouw-aangehouden"
+ },
+ {
+  "id": "1821e3fddb",
+  "datum": "2026-12-05",
+  "tijd": "19:57",
+  "nieuw": true,
+  "titel": "Vakantiedrama en een afgevallen Mister Bavaria: dit gebeurde zaterdag",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Goudhandel & edelmetalen",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "diamant",
+   "gemeenteraad",
+   "pand"
+  ],
+  "samenvatting": "Een huis van een Brabantse zeeheld dat te koop staat, gemeenteraadsleden die nog steeds met seksisme te maken krijgen en een vakantie die helemaal mis is gelopen. Deze vijf verhalen moet je deze zaterdag gelezen hebben. Peter van Rijswijck (66) uit Overloon kreeg begin november op Gran Canaria een herseninfarct. Hij ma",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037563/vakantiedrama-en-een-afgevallen-mister-bavaria-dit-gebeurde-zaterdag"
+ },
+ {
   "id": "843252931c",
   "datum": "2026-12-05",
   "tijd": "18:47",
@@ -19,11 +101,11 @@
   "link": "https://nos.nl/l/2642446"
  },
  {
-  "id": "2669c9c57b",
+  "id": "0ad341102a",
   "datum": "2026-12-05",
   "tijd": "16:42",
   "nieuw": true,
-  "titel": "Klanten overmeesteren gewapende bij tankstation in Oss: 'Heel heldhaftig'",
+  "titel": "Klanten overmeesteren overvaller met mes bij tankstation Oss: 'Heldhaftig'",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
   "soort": "Nieuwsbericht",
@@ -35,7 +117,7 @@
    "wapen"
   ],
   "samenvatting": "Een gewapende man heeft zaterdagmiddag geprobeerd om een tankstation in Oss te overvallen. De overvaller bedreigde een medewerker met twee messen en kreeg geld mee, maar klanten wisten de man vervolgens te overmeesteren. \"Heel fijn dat zij zo heldhaftig zijn geweest\", reageert regiomanager Sander van de Ven.\" De overva",
-  "link": "https://www.omroepbrabant.nl/nieuws/6037551/klanten-overmeesteren-gewapende-bij-tankstation-in-oss-heel-heldhaftig"
+  "link": "https://www.omroepbrabant.nl/nieuws/6037551/klanten-overmeesteren-overvaller-met-mes-bij-tankstation-oss-heldhaftig"
  },
  {
   "id": "6ccd0dee66",
@@ -77,13 +159,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Criminele samenwerkingsverbanden",
-   "Milieucriminaliteit & afval"
+   "Criminele samenwerkingsverbanden"
   ],
   "tags": [
-   "bende",
-   "grond",
-   "stort"
+   "bende"
   ],
   "samenvatting": "De waterproblemen die bewoners van de Kreekvelden in Almere Oosterwold hebben ervaren, zijn grotendeels achter de rug. De kruipruimte nu is droog. In januari nog stond het water bij veel mensen nog tot aan het luik en de tuin was een blubberbende. Eerder dit jaar liet Fred Emons weten: \"Je mag best weten: we hebben ero",
   "link": "https://www.omroepflevoland.nl/nieuws/534062/stank-en-schimmel-kreekvelden-oosterwold-grotendeels-opgelost-met-nieuwe-waterafvoer"
@@ -125,8 +204,29 @@
   "tags": [
    "burgemeester"
   ],
-  "samenvatting": "Doodstraf in opmars Het was in de VS sinds de Tweede Wereldoorlog niet meer gebeurd: een executie door een vuurpeloton. Maar vanavond staat de executie gepland van de voormalige legermajoor Nidal Hasan in Texas. Hasan schoot in 2009 dertien mensen dood op een militaire basis in Texas. Ongeveer dertig mensen raakten gew",
+  "samenvatting": "Doodstraf in opmars Het was in de VS sinds de Tweede Wereldoorlog niet meer gebeurd: een executie door een vuurpeloton. Maar vanavondis de voormalige legermajoor Nidal Hasan in Texas geëxecuteerd. Hasan schoot in 2009 dertien mensen dood op een militaire basis in Texas. Ongeveer dertig mensen raakten gewond. De doodstr",
   "link": "https://nos.nl/l/2642405"
+ },
+ {
+  "id": "2b6a0e4dbd",
+  "datum": "2026-12-05",
+  "tijd": "14:49",
+  "nieuw": true,
+  "titel": "Ruzie bij supermarkt escaleert: omstander grijpt in",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging",
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "geweld",
+   "supermarkt"
+  ],
+  "samenvatting": "Een ruzie bij de kassa van de Albert Heijn in Vorden kreeg afgelopen week een gewelddadig vervolg. Op de parkeerplaats bij de supermarkt zou een man een andere man meerdere keren hebben geslagen. De politie wil weten wie iets heeft gezien.",
+  "link": "https://www.gld.nl/nieuws/8554998/ruzie-bij-supermarkt-escaleert-omstander-grijpt-in"
  },
  {
   "id": "ee5dfe1cd5",
@@ -177,7 +277,7 @@
   "id": "9302533ec4",
   "datum": "2026-12-05",
   "tijd": "11:47",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Water wordt weggezogen in Alexandrium, deel winkelcentrum nog afgesloten",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -198,7 +298,7 @@
   "id": "efd96aff10",
   "datum": "2026-12-05",
   "tijd": "08:31",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Woningen beschadigd door explosies in Dordrecht en Rotterdam",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -219,7 +319,7 @@
   "id": "f8095354f8",
   "datum": "2026-12-05",
   "tijd": "07:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Podcast | FTM25: Zorgcowboy voor de rechter, het Catshuis slurpt energie en bonussen voor groene bestuurders",
   "bron": "Follow the Money",
   "verzameld_via": "Follow the Money",
@@ -238,7 +338,7 @@
   "id": "5eaf600d1e",
   "datum": "2026-12-05",
   "tijd": "07:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Podcast De Dag: in het spoor van een 15-jarige huurmoordenaar",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -257,7 +357,7 @@
   "id": "8971b2b96f",
   "datum": "2026-12-05",
   "tijd": "06:57",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Kinderen in Overasselt hebben nog last van geweldsincident",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -278,7 +378,7 @@
   "id": "bf5732604f",
   "datum": "2026-12-05",
   "tijd": "06:05",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Uitslaande woningbrand • bestuurder aangehouden na ongeluk",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -299,7 +399,7 @@
   "id": "2399f357e3",
   "datum": "2026-12-05",
   "tijd": "05:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Twee auto's uitgebrand bij garagebedrijf, pand zelf ook beschadigd",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -320,7 +420,7 @@
   "id": "4650a7a61a",
   "datum": "2026-12-05",
   "tijd": "04:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Hoe gevaarlijk is een drugslab in je woonwijk nu echt?",
   "bron": "Pointer",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -339,7 +439,7 @@
   "id": "0a3b16ebfd",
   "datum": "2026-12-05",
   "tijd": "03:05",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Elf leden opgepakt van een Iraaks-Koerdisch smokkelnetwerk dat vanuit een Franse cel werd geleid",
   "bron": "GVA",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -616,30 +716,6 @@
   ],
   "samenvatting": "Man uit Enkhuizen bracht zes Albanezen op een zeilboot van Texel naar Engeland. ’Ik wist dat het niet jofel was, maar dacht gewoon niet aan mensensmokkel’ Noordhollands Dagblad",
   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOZmk2OHJ3aHpET0JCR0h5TnFQREs0Z2JKRTVaNS00eHRiV1JPbXMzaXZ0WTB0cFBubjdwRFFjM3VSMmd4RGw4eThUclNqS3RhaGxQWHhxcUdQSzhzUUFKOG13alhQUmxpWXBfb0RxV001b2lQMzVHQXNLZjcweW1uX20zakxBNXBvdzFZTi1TdU1BcG1HRi16QkdLbEhjUjJ1VlpzQ3ppNVM0S3pfcnh0dDkyOGI0OWpWb2J4T0ZabGpzSTRzUXhZU2RkVHRSOFNaYS1weVFPczNFeFRMUWFyNENBSHpjdXlwbTd3R2ZiY3JDY0RiVTZtdTVXYzdlRFZ6eUs4eTczcUlVNGNXYnR2QUE1YXdJN1F5LWhNN1I5NXd0YWhoU3ctREx4WVc3ckNPdXJqUThJM19aWU5mSU1TV21rTXhHQ3F1NmpsWUdTUl9OaWdHa3RF?oc=5"
- },
- {
-  "id": "a71a0bf8cb",
-  "datum": "2026-12-04",
-  "tijd": "16:30",
-  "nieuw": false,
-  "titel": "Gestolen boodschappen in vakantiehuis: het gebeurt vaker en zo werkt het",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Buitengebied & recreatie",
-   "Horeca, winkels & dienstverlening",
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "stal",
-   "supermarkt",
-   "vakantiepark",
-   "woning"
-  ],
-  "samenvatting": "Donderdag vond de politie in een vakantiehuis in Someren tientallen repen chocolade, enorm veel blikken vis en bussen wasmiddel. Een week eerder was het ook al raak in Loon op Zand: daar werden in een vakantiehuis chocoladerepen, kaas en nootjes ter waarde van 10.000 euro aangetroffen. Deze zaken staan niet op zichzelf",
-  "link": "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het"
  },
  {
   "id": "71d4d8e84e",
@@ -1569,25 +1645,6 @@
   ],
   "samenvatting": "Een minderjarig meisje fietst na haar werk naar huis als een auto haar op de Predikbroedersweg in Tiel aanrijdt. Ze raakt zwaargewond en moet maanden revalideren. De bestuurder rijdt door en de politie zoekt naar wat vermoedelijk een zwarte Volkswagen Polo is.",
   "link": "https://www.gld.nl/nieuws/8554312/meisje-moet-maanden-revalideren-na-aanrijding-in-tiel-bestuurder-rijdt-door"
- },
- {
-  "id": "2de9a7704e",
-  "datum": "2026-12-03",
-  "tijd": "17:00",
-  "nieuw": false,
-  "titel": "Rekenkamer: Apeldoorn heeft moeite om ambities om te zetten in concrete resultaten",
-  "bron": "Omroep Gelderland",
-  "verzameld_via": "Omroep Gelderland",
-  "soort": "Nieuwsbericht",
-  "regio": "Gelderland",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak"
-  ],
-  "tags": [
-   "gemeenteraad"
-  ],
-  "samenvatting": "De gemeente Apeldoorn heeft ambitieuze plannen, maar slaagt er onvoldoende in om die om te zetten in concrete resultaten. Dat concludeert de Rekenkamer Apeldoorn in een nieuw onderzoek. Een belangrijke schakel tussen de ambities en de uitvoering ontbreekt. Daardoor stapelen plannen zich op, blijven prioriteiten onduide",
-  "link": "https://www.gld.nl/nieuws/8554497/rekenkamer-apeldoorn-heeft-moeite-om-ambities-om-te-zetten-in-concrete-resultaten"
  },
  {
   "id": "d4340e84d6",
@@ -37913,6 +37970,25 @@
   ],
   "samenvatting": "Roemeense politiecommissaris voert strijd tegen mensenhandel op: ’Vrouw werd met belofte van 60.000 euro naar Nederland... Drimble",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONXU4Vjl1YWxITXUxb2tmSE5Fb004aUMwUEtKdS1sNzl6MENYcUVtWGZ0ajdSR2M1RlZOUEdiTUVlMi1kZFh5dVk2REFua1BOSnFOUzFnWjRrSlphRlpxa2NTU3VmXzBZdXNWcHAwczFZVmhRNHJKMlRCN1RJbnFUSlZBMkJ6Mkg2Q2xuMUdvTVZ5QU1zZWxyRzJ4cVZhMmVYMU9GcHRqbHR5SDY1N2NxWkVTQnFJQ3VVVDdvYnZ1ZnJQa0xLYWJGbFJhdE0zTFQ3VVV6T2dyV3FKU3FrOFNZNk90NjJqdzE5MW5aXzJR?oc=5"
+ },
+ {
+  "id": "3b1f486e08",
+  "datum": "2026-10-16",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "CDA en Pro bezorgd over Zorgfraude",
+  "bron": "De Toren Hardenberg",
+  "verzameld_via": "Nieuws — Zorgfraude & sociale zekerheid",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "zorgfraude"
+  ],
+  "samenvatting": "CDA en Pro bezorgd over Zorgfraude De Toren Hardenberg",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmVPd0xVTndRM3lvb2d5UjR0MkdwejB5bVUwRWZKNXNRemxsaUQ5b085aVc0aTV3dFhxcU9NX1JJMlhON1pKcEpHWWcwSVg1RTViNHhZVlo4dkQyVnNmaEpaYk0tekRVQkFENDYwVzVFVTZYUXBqNFlNbThwTnNlQ3c0SldFR3MybXYw?oc=5"
  },
  {
   "id": "739122ff49",
@@ -110683,6 +110759,25 @@
   ],
   "samenvatting": "Gemeente Rotterdam komt met actieplan tegen zorgfraude NOS",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSm5DR3lSY3dFR2JlSTVUMHlIV3dVVWRNZFcwN3pPWUo3NHlFMHNpZGY5MXJDT1g2aU10SWdyd21Mdi1HdHFaaGhsMHJZUWMzUkhOZlFQZDRXdVJDakRWczNNTjZvbTdSdmYwdEc2cHBybi0wdjIzaU1wb1lEbE5SdlRyamgxYU13NGNCZld3?oc=5"
+ },
+ {
+  "id": "9f3e50df55",
+  "datum": "2024-11-20",
+  "tijd": "10:29",
+  "nieuw": false,
+  "titel": "Boete voor trustkantoor Athos Business Services (Netherlands) B.V. wegens onvoldoende cliëntenonderzoek",
+  "bron": "De Nederlandsche Bank",
+  "verzameld_via": "Nieuws — Trustkantoren & rechtspersonen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "trustkantoor"
+  ],
+  "samenvatting": "Boete voor trustkantoor Athos Business Services (Netherlands) B.V. wegens onvoldoende cliëntenonderzoek De Nederlandsche Bank",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSDBnZDZhX2JEaTlid2tNbTdQbW84Y3RZM2hqSzhKSDJ3dmwxNkdkckQ3RHFaQlhnZmRqTDk3dHJHTVFMX3UtUnBPU1JtQ0haSm5KT0pPRWlJTkg5elR1ZHhLeUp6b0k2U0VSS3E1alZxaUUtOEtLMDlBYktrQlJUaWVHeXNmQXQxUnVYVWhleUxOdFVpcmRPb0MyY2pZam9RdWhiSzBuaE5WVzFyQWtfR2lSM1BuTmV1UF9kcmFUUzlnelRmbHlkREtrQ251TjdBU3lYODY3elpzX0cyY0pXWW9tOGREZUo5eEMwZFI0U3dXYjFh?oc=5"
  },
  {
   "id": "64bf508dc0",
