@@ -1,5 +1,87 @@
 [
  {
+  "id": "504256340e",
+  "datum": "2026-12-07",
+  "tijd": "05:28",
+  "nieuw": true,
+  "titel": "Drugslab ontdekt in woning nadat buren sterke acetonlucht ruiken",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Drugsproductie & labs",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "drugslab",
+   "pand",
+   "woning"
+  ],
+  "samenvatting": "In een woning aan de Fruitlaan in Rotterdam-Katendrecht is zondagavond laat een drugslab ontdekt. Niemand was op dat moment in het pand aanwezig en de politie heeft nog geen aanhoudingen verricht.",
+  "link": "https://www.rijnmond.nl/nieuws/2293748/drugslab-ontdekt-in-woning-nadat-buren-sterke-acetonlucht-ruiken"
+ },
+ {
+  "id": "4c68123dd3",
+  "datum": "2026-12-07",
+  "tijd": "04:37",
+  "nieuw": true,
+  "titel": "Maasvlakte volledig dicht na brand in gasleiding, 'bedrijven urenlang niet bereikbaar'",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Ondernemers & weerbaarheid"
+  ],
+  "tags": [
+   "bedrijventerrein",
+   "vrachtwagen"
+  ],
+  "samenvatting": "De toegangsweg naar de Maasvlakte is maandag afgesloten vanwege een lek in een waterstofleiding. Daarbij is brand ontstaan. De N15 is nu dicht ter hoogte van Oostvoorne en vrachtwagens kunnen het bedrijventerrein niet op of af.",
+  "link": "https://www.rijnmond.nl/nieuws/2293735/maasvlakte-volledig-dicht-na-brand-in-gasleiding-bedrijven-urenlang-niet-bereikbaar"
+ },
+ {
+  "id": "5380c910ae",
+  "datum": "2026-12-07",
+  "tijd": "03:37",
+  "nieuw": true,
+  "titel": "Maasvlakte dicht om lastige brand in waterstofleiding, nog urenlang overlast",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "haven",
+   "vrachtwagen"
+  ],
+  "samenvatting": "Op de Maasvlakte in Rotterdam is brand ontstaan door een lek in een waterstofleiding. De directe omgeving van het industrie- en havengebied is afgesloten en de hulpdiensten zijn in groten getale aanwezig. Er zijn geen slachtoffers. Op last van de brandweer mag voorlopig niemand de Maasvlakte in. Bedrijven moeten volgen",
+  "link": "https://nos.nl/l/2642655"
+ },
+ {
+  "id": "48c4ab6831",
+  "datum": "2026-12-07",
+  "tijd": "00:51",
+  "nieuw": true,
+  "titel": "500 tips binnengekomen in cold case over vermoorde Antoinette Bont",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "moord"
+  ],
+  "samenvatting": "Sinds de politie en het OM een week geleden extra aandacht vroegen voor de decennia oude moord op Antoinette Bont, zijn er 500 tips binnengekomen. Dat zegt Martin Sitalsing, politiechef van Noord-Nederland, in de talkshow Pauw & De Wit . \"Dat is echt wel fors\", zegt Sitalsing over het aantal tips in de cold case. \"Er z",
+  "link": "https://nos.nl/l/2642654"
+ },
+ {
   "id": "933091059c",
   "datum": "2026-12-06",
   "tijd": "23:37",
@@ -48,15 +130,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Buitengebied & recreatie",
-   "Jeugd & jonge aanwas",
-   "Vastgoed & huisvesting"
+   "Jeugd & jonge aanwas"
   ],
   "tags": [
-   "erf",
-   "school",
-   "stal",
-   "woning"
+   "school"
   ],
   "samenvatting": "Een 14-jarige leerling zit al een jaar thuis na een conflict met haar school en tandarts Bas E. heeft zijn praktijk gesloten na de Zembla-uitzending over neonazi's. Er gebeurde deze week weer een hoop in Brabant. Dit zijn de vijf verhalen die je gelezen moet hebben. Het gerechtshof vindt dat het Norbertuscollege een 14",
   "link": "https://www.omroepbrabant.nl/nieuws/6037602/vast-in-het-buitenland-en-tandartspraktijk-dicht-dit-gebeurde-deze-week"
@@ -108,25 +185,6 @@
   ],
   "samenvatting": "Bewoners van het Jozef Israëlplantsoen in Drunen zijn flink geschrokken van wat er zaterdagnacht in hun straat gebeurd is: een auto stond in brand en er werden explosieven gevonden bij een woning. Dit huis werd eerder dit jaar al beschoten en er ontplofte een brandbom. \"Mijn dochter voelt zich heel onveilig\", zegt buur",
   "link": "https://www.omroepbrabant.nl/nieuws/6037591/buren-gefrustreerd-na-autobrand-en-explosieven-drunen-al-een-jaar-bezig"
- },
- {
-  "id": "043491384b",
-  "datum": "2026-12-06",
-  "tijd": "14:10",
-  "nieuw": true,
-  "titel": "Statiegeldflessen voor Alpe d'HuZes bijna gestolen, omstanders grijpen in",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Buitengebied & recreatie"
-  ],
-  "tags": [
-   "stal"
-  ],
-  "samenvatting": "Een brutale diefstal van kliko's met statiegeldflessen is zaterdagmiddag op het nippertje voorkomen in Best. De opbrengst van de lege flessen die worden ingezameld, is bedoeld voor Alpe d'HuZes, maar daar hadden drie dieven geen boodschap aan. Winkelier Maurice de Laat kon één van de dieven zelf in de kraag vatten, med",
-  "link": "https://www.omroepbrabant.nl/nieuws/6037582/statiegeldflessen-voor-alpe-dhuzes-bijna-gestolen-omstanders-grijpen-in"
  },
  {
   "id": "8e14e02cc7",
@@ -210,7 +268,7 @@
   "id": "c9db9f0d33",
   "datum": "2026-12-06",
   "tijd": "12:24",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Het bureau van het ministerie van Openbare Veiligheid coördineert de verspreiding van informatie over het voorkomen en bestrijden van mensenhandel in Lao Cai.",
   "bron": "Vietnam.vn",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -229,7 +287,7 @@
   "id": "53e7cef1a9",
   "datum": "2026-12-06",
   "tijd": "10:51",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Arrestaties na dreiging met vuurwapen bij tankstation",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -248,7 +306,7 @@
   "id": "bf3bdd384d",
   "datum": "2026-12-06",
   "tijd": "10:19",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Bewoners huis Tilburg ontsnappen aan ontploffing: explosief bij voordeur",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -268,7 +326,7 @@
   "id": "3134be176c",
   "datum": "2026-12-06",
   "tijd": "10:04",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Wie zijn de gemaskerde mannen die op de stoep stonden bij Jan G. in Overasselt?",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -287,7 +345,7 @@
   "id": "c3a041c247",
   "datum": "2026-12-06",
   "tijd": "10:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Flevoland - 'Racistische drek' stemt PRO-lijsttrekker somber",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -2074,6 +2132,25 @@
   ],
   "samenvatting": "Een minderjarig meisje fietst na haar werk naar huis als een auto haar op de Predikbroedersweg in Tiel aanrijdt. Ze raakt zwaargewond en moet maanden revalideren. De bestuurder rijdt door en de politie zoekt naar wat vermoedelijk een zwarte Volkswagen Polo is.",
   "link": "https://www.gld.nl/nieuws/8554312/meisje-moet-maanden-revalideren-na-aanrijding-in-tiel-bestuurder-rijdt-door"
+ },
+ {
+  "id": "2de9a7704e",
+  "datum": "2026-12-03",
+  "tijd": "17:00",
+  "nieuw": false,
+  "titel": "Rekenkamer: Apeldoorn heeft moeite om ambities om te zetten in concrete resultaten",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "gemeenteraad"
+  ],
+  "samenvatting": "De gemeente Apeldoorn heeft ambitieuze plannen, maar slaagt er onvoldoende in om die om te zetten in concrete resultaten. Dat concludeert de Rekenkamer Apeldoorn in een nieuw onderzoek. Een belangrijke schakel tussen de ambities en de uitvoering ontbreekt. Daardoor stapelen plannen zich op, blijven prioriteiten onduide",
+  "link": "https://www.gld.nl/nieuws/8554497/rekenkamer-apeldoorn-heeft-moeite-om-ambities-om-te-zetten-in-concrete-resultaten"
  },
  {
   "id": "d4340e84d6",
