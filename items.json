@@ -1,5 +1,665 @@
 [
  {
+  "id": "d23714dbef",
+  "datum": "2026-12-16",
+  "tijd": "22:47",
+  "nieuw": true,
+  "titel": "Helft Nederlanders ervaart hybride oorlog, maar angstgevoel is 'gematigd'",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "bedreiging",
+   "wapen"
+  ],
+  "samenvatting": "Bijna de helft van de bevolking vindt dat Nederland betrokken is bij een oorlog zonder wapens. Er leeft oorlogsangst, maar die is relatief beperkt. Dat concludeert het Den Haag Centrum voor Strategische Studies (HCSS) in een rapport . Voor het onderzoek van de Haagse denktank hebben 5000 mensen een vragenlijst ingevuld",
+  "link": "https://nos.nl/l/2644274"
+ },
+ {
+  "id": "ecfd69efb3",
+  "datum": "2026-12-16",
+  "tijd": "21:55",
+  "nieuw": true,
+  "titel": "Almere - Almeerder moet huis uit na vondst van drie sekswerkers: rechter gelooft zijn verhaal niet",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel",
+   "Beleid, wetgeving & toezicht",
+   "Buitengebied & recreatie",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "prostitutie",
+   "stal",
+   "toezichthouder",
+   "woning"
+  ],
+  "samenvatting": "De 48-jarige Almeerder bij wie afgelopen zomer drie sekswerkers in huis werden ontdekt, moet zijn woning aan de Schilderhof in Almere Stad verlaten. De man hield tijdens een kort geding vol dat hij niet wist dat zijn woning werd gebruikt voor prostitutie, maar de rechter vindt die verklaring ongeloofwaardig. Hij krijgt",
+  "link": "https://www.omroepflevoland.nl/nieuws/535710/almeerder-moet-huis-uit-na-vondst-van-drie-sekswerkers:-rechter-gelooft-zijn-verhaal-niet"
+ },
+ {
+  "id": "a47ad0f70b",
+  "datum": "2026-12-16",
+  "tijd": "21:25",
+  "nieuw": true,
+  "titel": "Weer heel veel gestolen boodschappen gevonden in vakantiehuis, nu in Deurne",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "vakantiepark"
+  ],
+  "samenvatting": "Voor de derde keer in korte tijd zijn er in een vakantiehuis honderden gestolen boodschappen gevonden. Woensdag was het raak in Deurne. Vier personen zijn aangehouden. Nadat het eerder raak was in Loon op Zand en Someren , vonden agenten woensdag honderden gestolen boodschappen in een vakantiehuis in Deurne. Boa's van ",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039371/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne"
+ },
+ {
+  "id": "8dbbdd543a",
+  "datum": "2026-12-16",
+  "tijd": "21:22",
+  "nieuw": true,
+  "titel": "Ens - Afgenomen dieren Ens ondergebracht in opvang, eigenaren in februari voor rechter",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "boerderij",
+   "erf"
+  ],
+  "samenvatting": "De 73 dieren die vorige maand in Ens in beslag werden genomen, zitten tijdelijk in opvanglocaties. Dat meldt het Openbaar Ministerie (OM). De dieren werden deels onder slechte omstandigheden gehouden. De eigenaren moeten in februari voor de rechter verschijnen. Ze staan dan terecht voor verwaarlozing van de dieren. Die",
+  "link": "https://www.omroepflevoland.nl/nieuws/535640/afgenomen-dieren-ens-ondergebracht-in-opvang-eigenaren-in-februari-voor-rechter"
+ },
+ {
+  "id": "9d0ceaeeb7",
+  "datum": "2026-12-16",
+  "tijd": "20:49",
+  "nieuw": true,
+  "titel": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen",
+  "bron": "GVA",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen GVA",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd2lQUVlPc1k3VUNwUVNVMkpnY0FlZjBndTRrcEJXQ25IaGpld25iV0FSS2EyWnJ0LURXVXRaMnRIclkyU3cwTXRLNnR3MWEtS3hxcGN2cHRGdmpBa0NMVTVDLVNIam5EZFFUUnRBb0Rvc3hlaFBRV3dEbFloYk5UTU4yYXpueTlGWlc4WnVFNmw2NkhMUm5vUnFQQzJlZ1BYeDR3ekppTEFhSmRDR0lJdGV3WHgyZ2ZpQTZUUVFCcGpZbGhQazJteEJFMWljVU4yLVE?oc=5"
+ },
+ {
+  "id": "a9c7bfb773",
+  "datum": "2026-12-16",
+  "tijd": "20:44",
+  "nieuw": true,
+  "titel": "Almere - Meer dan 10 bouwprojecten in Almere opnieuw stilgelegd",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Bibob & bestuurlijke aanpak",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "gemeenteraad",
+   "pand",
+   "toezichthouder",
+   "woning"
+  ],
+  "samenvatting": "Dertien bouwprojecten in Almere zijn stilgelegd, omdat de bevoegdheden van een kwaliteitstoezichthouder zijn ingetrokken. Dat schrijft het gemeentebestuur in een brief aan de gemeenteraad. De gemeente heeft de gedupeerden geadviseerd een andere kwaliteitsborger te zoeken. In Nederland is zo'n borger verplicht voor bepa",
+  "link": "https://www.omroepflevoland.nl/nieuws/535647/meer-dan-10-bouwprojecten-in-almere-opnieuw-stilgelegd"
+ },
+ {
+  "id": "78b1bfa5a4",
+  "datum": "2026-12-16",
+  "tijd": "19:57",
+  "nieuw": true,
+  "titel": "Drie mannen aangehouden in onderzoek naar witwassen en criminele organisatie",
+  "bron": "RTV Lansingerland",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "criminele organisatie",
+   "organisatie",
+   "witwassen"
+  ],
+  "samenvatting": "Drie mannen aangehouden in onderzoek naar witwassen en criminele organisatie RTV Lansingerland",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOV9YMTJtR1pNSm0wN2d4d19FQmoxYUlFTFVMaHc0Ti1URWprQjZrai1PTW1pdEhWMS1vSEE2Z2tnSWdOMk4zZXlXb3oyUGNRWWt2UllmdTZFLTJxMWlRQXRpTDZvaTZPQXZPU21nbWtpRWlJZmZ0QVNBY2ZOc0dtMGdHeXRudDhDZkVCSDBpSlA2S3dzSUk5emswUFhWVHpZUnRjRTNrRTRJb0t6Zk95cXNNOUgzYVl4RThrSU1WaTJrR0hx?oc=5"
+ },
+ {
+  "id": "e90f6cc8a9",
+  "datum": "2026-12-16",
+  "tijd": "19:50",
+  "nieuw": true,
+  "titel": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen",
+  "bron": "Nieuwsblad",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen Nieuwsblad",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVBOeF9hUmROT1RxS1JMOVVMWTZTZ1llb05RcEtVYnl5dFJUQnRNX0JnLVZzSlJHZWZxdVVNNnNGaFpMeXczbVJzZEtDU0JEU3ZkRVVYbHZGd0NQSTJWVHRiXzdza3E3ZDh4bG9icGNOb0JRY3BmWUQ5QnJ4Mm51dDJtcUVzbnVTN2lEeEdER0prOFQ4c3lkcjNXOHYxVU9MbnlfN3E2SFV1TTNDOS1NbXRpbERpWU8wN3M4Y01uWnVobGF5ME1pOUtXTQ?oc=5"
+ },
+ {
+  "id": "ae0c3e80a3",
+  "datum": "2026-12-16",
+  "tijd": "19:23",
+  "nieuw": true,
+  "titel": "Melding over katten leidt naar hennepkwekerij in Bakel, politie treft 748 planten aan",
+  "bron": "Eindhovens Dagblad",
+  "verzameld_via": "Nieuws — Hennep & wietteelt",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt"
+  ],
+  "tags": [
+   "hennep",
+   "hennepkwekerij"
+  ],
+  "samenvatting": "Melding over katten leidt naar hennepkwekerij in Bakel, politie treft 748 planten aan Eindhovens Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTRwTXJYM2RfRjVSMUJlcjJvZ3RwU1pUckM1QU5yREhpTDBTVDlpbnhTVGhyQ0hfU0V0eU9jOERwcU42Q2poTzlwMzluWkVTSEVLc2JzaFVlaDFUeVFJMWhEVWVxVXdkLXY4M1lXbzFIMjA5d1c4TnRKZlBncDFpTlRBTG9sRFJIZnduZEt2Mk8xei1hRW1ZY2htb0Z3djd1RTcyS1VBQTVrMGRMdy1CbDh4M0NfOERaUk1xTVZZLUotaHE4UUdab0lick9tX0RGQ0E?oc=5"
+ },
+ {
+  "id": "4d737020f9",
+  "datum": "2026-12-16",
+  "tijd": "19:23",
+  "nieuw": true,
+  "titel": "Melding over katten leidt naar hennepkwekerij in Bakel, politie treft 748 planten aan",
+  "bron": "AD.nl",
+  "verzameld_via": "Nieuws — Hennep & wietteelt",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt"
+  ],
+  "tags": [
+   "hennep",
+   "hennepkwekerij"
+  ],
+  "samenvatting": "Melding over katten leidt naar hennepkwekerij in Bakel, politie treft 748 planten aan AD.nl",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM3d3R3RoSVpxYmY1MVk5T0pDT3NSQ0ZQUnQtS0Y4QTBiYll0SnlpVnBKeFE4aE1DZWhGQVI2UmdaaXk5eVJKX1BNVFIzazBVM2R0QjRNNnJuUmlZTS1GZVg3d0ZXemxQUmRQWUFyRkNLZmlXVjhnVFBxd0NXazNodUZMenVsSU5vNXh5SnRHRzBFQkNnWHN4VjdicWZIUGx3akNYQ3hxMERyb1VyWHlNaDNOd2g0aUNHTHlENXFqZG9VUXM?oc=5"
+ },
+ {
+  "id": "668396fbff",
+  "datum": "2026-12-16",
+  "tijd": "19:04",
+  "nieuw": true,
+  "titel": "16/12 in Nieuwsuur: De jacht op Bolle Jos • Verzekering dekt vuurwerkschade niet",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk"
+  ],
+  "samenvatting": "De jacht op Bolle Jos Hij is bij elkaar opgeteld veroordeeld tot 103 jaar cel, maar loopt nog altijd vrij rond: Jos Leijdekkers. Er zijn sterke aanwijzingen dat de Nederlandse drugscrimineel in Sierra Leone verblijft, waar hij een relatie zou hebben met de dochter van de president. Justitieminister David van Weel wil a",
+  "link": "https://nos.nl/l/2644224"
+ },
+ {
+  "id": "b5368487cd",
+  "datum": "2026-12-16",
+  "tijd": "19:00",
+  "nieuw": true,
+  "titel": "Brabants cyberteam cruciaal bij oprollen van wereldwijde hackersdienst",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden",
+   "Crypto & digitaal geld",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "beveiliging",
+   "crypto",
+   "cryptovaluta",
+   "leider",
+   "netwerk",
+   "organisatie"
+  ],
+  "samenvatting": "Een regionaal cyberteam van de politie uit Brabant speelde een sleutelrol bij het neerhalen van een belangrijke dienst waarmee hackersgroep Akira wereldwijd bedrijven aanviel en afperste. Daar gingen drie jaar speurwerk en een gigantisch internationaal onderzoek aan vooraf, naar honderden servers verspreid over 25 land",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039344/brabants-cyberteam-cruciaal-bij-oprollen-van-wereldwijde-hackersdienst"
+ },
+ {
+  "id": "36bd4dea51",
+  "datum": "2026-12-16",
+  "tijd": "18:55",
+  "nieuw": true,
+  "titel": "Kan de grote goudroof alleen door het duo Tom en Tjeerd zijn gepleegd?",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Goudhandel & edelmetalen",
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "goud",
+   "grond"
+  ],
+  "samenvatting": "De grote goudroof in Rotterdam werd pas na driekwart jaar ontdekt. De camerabeelden van het ondergrondse kluizencomplex waren daardoor niet meer beschikbaar. Het Openbaar Ministerie (OM) denkt toch te weten wie de daders zijn, maar hun advocaten zeggen nu: het is en blijft een raadsel.",
+  "link": "https://www.rijnmond.nl/nieuws/2300999/kan-de-grote-goudroof-alleen-door-het-duo-tom-en-tjeerd-zijn-gepleegd"
+ },
+ {
+  "id": "f9dd667489",
+  "datum": "2026-12-16",
+  "tijd": "18:13",
+  "nieuw": true,
+  "titel": "Melding over katten leidt politie naar hennepkwekerij in huis in Bakel",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Nieuws — Hennep & wietteelt",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt"
+  ],
+  "tags": [
+   "hennep",
+   "hennepkwekerij"
+  ],
+  "samenvatting": "Melding over katten leidt politie naar hennepkwekerij in huis in Bakel Omroep Brabant",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFRHZ296SlZBRk1lNXR6Rm9UZmlrT05pbUluMzR6S0EwS09OVXdaRjdDeFFYeDNSMGpENHVZS3MzNWxhN1FoZE9kS0c0TlpQalZtbTVuWlNtRGRZT216eUtGSGZtMlBBM1l2SC1iM1JCSHItd0RUMVkxVUx0UFB3SnF4NUJQOS05Y0gxWDVMMjE0XzJKb25VSVltVWcwb3ZhTjE2Q2txWWZSOWN2NXJlRkZvbUQ?oc=5"
+ },
+ {
+  "id": "028b405992",
+  "datum": "2026-12-16",
+  "tijd": "18:05",
+  "nieuw": true,
+  "titel": "Twentse gemeenteraden roeren zich in discussie over sluiting spoedpost",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "gemeenteraad"
+  ],
+  "samenvatting": "Het verzet tegen de voorgenomen sluiting van de huisartsenspoedpost in Hengelo groeit. Na Oldenzaal heeft ook de gemeenteraad van Dinkelland unaniem een motie aangenomen voor het behoud van de spoedpost. Ondertussen maakt ook de cliëntenraad van Huisartsenzorg Twente zich zorgen.",
+  "link": "https://www.oost.nl/nieuws/3731138/twentse-gemeenteraden-roeren-zich-in-discussie-over-sluiting-spoedpost"
+ },
+ {
+  "id": "374d608271",
+  "datum": "2026-12-16",
+  "tijd": "18:01",
+  "nieuw": true,
+  "titel": "Nieuwe podcast over drugszaak BTZ: 'Dit is een zaak die uniek is voor Nederland'",
+  "bron": "Omroep Zeeland",
+  "verzameld_via": "Omroep Zeeland",
+  "soort": "Nieuwsbericht",
+  "regio": "Zeeland",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "drugssmokkel"
+  ],
+  "samenvatting": "In de zaak worden de drie directeuren van een bulkoverslagbedrijf vervolgd voor betrokkenheid bij drugssmokkel.",
+  "link": "https://www.omroepzeeland.nl/nieuws/19015056/nieuwe-podcast-over-drugszaak-btz-dit-is-een-zaak-die-uniek-is-voor-nederland"
+ },
+ {
+  "id": "00f72ac521",
+  "datum": "2026-12-16",
+  "tijd": "18:00",
+  "nieuw": true,
+  "titel": "Gedwongen opvang van asielzoekers in Brabant lijkt nog ver weg",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "vergunning"
+  ],
+  "samenvatting": "Asielminister Bart van den Brink heeft er \"goed vertrouwen in\" dat hij gemeenten niet hoeft te dwingen om asielzoekers op te vangen. Dat zegt hij tegen Omroep Brabant. En ook als hij gemeenten wel gaat dwingen, duurt het nog lang voordat er in Brabant een asielopvang komt waar de gemeente niet aan meewerkt. Zeven Braba",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039305/gedwongen-opvang-van-asielzoekers-in-brabant-lijkt-nog-ver-weg"
+ },
+ {
+  "id": "59e2e7d99a",
+  "datum": "2026-12-16",
+  "tijd": "17:15",
+  "nieuw": true,
+  "titel": "Lelystad - Raad van State tikt burgemeester Lelystad op vingers na woningsluiting: te weinig rekening gehouden met kind",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Bibob & bestuurlijke aanpak",
+   "Geweld, liquidaties & bedreiging",
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "burgemeester",
+   "cobra 6",
+   "explosie",
+   "geweld",
+   "toezichthouder",
+   "woning"
+  ],
+  "samenvatting": "De burgemeester van Lelystad heeft bij de tijdelijke sluiting van een woning vorig jaar onvoldoende rekening gehouden met de belangen van een driejarig kind. Dat heeft de Raad van State woensdag bepaald. Het kind is het zoontje van de bewoonster. Burgemeester Baltus sloot het huis in de wijk Jol op 20 januari vorig jaa",
+  "link": "https://www.omroepflevoland.nl/nieuws/535645/raad-van-state-tikt-burgemeester-lelystad-op-vingers-na-woningsluiting:-te-weinig-rekening-gehouden-met-kind"
+ },
+ {
+  "id": "a702141034",
+  "datum": "2026-12-16",
+  "tijd": "17:09",
+  "nieuw": true,
+  "titel": "Twee aanhoudingen bij protest tegen azc in Losser",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "burgemeester"
+  ],
+  "samenvatting": "In Losser is ophef ontstaan over de komst van een azc voor 150 asielzoekers. Honderden mensen kwamen vanavond naar het gemeentehuis om te protesteren. Daarbij zijn twee aanhoudingen verricht. Eerder op de dag boden omwonenden een petitie aan. De burgemeester is echter onvermurwbaar: het azc komt er en de locatie staat ",
+  "link": "https://www.oost.nl/nieuws/3731608/twee-aanhoudingen-bij-protest-tegen-azc-in-losser"
+ },
+ {
+  "id": "ae3060e1ec",
+  "datum": "2026-12-16",
+  "tijd": "16:49",
+  "nieuw": true,
+  "titel": "Dronten - Dronten moet jaarlijks miljoenen extra bijleggen voor wegonderhoud",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "burgemeester",
+   "gemeenteraad"
+  ],
+  "samenvatting": "De gemeente Dronten moet jaarlijks drie tot vier miljoen euro extra uitgeven aan het beheer van de wegen. Dat blijkt uit een informatiebrief van het college van burgemeester en wethouders aan de gemeenteraad. Volgens de gemeente is er nu niet genoeg geld om de wegen op lange termijn goed te kunnen onderhouden. \"De kwal",
+  "link": "https://www.omroepflevoland.nl/nieuws/535676/dronten-moet-jaarlijks-miljoenen-extra-bijleggen-voor-wegonderhoud"
+ },
+ {
+  "id": "b3d8cdd8bc",
+  "datum": "2026-12-16",
+  "tijd": "16:01",
+  "nieuw": true,
+  "titel": "President Sierra Leone lijkt toe te geven dat Bolle Jos in zijn land is",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Goudhandel & edelmetalen"
+  ],
+  "tags": [
+   "goud"
+  ],
+  "samenvatting": "President Julius Maada Bio van Sierra Leone lijkt toe te geven dat de Bredase drugscrimineel Jos Leijdekkers in zijn land is. Met zoveel woorden zegt hij het niet. \"Ik erken het belang dat Nederland hecht aan zijn uitleveringsverzoek\", zei Bio deze week in een toespraak bij een ontmoeting met EU-vertegenwoordigers. Teg",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039338/president-sierra-leone-lijkt-toe-te-geven-dat-bolle-jos-in-zijn-land-is"
+ },
+ {
+  "id": "6163e437c0",
+  "datum": "2026-12-16",
+  "tijd": "15:48",
+  "nieuw": true,
+  "titel": "Tilburgse carnavalswinkel mag toch open: 'Ik wist niet wat ik hoorde'",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Ondernemers & weerbaarheid"
+  ],
+  "tags": [
+   "ondernemers"
+  ],
+  "samenvatting": "Carnavalswinkel de Koopjeshal in Tilburg mag dit seizoen toch open. In oktober kreeg ondernemer Hans van der Linden nog een harde 'nee', maar de gemeente treedt dit jaar niet op tegen de winkel. Ook komt er een onafhankelijk onderzoek naar een structurele oplossing. \"Dit is waar ik de afgelopen vier jaar voor gestreden",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039333/tilburgse-carnavalswinkel-mag-toch-open-ik-wist-niet-wat-ik-hoorde"
+ },
+ {
+  "id": "80e0103061",
+  "datum": "2026-12-16",
+  "tijd": "15:46",
+  "nieuw": true,
+  "titel": "Eindhovense (22) opgepakt na delen telefoonnummer vrouw op TikTok",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "bedreiging"
+  ],
+  "samenvatting": "De politie heeft dinsdagochtend een 22-jarige vrouw uit Eindhoven aangehouden. Ze wordt verdacht van doxing en online identiteitsfraude. Ze zou persoonlijke gegevens van een leeftijdgenote uit Valkenswaard hebben verspreid om haar te schaden. Het slachtoffer deed in april al aangifte, waarna de politie een onderzoek be",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039339/eindhovense-22-opgepakt-na-delen-telefoonnummer-vrouw-op-tiktok"
+ },
+ {
+  "id": "99503b0561",
+  "datum": "2026-12-16",
+  "tijd": "15:45",
+  "nieuw": true,
+  "titel": "Azc-demonstratie in Losser, burgemeester neemt petitie in ontvangst",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "burgemeester"
+  ],
+  "samenvatting": "Bij het gemeentehuis in Losser ontvangt burgemeester Jeroen Diepemaat een petitie tegen de komst van een azc. Omwonenden worden door de wethouder binnen bijgepraat over het plan. Rond het Raadhuisplein is extra politie op de been, omdat later op de avond een demonstratie is aangekondigd.",
+  "link": "https://www.oost.nl/nieuws/3731204/azc-demonstratie-in-losser-burgemeester-neemt-petitie-in-ontvangst"
+ },
+ {
+  "id": "35bcaf82d9",
+  "datum": "2026-12-16",
+  "tijd": "15:28",
+  "nieuw": true,
+  "titel": "Almere - Anonieme tip leidt politie naar 400 kilo illegaal vuurwerk in Almere",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "haven",
+   "vuurwerk"
+  ],
+  "samenvatting": "In een schuur in een Almeerse woonwijk is ruim 400 kilo aan illegaal vuurwerk gevonden. Dat meldt de politie. Agenten van het basisteam Almere Stad/Haven kwamen het vuurwerk eerder deze week op het spoor na een anonieme tip. Het vuurwerk is in beslag genomen en de 38-jarige bewoner krijgt een bekeuring. Het Openbaar Mi",
+  "link": "https://www.omroepflevoland.nl/nieuws/535674/anonieme-tip-leidt-politie-naar-400-kilo-illegaal-vuurwerk-in-almere"
+ },
+ {
+  "id": "8ea3871a05",
+  "datum": "2026-12-16",
+  "tijd": "15:22",
+  "nieuw": true,
+  "titel": "Raaltenaar aangehouden na vondst vuurwerkbommen onder bed",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk",
+   "woning"
+  ],
+  "samenvatting": "De politie heeft in een woning aan de Reiger in Raalte een grote hoeveelheid zwaar vuurwerk aangetroffen na een anonieme tip. Het vuurwerk is in beslag genomen en vernietigd. Eén verdachte is aangehouden.",
+  "link": "https://www.oost.nl/nieuws/3731518/raaltenaar-aangehouden-na-vondst-vuurwerkbommen-onder-bed"
+ },
+ {
+  "id": "002635dff9",
+  "datum": "2026-12-16",
+  "tijd": "15:18",
+  "nieuw": true,
+  "titel": "Podcast De Dag: Ons (probleem met) vuurwerk",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "erf",
+   "vuurwerk"
+  ],
+  "samenvatting": "Oud en nieuw is in zicht, en dit jaar mag je zelf op straat geen vuurwerk meer afsteken. Maar daar heeft niet iedereen een boodschap aan. De verwachting is dat er toch een hoop de lucht in zal gaan - al was het maar omdat er in aanloop naar de feestdag grote partijen illegaal vuurwerk worden ontdekt. We weten al jaren ",
+  "link": "https://nos.nl/l/2644178"
+ },
+ {
+  "id": "8a4030b802",
+  "datum": "2026-12-16",
+  "tijd": "14:55",
+  "nieuw": true,
+  "titel": "Piet reed zelf niet, maar krijgt wel 7,5 jaar cel voor dodelijke spookrit",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "bestuurder",
+   "wapen"
+  ],
+  "samenvatting": "Piet van O. (23) uit Oudheusden moet zeven jaar en zes maanden de gevangenis in voor een schietpartij in Roosendaal en de spookrit op de A16 bij Breda die daarna volgde en drie mensen het leven kostte. Dat heeft het gerechtshof in Den Bosch woensdag bepaald. De rechtbank had hem acht jaar cel opgelegd. Het hof vindt di",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039310/piet-reed-zelf-niet-maar-krijgt-wel-75-jaar-cel-voor-dodelijke-spookrit"
+ },
+ {
+  "id": "f74f3b93ce",
+  "datum": "2026-12-16",
+  "tijd": "14:45",
+  "nieuw": true,
+  "titel": "Gegevens van 148.000 klanten VodafoneZiggo op straat na cyberaanval",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Goudhandel & edelmetalen"
+  ],
+  "tags": [
+   "sieraden",
+   "zilver"
+  ],
+  "samenvatting": "De gegevens van zo'n 148.000 klanten en werknemers van VodafoneZiggo zijn gelekt na een cyberaanval. De aanval gebeurde bij Frontwave, een externe partij waarmee het bedrijf samenwerkt voor het uitgeven van tegoedbonnen voor onder meer welkomstcadeaus en kortingen. VodafoneZiggo zegt dat namen en e-mailadressen zijn ge",
+  "link": "https://nos.nl/l/2644175"
+ },
+ {
+  "id": "554a830f0f",
+  "datum": "2026-12-16",
+  "tijd": "14:35",
+  "nieuw": true,
+  "titel": "Politie rukt groots uit voor aanhouding man in buurt basisschool Grave",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Jeugd & jonge aanwas",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "school",
+   "wapen"
+  ],
+  "samenvatting": "De politie heeft woensdagmiddag in Grave een man aangehouden in de buurt van basisschool Raamdonk. Agenten kwamen met vijf politiewagens en droegen kogelwerende vesten, omdat de man mogelijk een vuurwapen bij zich had. De agenten zagen de man in Grave rijden. Omdat hij bij de politie gesignaleerd stond, hielden ze hem ",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039331/politie-rukt-groots-uit-voor-aanhouding-man-in-buurt-basisschool-grave"
+ },
+ {
+  "id": "de8c20cf69",
+  "datum": "2026-12-16",
+  "tijd": "14:18",
+  "nieuw": true,
+  "titel": "Politie vindt drugs verwerkt in snoepjes: vier arrestaties en burgemeester sluit pand",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "burgemeester",
+   "pand"
+  ],
+  "samenvatting": "Burgemeester Cor Lamers van Nissewaard heeft een bedrijfspand aan de Fermiweg in Spijkenisse voor drie maanden gesloten. Hij heeft dit besloten nadat bij een controle vanuit de gemeente eetbare drugs in het gebouw zijn aangetroffen. Vier inwoners van Spijkenisse zijn aangehouden.",
+  "link": "https://www.rijnmond.nl/nieuws/2300851/politie-vindt-drugs-verwerkt-in-snoepjes-vier-arrestaties-en-burgemeester-sluit-pand"
+ },
+ {
+  "id": "c93f85575a",
+  "datum": "2026-12-16",
+  "tijd": "13:45",
+  "nieuw": true,
+  "titel": "Zorgfraude en gemeentegeld onder de loep",
+  "bron": "RTV Midden-Groningen",
+  "verzameld_via": "Nieuws — Zorgfraude & sociale zekerheid",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "zorgfraude"
+  ],
+  "samenvatting": "Zorgfraude en gemeentegeld onder de loep RTV Midden-Groningen",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEdfZTdrOE9rek9iWV9MVm5hbWNZb0RIeTlNYzRfY3RXTTcyVnVyZGxRN0R0ZEw5Wms0bWtBWUZ1UnlfaHpRT28wamJtczRxdGg0OFFRRnpRX3hnTXJHMVZaTDMyS2JDdDJwVmd6MXRZbHMxNUtjc185SkFUMUVqdVRRano?oc=5"
+ },
+ {
   "id": "e722ba39b4",
   "datum": "2026-12-16",
   "tijd": "13:35",
@@ -19,6 +679,88 @@
   "link": "https://www.omroepflevoland.nl/nieuws/535575/verkeerschaos-stationsgebied-lelystad:-'veel-autoverkeer-hoeft-daar-helemaal-niet-te-zijn'"
  },
  {
+  "id": "f583384059",
+  "datum": "2026-12-16",
+  "tijd": "13:33",
+  "nieuw": true,
+  "titel": "Joods gezin verlaat Nederland na dreigingswaarschuwing, 'afschuwelijk' reageert minister",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Bibob & bestuurlijke aanpak",
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "burgemeester",
+   "grond",
+   "nctv"
+  ],
+  "samenvatting": "Een Joods gezin uit Amstelveen heeft op advies van de politie en de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV) Nederland verlaten. Dat schrijft De Telegraaf. Het is niet bekend waar de dreiging vandaan komt en of het te maken heeft met hun Joodse achtergrond. De NCTV wil niet ingaan op individuele",
+  "link": "https://nos.nl/l/2644163"
+ },
+ {
+  "id": "4f997fc52d",
+  "datum": "2026-12-16",
+  "tijd": "13:20",
+  "nieuw": true,
+  "titel": "Politie vindt kruisbogen en meer wapens in woning in Goes na dreigement",
+  "bron": "Omroep Zeeland",
+  "verzameld_via": "Omroep Zeeland",
+  "soort": "Nieuwsbericht",
+  "regio": "Zeeland",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "wapen",
+   "woning"
+  ],
+  "samenvatting": "Na een doorzoeking van de woning zijn er meerdere wapens gevonden.",
+  "link": "https://www.omroepzeeland.nl/nieuws/19040646/politie-vindt-kruisbogen-en-meer-wapens-in-woning-in-goes-na-dreigement"
+ },
+ {
+  "id": "03a04dd65d",
+  "datum": "2026-12-16",
+  "tijd": "13:03",
+  "nieuw": true,
+  "titel": "Steekpartij in Haaren, vrouw met spoed naar ziekenhuis",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "arbeidsmigranten"
+  ],
+  "samenvatting": "Bij een steekpartij aan de Raamse Akkers in Haaren is een vrouw gewond geraakt. Het slachtoffer is met spoed naar het ziekenhuis gebracht. De politie is op zoek naar een verdachte, die nog altijd voortvluchtig is. De steekpartij vond plaats op het terrein van het voormalige landgoed Haarendael. Daar wonen momenteel arb",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039294/steekpartij-in-haaren-vrouw-met-spoed-naar-ziekenhuis"
+ },
+ {
+  "id": "421f6f921c",
+  "datum": "2026-12-16",
+  "tijd": "12:30",
+  "nieuw": true,
+  "titel": "In Belgrado zijn 15 mensen gearresteerd op verdenking van het witwassen van 40 miljoen euro in de IT-sector",
+  "bron": "KoSSev",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "In Belgrado zijn 15 mensen gearresteerd op verdenking van het witwassen van 40 miljoen euro in de IT-sector KoSSev",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3VXVVFMZm5DQW5YNnEzcU5fUW9YbmZBVVVuTGV3dWl6dFk1cjdkbzVuemM3SFVVZlpfNGJ0b1NmVzRJM2N4Y1lqdjJiU0tDc3VtT3pjUnVuQnB4VXpyVDhHNk9fdC01WHJLWkMtSUVFTTkyX1BTckVPTjlaMEE0ZjhRTV9rUHdoUV91bFc2RlZYQ3luTjlranEybm0ydmZuN3ZMNVpB?oc=5"
+ },
+ {
   "id": "1e0667a4c2",
   "datum": "2026-12-16",
   "tijd": "12:08",
@@ -36,25 +778,6 @@
   ],
   "samenvatting": "Drie Assenaren aangehouden voor betrokkenheid bij drugslab in Bovensmilde Drenthe.nieuws.nl",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3otNEhTSUVSOVRvMHR5YTNXdzVzX3g0OE5xTllnc2FGRlhZSEJzNTQyUG5MM1doT2d5MVgzUGl0d2lIUlJtSWdwSFdleGVKLTc1em9ZNTBoY0lCSDNMc2ROU18zU0Y2akxSODdTeDF0bWFxZGxnSlJRS1V2YTdjN0NsOGJzaExxVERtdlJqa1Zyd25nM3FXR0F4ODJ1aGtMN25sU3lB?oc=5"
- },
- {
-  "id": "56e7ea2332",
-  "datum": "2026-12-16",
-  "tijd": "11:58",
-  "nieuw": true,
-  "titel": "Cas (6) doodgereden tijdens oud en nieuw: 240 uur taakstraf geëist",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "vuurwerk"
-  ],
-  "samenvatting": "Het is dertien minuten over twaalf op nieuwjaarsnacht. Op straat is het feest en wordt vuurwerk afgestoken. Ook Khalil K. heeft iets te vieren. Hij is net 24 jaar geworden en rijdt naar zijn zus om daar zijn verjaardag te vieren. Maar op de Noordsingel in Bergen op Zoom gaat het gruwelijk mis. Hij rijdt de 6-jarige Cas",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039286/cas-6-doodgereden-tijdens-oud-en-nieuw-240-uur-taakstraf-geeist"
  },
  {
   "id": "c1a1ed5042",
@@ -86,34 +809,34 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Bibob & bestuurlijke aanpak",
    "Buitengebied & recreatie"
   ],
   "tags": [
-   "vakantiepark",
-   "vergunning"
+   "vakantiepark"
   ],
   "samenvatting": "Chaleteigenaren van het gesloten vakantiepark Prinsenmeer moeten van Peter Gillis alsnog betalen voor 2024, terwijl het park toen dicht was. Dinsdag kregen ze daarover een brief van zijn advocaat. In de brief dreigt de advocaat met vervolgstappen. De eigenaren noemen het onbeschoft. “Wij zijn al genoeg gedupeerd doorda",
   "link": "https://www.omroepbrabant.nl/nieuws/6039264/gillis-park-gesloten-chaleteigenaren-krijgen-toch-rekening-wat-een-lef"
  },
  {
-  "id": "0ff01adff5",
+  "id": "cb6b31ed6b",
   "datum": "2026-12-16",
-  "tijd": "10:40",
+  "tijd": "10:49",
   "nieuw": true,
-  "titel": "Efteling doet aangifte tegen TikTokker die 's nachts Python beklom",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
+  "titel": "Drie mannen aangehouden in onderzoek naar drugslab Bovensmilde, vier panden in Groningen en Assen doorzocht",
+  "bron": "112 Groningen",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
   "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
+  "regio": "Landelijk",
   "dossiers": [
-   "Geweld, liquidaties & bedreiging"
+   "Drugsproductie & labs",
+   "Vastgoed & huisvesting"
   ],
   "tags": [
-   "beveiliging"
+   "drugslab",
+   "pand"
   ],
-  "samenvatting": "De Efteling doet aangifte tegen de TikTokker die dinsdagnacht het park binnendrong en tijdens een livestream in de Python klom. Een woordvoerder van het attractiepark noemt de stunt op 29 meter hoogte \"levensgevaarlijk\". De Efteling wil met de aangifte vooral een signaal afgeven. \"Doe dit niet\", waarschuwt het park. \"W",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039268/efteling-doet-aangifte-tegen-tiktokker-die-s-nachts-python-beklom"
+  "samenvatting": "Drie mannen aangehouden in onderzoek naar drugslab Bovensmilde, vier panden in Groningen en Assen doorzocht 112 Groningen",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOENrQnFJdlVzZ2dxb3BKd0J2Ym1tRTl1Sl85bGhkTkdYQ0tPamxmVGt4OFZGN05aSnRCWW9kUDZQVUtQT0R1cjR4MVlkblFLTzZZWFRza1JEUWw1RGFZeW93bURkQ0hEU0ZKckhXa3RfSlV3SzZzQzRUVkF1V3BvQW1maUJWVG9oZDVkREhtcUphQU41bDN6Q3dpNW5Xdkx3N095cnRwUm52enF0Z1dKbkJxd0twdWZ4M3VEV0FEdldnclJ0SGlrX09HUjNRUEV4ZGt3MDZUQUkxd3BqNzBJaUdB?oc=5"
  },
  {
   "id": "adfe4ef553",
@@ -167,18 +890,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Geweld, liquidaties & bedreiging",
-   "Milieucriminaliteit & afval",
    "Vastgoed & huisvesting"
   ],
   "tags": [
-   "beveiliging",
-   "grond",
-   "huurwoning",
-   "pand",
-   "vergunning",
-   "woning"
+   "pand"
   ],
   "samenvatting": "De eigenaren van het voormalige ASQ-pand aan de Randstad in Almere moeten 150.000 euro aan dwangsommen betalen aan de gemeente. Dat heeft de rechter bepaald. Zij hebben niet genoeg maatregelen getroffen om te voorkomen dat het leegstaande pand kan worden betreden. Het pand staat al ongeveer acht jaar leeg en is inmidde",
   "link": "https://www.omroepflevoland.nl/nieuws/535558/rechter-is-onverbiddelijk-eigenaren-van-markant-leegstaand-pand-moeten-150.000-euro-aan-dwangsommen-betalen"
@@ -232,12 +947,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Autobranche & garages",
-   "Wapens, explosieven & vuurwerk"
+   "Autobranche & garages"
   ],
   "tags": [
-   "garage",
-   "vuurwerk"
+   "garage"
   ],
   "samenvatting": "Voor de vondst vorige week van 600 illegale Cobra's in een garagebox aan de Bellinistraat in Tilburg, heeft de politie een 23-jarige man uit die stad opgepakt. De man werd zaterdag aangehouden, maar de politie heeft dit woensdag bekendgemaakt. Volgens de politie kan een ontploffing van zo'n grote hoeveelheid Cobra's ve",
   "link": "https://www.omroepbrabant.nl/nieuws/6039166/600-illegale-cobras-gevonden-in-garagebox-tilburger-23-opgepakt"
@@ -246,7 +959,7 @@
   "id": "4073871cd4",
   "datum": "2026-12-16",
   "tijd": "08:14",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "‘Adolescentenstrafrecht leidt niet tot gewenste effect, maar biedt jongvolwassenen wel kansen’ - WODC - Wetenschappelijk Onderzoek- en Datacentrum",
   "bron": "WODC",
   "verzameld_via": "WODC",
@@ -263,7 +976,7 @@
   "id": "398a56dca8",
   "datum": "2026-12-16",
   "tijd": "07:45",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Waterstofleiding wordt uit de grond gehaald, onderzoek gaat nog verder",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -279,50 +992,10 @@
   "link": "https://www.rijnmond.nl/nieuws/2300641/waterstofleiding-wordt-uit-de-grond-gehaald-onderzoek-gaat-nog-verder"
  },
  {
-  "id": "4686808678",
-  "datum": "2026-12-16",
-  "tijd": "06:55",
-  "nieuw": true,
-  "titel": "Noordoostpolder - Duizenden baby's, een klein team en korte lijntjes: oud-gynaecoloog Henk Vonsée blikt met glimlach terug",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "pand",
-   "woning"
-  ],
-  "samenvatting": "\"Het is een beetje anders, maar niet heel veel anders. Dit is gewoon nog zoals het was. Ik kan zo weer beginnen.\" In de jaren negentig werkte Henk Vonsée als gynaecoloog in het Dokter Jansenziekenhuis in Emmeloord. Dat wordt nu gesloopt en daarom neemt Vonsée nog één keer een kijkje bij zijn voormalige werkplek. Belang",
-  "link": "https://www.omroepflevoland.nl/nieuws/535448/duizenden-baby's-een-klein-team-en-korte-lijntjes:-oud-gynaecoloog-henk-vonsee-blikt-met-glimlach-terug"
- },
- {
-  "id": "f5e8e19ce3",
-  "datum": "2026-12-16",
-  "tijd": "06:33",
-  "nieuw": true,
-  "titel": "Dronten - Psychiaters en gedragsdeskundigen worden gehoord bij hoger beroep fatale schietpartij Blaasbalg",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Geweld, liquidaties & bedreiging"
-  ],
-  "tags": [
-   "doodgeschoten",
-   "moord"
-  ],
-  "samenvatting": "Het hoger beroep over de dodelijke schietpartij aan de Blaasbalg in Dronten dient waarschijnlijk pas volgend jaar zomer. Dat verwacht het gerechtshof Leeuwarden-Arnhem. Een man en een vrouw staan dan opnieuw terecht voor hun rol bij het incident waarbij in september 2024 een Drontenaar werd doodgeschoten en een andere ",
-  "link": "https://www.omroepflevoland.nl/nieuws/535573/psychiaters-en-gedragsdeskundigen-worden-gehoord-bij-hoger-beroep-fatale-schietpartij-blaasbalg"
- },
- {
   "id": "a2d0c49f4f",
   "datum": "2026-12-16",
   "tijd": "06:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Steeds meer steun voor vuurwerkverbod, burgemeester van Apeldoorn ziet positieve veranderingen",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -340,36 +1013,10 @@
   "link": "https://www.gld.nl/nieuws/8558912/steeds-meer-steun-voor-vuurwerkverbod-burgemeester-van-apeldoorn-ziet-positieve-veranderingen"
  },
  {
-  "id": "c797b63c66",
-  "datum": "2026-12-16",
-  "tijd": "05:45",
-  "nieuw": true,
-  "titel": "Peter Gillis ook weg uit België: 'Alles verkopen en focus op Kroatië'",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Buitengebied & recreatie",
-   "Milieucriminaliteit & afval"
-  ],
-  "tags": [
-   "burgemeester",
-   "camping",
-   "erf",
-   "grond",
-   "vakantiepark",
-   "vergunning"
-  ],
-  "samenvatting": "Peter Gillis verliest vakantiepark Blauwe Meer in het Belgische Lommel. Burgemeester Bob Nijs laat aan Omroep Brabant weten dat in mei 2029 de erfpacht vervalt en dat de Stad Lommel niet wenst te verlengen. Gillis zegt op zijn beurt dat hij zijn Vlaamse parken wil verkopen en zich wil focussen op een nieuw buitenlands ",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039104/peter-gillis-ook-weg-uit-belgie-alles-verkopen-en-focus-op-kroatie"
- },
- {
   "id": "9247f6bb93",
   "datum": "2026-12-16",
   "tijd": "05:06",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Auto en vrachtwagen botsen in tunnel",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -390,7 +1037,7 @@
   "id": "4bb02ac6c8",
   "datum": "2026-12-16",
   "tijd": "04:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Inbraak in de Efteling, TikTokker klimt bovenin Python en wordt aangehouden",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -409,7 +1056,7 @@
   "id": "3f3d560947",
   "datum": "2026-12-15",
   "tijd": "22:34",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - Explosie bij woning aan Roemeniestraat in Almere Poort, geen gewonden",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -430,7 +1077,7 @@
   "id": "23271128e4",
   "datum": "2026-12-15",
   "tijd": "22:20",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Marianne Thieme voorgedragen als nieuwe burgemeester van Renkum",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -449,34 +1096,10 @@
   "link": "https://nos.nl/l/2644083"
  },
  {
-  "id": "7451e24cbf",
-  "datum": "2026-12-15",
-  "tijd": "21:55",
-  "nieuw": true,
-  "titel": "Lelystad - Meisje ziet vermeende aanrander op haar BSO in Lelystad: het is de zoon van de juf",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Geweld, liquidaties & bedreiging",
-   "Jeugd & jonge aanwas",
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "beveiliging",
-   "jeugd",
-   "school",
-   "woning"
-  ],
-  "samenvatting": "Ze kreeg de schrik van haar leven toen een 19-jarige Lelystedeling opeens op haar BSO rondliep. Was dit niet de man die haar en haar vriendinnetje een tijdje terug aanrandde? \"Wie was die man?\", vraagt ze aan haar juf als hij eenmaal weg is. \"Dat is mijn zoon. Die kwam sleutels ophalen\", antwoordt zij. De twee meisjes ",
-  "link": "https://www.omroepflevoland.nl/nieuws/535555/meisje-ziet-vermeende-aanrander-op-haar-bso-in-lelystad:-het-is-de-zoon-van-de-juf"
- },
- {
   "id": "517c90fea9",
   "datum": "2026-12-15",
   "tijd": "21:46",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Burgemeester sluit vier panden en bergingen in Diemen na vondst van onder meer drugs - AT5",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -497,7 +1120,7 @@
   "id": "4c87668155",
   "datum": "2026-12-15",
   "tijd": "21:41",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Marianne Thieme wordt de nieuwe burgemeester van Renkum",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -516,7 +1139,7 @@
   "id": "78c3928ed3",
   "datum": "2026-12-15",
   "tijd": "21:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - 200 miljoen nodig voor High Tech Campus Almere, fastfoodrestaurants moeten wijken",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -538,7 +1161,7 @@
   "id": "a0f50cfb2e",
   "datum": "2026-12-15",
   "tijd": "21:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - McDonald's en KFC bij A6 Almere Haven moeten wijken voor High Tech Campus",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -546,42 +1169,21 @@
   "regio": "Flevoland",
   "dossiers": [
    "Bibob & bestuurlijke aanpak",
-   "Cocaine, haven & logistiek",
-   "Milieucriminaliteit & afval"
+   "Cocaine, haven & logistiek"
   ],
   "tags": [
    "burgemeester",
    "gemeenteraad",
-   "grond",
    "haven"
   ],
   "samenvatting": "Voor de High Tech Campus in Almere is in de komende jaren totaal zo'n 200 miljoen euro nodig en de twee fastfoodrestaurants bij de afslag Almere Haven van de A6 moeten wijken voor de komst van het onderzoeksinstituut. Dat schrijft het college van burgemeester en wethouders dinsdag aan de gemeenteraad. Waar het geld van",
   "link": "https://www.omroepflevoland.nl/nieuws/535540/mcdonald's-en-kfc-bij-a6-almere-haven-moeten-wijken-voor-high-tech-campus"
  },
  {
-  "id": "e7d9158ea1",
-  "datum": "2026-12-15",
-  "tijd": "19:11",
-  "nieuw": true,
-  "titel": "Traumaheli opgeroepen na ongeluk in Bosschenhoofd: inzittende zwaargewond",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Trustkantoren & rechtspersonen"
-  ],
-  "tags": [
-   "bestuurder"
-  ],
-  "samenvatting": "Een auto is dinsdagavond tegen een boom gereden in Bosschenhoofd. Een inzittende raakte zwaargewond en is door de brandweer uit de auto gehaald. Door de ernst van het ongeluk werd ook een traumahelikopter opgeroepen. Het ongeluk gebeurde op de Bredasebaan, de parallelweg langs de A58 bij Breda International Airport. Tr",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039112/traumaheli-opgeroepen-na-ongeluk-in-bosschenhoofd-inzittende-zwaargewond"
- },
- {
   "id": "af2116c5ca",
   "datum": "2026-12-15",
   "tijd": "19:01",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politiebonden vrezen explosieve agressie tegen agenten bij eerste vuurwerkverbod",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -603,7 +1205,7 @@
   "id": "28a3a5f9fb",
   "datum": "2026-12-15",
   "tijd": "18:53",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Verkracht en vastgehouden in huis: 'De mannen hebben zich beestachtig gedragen'",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -658,32 +1260,6 @@
   ],
   "samenvatting": "Juwelier aan Eerste Van Swindenstraat overvallen, politie zoekt naar vier jonge verdachten Het Parool",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVBORDUxdXc3ZUpUcTJNX0R0N2dEenVySVdsWXF0Z3I3R2NETUdxNlJpZE1xUDRZbUFmOVV2ZGFmdEZmOUd5aHJEVERPNC1sWEJub1hFbE5VY3dISHBzTU1CRk9mNERPTHRHYnFLbW5zRUd4Uk1SbXF2X1ZsNjAweUNtaHRVaVNCLXh2MXlsTzhwMG5xdDNKT0lnWmhhVnM5R3puVDBOQjZocUtLblg0bVRHS25DZjdKZDNZOVF2d2tZZTRxUndaY01Faw?oc=5"
- },
- {
-  "id": "a5396cc38b",
-  "datum": "2026-12-15",
-  "tijd": "17:48",
-  "nieuw": false,
-  "titel": "Joey wordt burgemeester en trouwt: 'Het wordt een heel bijzonder jaar'",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Buitengebied & recreatie",
-   "Corruptie & integriteit",
-   "Criminele samenwerkingsverbanden"
-  ],
-  "tags": [
-   "ambtenaar",
-   "burgemeester",
-   "gemeenteraad",
-   "organisatie",
-   "stal"
-  ],
-  "samenvatting": "Joey van Aken is voorgedragen als nieuwe burgemeester in de gemeente Halderberge. Dat maakte de gemeenteraad maandagavond bekend. Een dag later is de oud-wethouder van Bergen op Zoom druk met het beantwoorden van berichtjes. “Het is een ontzettende eer om in Halderberge te worden voorgedragen.” Samen met zijn partner z",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039102/joey-wordt-burgemeester-en-trouwt-het-wordt-een-heel-bijzonder-jaar"
  },
  {
   "id": "dd42042778",
@@ -1737,6 +2313,27 @@
   ],
   "samenvatting": "Zeven aanhoudingen bij inval in shishalounge in Eindhoven, politie onderzoekt witwassen en illegaal gokken Eindhovens Dagblad",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQankwSGxPbzlsdkM2MkhMWTdmZk1UcXJ6bFVhU0xOdnpuYzlJTGpSRFpuR05rd0FuVE11ZTlvYzlYODduakxvQm1LV1Z4QkVTQ1VwY210ekhJanhZNTJHaTQ1ZUVINjVlb1lKdjdJSmx5VE4tajVUUl9uN053Vk15T0pYY1BnUk5SRW56eU51Y2tLZ0xVZnhOUFo5QlJUTDBzTy1hM1pQZFplMjVBeUxYWXV0MzBYbGhtZEhvRFR2ZHotQ3NzMDc4cDc5LTFlNGVIcnJBdWpaUVdLTms?oc=5"
+ },
+ {
+  "id": "333d67dd0a",
+  "datum": "2026-12-14",
+  "tijd": "05:15",
+  "nieuw": false,
+  "titel": "Zeven aanhoudingen bij inval in shishalounge in Eindhoven, politie onderzoekt witwassen en illegaal gokken",
+  "bron": "AD.nl",
+  "verzameld_via": "Nieuws — Horeca, winkels & dienstverlening",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Horeca, winkels & dienstverlening",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "shishalounge",
+   "witwassen"
+  ],
+  "samenvatting": "Zeven aanhoudingen bij inval in shishalounge in Eindhoven, politie onderzoekt witwassen en illegaal gokken AD.nl",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdjlSdnlmQUZsOEhLZVluNzVpSkFnaEFmRkJsUE5wT2pBLVVrQVpjQ0R2dTBjRlpyMnVrenpPSjhjNVRaYVI1UlM1TzJLdFlBVzBCQTY1RjdXd0VhX2tPZkU5dmNTai1aQVBhMm1ablJMMzV1MzA5X3J5T0d6aXh3TnotLUhwRE9YRm8xaVk4SkIwNldjb2lkTmxUV3FoMml2cVF4TzFSZVhvb3liZ0RlbWFGQUlsSmlaZzk2WFVvMkRiSXRxQmZzUDNmUDNTSFljRFRlVDhZWXdHazA?oc=5"
  },
  {
   "id": "9237a60617",
@@ -16944,6 +17541,31 @@
   ],
   "samenvatting": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen BN DeStem",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUZTSGtrSHppekdyN3VTZldOZEducUtqRjQ2QVBRdW5uRVp0d29STlNJX3JaejNPaGNISVpZZTdwUmtBTnFGVW1FY3dfbUQ2V084M2I2QVVUNGlxTHA3VUZRcV9zdmRiVVgwRWhuY1huSFkxeDcxMlRHeGEwYlNQNVpVa1VES0Z4VE9NX2dzR0cyVnVXRzY0?oc=5"
+ },
+ {
+  "id": "19bf35cea1",
+  "datum": "2026-11-24",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Schooljuf en (ex-)ondernemers staan terecht voor opzetten van drugslab in villa",
+  "bron": "HBVL",
+  "verzameld_via": "Regio — zuid & oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Regio",
+  "dossiers": [
+   "Drugsproductie & labs",
+   "Jeugd & jonge aanwas",
+   "Ondernemers & weerbaarheid",
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bv",
+   "drugslab",
+   "ondernemers",
+   "school"
+  ],
+  "samenvatting": "Schooljuf en (ex-)ondernemers staan terecht voor opzetten van drugslab in villa HBVL",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNkxRNk5rRlJZc2piZ3Eybk5UUmZHUGQ2X1U5SzZYbEtDNFRVQ3M3ckl6Vjg4bVFLbndsWlZpSFp1UXFyWVZDMXJyX3V0NEw0V3p4Z09tVnV0cHg1eXZreWkxQkI2b0x1b1pkSHZEWU5VS0dTZkdTNGREYnNvR2YwUGxfbkhDOWgzRTM0Q3VSdVhHbmN5TUJVWEVvNWdCRk9fTUpHTUw2M0xtZ3JxOEtUQ2pBYTRrdDMzVjJGajNheWxEUVAza3p5SF9zWlZaWnpkanlvT0RmRk1XYjFMTmNBSg?oc=5"
  },
  {
   "id": "398a97f4d1",
@@ -46551,6 +47173,25 @@
   ],
   "samenvatting": "De politie doet op dit moment onderzoek naar een mogelijk steekincident in een woning aan de Meanderlaan in Middelburg.",
   "link": "https://www.omroepzeeland.nl/nieuws/18862264/politie-onderzocht-woning-na-melding-steekincident-middelburg"
+ },
+ {
+  "id": "2a66b9be8f",
+  "datum": "2026-10-15",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Twee Bredanaars aangehouden voor mensensmokkel vanuit Syrië naar Europa",
+  "bron": "BredaVandaag",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensensmokkel"
+  ],
+  "samenvatting": "Twee Bredanaars aangehouden voor mensensmokkel vanuit Syrië naar Europa BredaVandaag",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbGFqa21zbzBZdTN6LXRJZUQtSml6MzNldXR3UGJSM2owbmJqZElBdXZabktQUVdXOUh1cmttSUpUbTVpX0VQM1dzLXBzYldLaWxVRFpFWFB2cjhvX1pqUDB3Z3Q5V05ETTZONFg2WTFZVGUyYnh0UlhEN2VnSU5Xa1dPa0VIQmw3ODhKRTljZzBlc0RyMzVUSm5LRFdnWWxQaVJRMEt1a1g3cE04bFhjR1R5RlU?oc=5"
  },
  {
   "id": "97df8feacb",
@@ -105080,6 +105721,27 @@
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGNkQlJmc2hPcndpYVNGUk91XzcteTFud3l5WXV3d3MwNE9QTS1kQ3J3WW1KVW4yeWZCQ3gzVWxMTTI0MDNDOEw1bjl0Y3NnM1hjVVJwUFNJeTExQ1BjcDJ0dHlEcFlUdTk2NHNDZlloa1U5allYa0JXc0w3Z1JCekVnQzRQSncwMzJ2UjZxWjZuYjVuZEZzME9ITUg2UEZ5MERMWUdRQkEwODhVMF9NQVB2RFZDcjhycEd4bEJXRFo?oc=5"
  },
  {
+  "id": "45b0d03ce9",
+  "datum": "2026-03-03",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Inval bij twee zaken aan de Kruisstraat in Eindhoven in onderzoek naar witwassen, agenten laden vrachtwagen vol met spullen",
+  "bron": "Eindhovens Dagblad",
+  "verzameld_via": "Nieuws — Horeca, winkels & dienstverlening",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "vrachtwagen",
+   "witwassen"
+  ],
+  "samenvatting": "Inval bij twee zaken aan de Kruisstraat in Eindhoven in onderzoek naar witwassen, agenten laden vrachtwagen vol met spullen Eindhovens Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNGlTaEtyelNyaEpsSk13QkJ0MXVqYnd0NWtFUkZoelJzaDV4UTh0bEFQNVlJa3BYeXpFOTZGM0RqSDdvMWZsQ0ZfdktTSkhlRFoycXlMdTRLRkxlekljYzZaT3p1RW1wVVNzOVg1Qmhqc2lqdDhLM3pxMnBlZ2w4MFU1VVZYWTZQeGpWcW1DUmV3Zl9pRjFfTF90bU04R3NiZ2JINy1tTU51TUVlNWVZNjhxbkJzTEVrNG5BNjY1b01EN1JKSVJVbGxieDJtQVZCYU04d2piTFkwLW1DT3gwQTF2NmtQNy1EZHdoN0FzUE9kQQ?oc=5"
+ },
+ {
   "id": "5f050ff53d",
   "datum": "2026-02-27",
   "tijd": "08:00",
@@ -115873,6 +116535,25 @@
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzA1OUxwa1BJc1hiRGNpcVRPZ2ZhZmRiam5UemtnR1B0a3hyakpxdUxpeWVhNTlKNkhaSEM1VHZnRVBEWmUtYTVqNFpLUk5DcUtvcHZSbU9uWDl2U3VVbTZzd3hwMFNrVVlnS2hhZzBSTlh4R0IxbWJrSEQxeGJ0WGJjaW5BZ0ZWMEE?oc=5"
  },
  {
+  "id": "d29b44bb6b",
+  "datum": "2025-04-08",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Gotti smokkelde drugs uit een zeecontainer: 'Ik had niet lang nodig om erover na te denken'",
+  "bron": "bnnvara",
+  "verzameld_via": "Nieuws — Jeugd & jonge aanwas",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "container"
+  ],
+  "samenvatting": "Gotti smokkelde drugs uit een zeecontainer: 'Ik had niet lang nodig om erover na te denken' bnnvara",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3VXQ1NkUzlUaEVMOXY2U25LVUVLR0t5bkFMQlAtR3F0MUtLWTA1eVpUUTJoVWU4YXQ2dnZuZlB1MXRCUkxxdHJWTTU0NFFvMGRFNm5Nd3hHUmZfdjZpVllyX05Na0gzWjJlVXl6NnZERUFoWjBhTEp1MVVSeDNpQlFWMTBadXIyN0tSZHdFYnE?oc=5"
+ },
+ {
   "id": "1f461c65fc",
   "datum": "2025-04-07",
   "tijd": "07:00",
@@ -116675,6 +117356,25 @@
   ],
   "samenvatting": "“Er was zelfs geen wc... Ik denk dat dit toch elementair is”: huisjesmelkers uit Limburg krijgen fikse rekening gepresenteerd in rechtbank HLN",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVjJkeHdZNmNObDRSekM3SkczTjRhYlhzVlF1Nm42QmtNN2l5SUR5M0pzTVJLcDNkRGZ2TEZfNDg5LWt2b1dwUkVONmdVekhfeU9KSGhrdldqMnNXN3ZvZ1MtNkFLSk9QbFdaa21xdU1weEhDNE04b3hxWDh5OVA5RmdLSWZqcnpub1paTDM4ZndIMzRLQU5zQzRxMnEyTHltdlVONEkxUV85akU4bUw3ZU40d21DZ3JHN3hWaVpnXzZ4TWs5TGRmMzFFOURROEtFVUdZVHBaM1UxamxTOGVnRHF6M2UwNmtfVTVtNUpsNUQ4N1Y3Tl95LVJjMjA0ZnlmVWNoWQ?oc=5"
+ },
+ {
+  "id": "17dd759fc2",
+  "datum": "2025-03-04",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Ondermijning: Wat is het en hoe herken je het?",
+  "bron": "NOVO3",
+  "verzameld_via": "Nieuws — Vastgoed & huisvesting",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [
+   "ondermijning"
+  ],
+  "samenvatting": "Ondermijning: Wat is het en hoe herken je het? NOVO3",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0VRNlA5OE1ZcEFOa3pQeWx4SzNHajJaQUdsMkhyLVZVN2kyeEtWeTItbFQ5cFdDWU91OEFpcTFfWS02eFRvbUFBXzhjQzN0RjBoaHoyZ2xHbHRfbXkyanJ4TklEMFVqZ0ZYalpjZUx4WHBDQUVKWndoeUlzYm5uc2RSMVBucnVzVUVLSnJyNVVJZw?oc=5"
  },
  {
   "id": "400c6f369c",
@@ -125584,6 +126284,27 @@
   ],
   "samenvatting": "Drie woningen doorzocht in onderzoek naar drugshandel en witwassen Mijn Politie",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlExOGVsZExxaHkzbHV5dmluMlFodS1uN2gyZmdKSThHZTd1Ull4SWFVSnBtS2xNcmpMZkxBYzhRQjhHNGM0UjE3TGpwWE9ibExYNmN3NHRBdHZKN19PTmE4VzBVSlNfNmcySzQ0WHdBOGVjOVNYQVZhU3N1c0NWSnJxMlplVDlycG5VR1NhRmN2eUgyTm05REEwVjd5aV9BWmdMdWI2UXNXTzU5ZnZGR1AxR2R6NWt5?oc=5"
+ },
+ {
+  "id": "f127e8239f",
+  "datum": "2023-07-18",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Drie woningen doorzocht in onderzoek naar drugshandel en witwassen - Politie.nl",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen",
+   "woning"
+  ],
+  "samenvatting": "Drie woningen doorzocht in onderzoek naar drugshandel en witwassen Politie.nl",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWhHUVR5OEE3T0RuNDY2X2pPd3BFQi1tVEtYM1hmNFZBQnp0ZDhjWlZ6b0Z2VE1rQnFNUzRIY3FmQjBVT0twakdNWXR4bEUxaGdQOENCaTRVd2lUd2RPdmJ0ajI3OG1laG1LQnlTUFVvUjIxQ0pQN3lkQlpmRy1jdjhweEY3VXVXZDF6al9td2x0b0NLd1RacWpaSG45T292YXV1eTJNWVNXZ0dJMUs0S2U0UUg0Vkc2a0x6VGE3UGI4bzlNQXZXT2o4RUF4UWgw?oc=5"
  },
  {
   "id": "e9e52d32d1",
