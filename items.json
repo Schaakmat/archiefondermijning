@@ -362,7 +362,7 @@
   "id": "852fda0c89",
   "datum": "2026-12-17",
   "tijd": "16:08",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "3,5 jaar gevangenisstraf voor witwassen en belastingfraude",
   "bron": "Taxlive",
   "verzameld_via": "Nieuws — Witwassen & geldstromen",
@@ -381,7 +381,7 @@
   "id": "dacf6e04b8",
   "datum": "2026-12-17",
   "tijd": "15:32",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Dodelijke steekpartij school Dordrecht: een verdachte langer vast, andere weer op vrije voeten",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -400,7 +400,7 @@
   "id": "5b165a6a46",
   "datum": "2026-12-17",
   "tijd": "15:21",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Bant - Verkeersproblematiek A6 Bant: 'Wekelijks overleg en tellingen op binnenwegen'",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -419,7 +419,7 @@
   "id": "f424b37cdc",
   "datum": "2026-12-17",
   "tijd": "15:17",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gaslek bij tankstation 't Haasje langs A2 bij Maarheeze, afrit afgesloten",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -438,7 +438,7 @@
   "id": "c6b58c6e91",
   "datum": "2026-12-17",
   "tijd": "15:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Vijf beveiligers Breda Barst schuldig aan dood festivalbezoeker (37)",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -457,7 +457,7 @@
   "id": "e114d767dc",
   "datum": "2026-12-17",
   "tijd": "15:08",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Celstraffen tegen drie mannen van een synthetische drugsbende met labs in Leiden en Voorhout",
   "bron": "Leidsch Dagblad",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -478,7 +478,7 @@
   "id": "35c9e1b9a7",
   "datum": "2026-12-17",
   "tijd": "14:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Schoenenmuseum Waalwijk krijgt jaar extra voor nieuw beleid met minder geld",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -499,7 +499,7 @@
   "id": "19f939a33f",
   "datum": "2026-12-17",
   "tijd": "14:26",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Oud-ambtenaar gemeente Amsterdam krijgt 9 jaar cel voor corruptie",
   "bron": "ZeelandNet, startpagina van Zeeland",
   "verzameld_via": "Nieuws — Corruptie & integriteit",
@@ -519,7 +519,7 @@
   "id": "060bf7fa93",
   "datum": "2026-12-17",
   "tijd": "14:25",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man (70) gewond door schot met luchtdrukwapen: verdachte (28) opgepakt",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -538,7 +538,7 @@
   "id": "e556f06543",
   "datum": "2026-12-17",
   "tijd": "14:11",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Corrupte ambtenaar Amsterdam krijgt 9 jaar cel voor lekken adressen aan onderwereld",
   "bron": "StadIndex.nl",
   "verzameld_via": "Nieuws — Corruptie & integriteit",
@@ -554,35 +554,10 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZG9LaVQzc3oxSEIyUGdlbVZFZEltMG9LMjNhY2FmOHRnZVVUN2Y0aWt1SHI5d0g2cUJMTUp5V3dmeGk3VEd1YWJMNW5HczFqZXdKVXZadWhKTXkxVkdmdlVkalRWSURJbHpjTENlU1drNTBqRE1ySzEtOVQ0cTNtRnplaTY3UHdnVlZTbE15REgzNlRVakZ4cjNETHh4enNmRVUySnh4bW4yTjZo?oc=5"
  },
  {
-  "id": "e2837f6748",
-  "datum": "2026-12-17",
-  "tijd": "14:05",
-  "nieuw": true,
-  "titel": "'Het blijft escaleren', burgemeester sluit huis na explosies en beschieting",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Geweld, liquidaties & bedreiging",
-   "Vastgoed & huisvesting",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "burgemeester",
-   "explosie",
-   "geweld",
-   "woning"
-  ],
-  "samenvatting": "Een brandbom bij de voordeur, kogelgaten in de gevel en een auto die in vlammen opgaat. Bewoners van het Jozef Israëlsplantsoen in Drunen zijn dit jaar al meerdere keren opgeschrikt door geweld. Voor burgemeester Willemijn van Hees is de maat vol: het huis waar het geweld zich op richt, gaat voor drie maanden dicht. De",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039573/het-blijft-escaleren-burgemeester-sluit-huis-na-explosies-en-beschieting"
- },
- {
   "id": "444ec0581e",
   "datum": "2026-12-17",
   "tijd": "13:48",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Flevoland - Haast rond nieuw buscontract zit Flevolandse Staten niet lekker",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -2500,6 +2475,23 @@
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJra3VRT0pWQ2F3Q0ViWFlJUW41blhubzJZdEEwWklzamZ0NnRrVDZ5MDBZNE9zeVA1OG5tUHNEcGlIWjZXNHdKajkwZ1RCZ0JQSFcxdXBSVzJmQ2RCTWdyeDFoMUVIYXNwalJGcV95djZBUXVKb0MyZlB2QVRFYU5fUElianIxUEpXWlIycWpJUkhHYTE1STd3d2puUjdueVE?oc=5"
  },
  {
+  "id": "23d689eeef",
+  "datum": "2026-12-15",
+  "tijd": "09:23",
+  "nieuw": false,
+  "titel": "hbo-bachelor rechercheur (3 jaar) - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "hbo-bachelor rechercheur (3 jaar) Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUHRQOUl1OFJHQ2IzamZmX2lXTXBuWDlqaTBibmM1U3YySF9nSFl4S2o3U2tZMVIyRnZxRmdaX0pRMWJuU3l1V1NxWUI4c01wQ2JmZDFQcFhQLTN3ZzFWM2hYZl9ZTTFBeGV6QWhCZkhRTUM4SWM4cnF3cTNsQlVWSGVHa2p0ZW05Q0pMSQ?oc=5"
+ },
+ {
   "id": "8ca13ea91b",
   "datum": "2026-12-15",
   "tijd": "08:30",
@@ -4079,6 +4071,25 @@
   "tags": [],
   "samenvatting": "operationeel specialist A financieel - Districtsrecherche Helmond - Bekijk de vacatures Kom bij de politie",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmEzVUlBZkJxRGpNOUpVeVVkbFUyWFFUdjlrRW1jSHhFZmFabUoxRDZFeFJUY2MwaVluSlNDZ0Z5NHB1SURSSTN4S0swektYQnAzcmhRNC04X2h6N2JGLVRsdE5FNUpwelVoZktFT0hZZFlSOXNvS252WjZUNTFick81dE9rcW5PMGM1TWhtU3F1Wm90MHBXRjZQWkFGcTlKa05XN0xKVFRzTnVBUTlBWFduNmZwUQ?oc=5"
+ },
+ {
+  "id": "d59c087d67",
+  "datum": "2026-12-12",
+  "tijd": "00:02",
+  "nieuw": false,
+  "titel": "Arrestatieteam valt binnen op erf bij Eede, minstens één aanhouding",
+  "bron": "Omroep ZVL",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "erf"
+  ],
+  "samenvatting": "Arrestatieteam valt binnen op erf bij Eede, minstens één aanhouding Omroep ZVL",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlUtZXFHTWRlak1EQjlCd3dramd2NVVPYjFCLVZEb2RELUxKMjJuZk1BRU8wUFo1Zmk0RG9Sb25ab1pLUkFYbVpKVDlTeFlJOUgxUWVLd2lHUDRLMzkwWl9OdFRhbjJEaExWdDZaWmxmeFdnYkR0X0c1ZWRIUFhuWmNIMVBBYlBfSmxoOERGZEZac2loa2xPOC1aWk5Makk?oc=5"
  },
  {
   "id": "ca1aa80b95",
@@ -12345,6 +12356,23 @@
   ],
   "samenvatting": "AI zwengelt ook mensenhandel aan MO* Magazine",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INEFQX3dhLUtIUUZSVUdPT1FOd3I0LXA2MjhPNnB3dEo3emVBa1JLY2JMeU9CVG1VWkFUU0k5UHN2X0JTTjEwU1BENmttenFlTmV3N1Z6dkMzNFBHSkxvd2c5WVI4TGNq?oc=5"
+ },
+ {
+  "id": "f11d311c23",
+  "datum": "2026-12-01",
+  "tijd": "15:37",
+  "nieuw": false,
+  "titel": "politieopleiding tot agent - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "politieopleiding tot agent Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbndDdkZGRjVaNFZBLWxGS0RGSmtoYWlWaF83X01LaHdXMnZWbzczd2lOZHJrUkkzWEV2UExCTU5uVWVybFY3N2pia29kUXZkaWpPaXh1cVR1X1EzOEdVUWxRT3FJWlhTMXZPYTlzd3VESzRCQnJJbWVOb0xlaUxaSFZzZWJhYTlQV3JzS0o2RVUzUDhIX0E?oc=5"
  },
  {
   "id": "01a7d3b8bc",
@@ -24903,6 +24931,25 @@
   ],
   "samenvatting": "Burgemeester sluit woning in Nuenen na vondst van hennepkwekerij De Gelderlander",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWhOMUw4NTB6dzZtcXVyRmRBOF84VU5rTmVqVEhneEV0OWFkdERoamFmYUxNb0F6MnpTdE9TQXpLV0JranBfam9LbzBvREpZM2NSRzRaSWJJY1pvblBjUVhveS1FUXRzN2I2UktLMmY0c2IwUm1aZnRfbnhGU0I4MUJzTllwbGNITjNfd3YzbjNFTE9RY0lCbWxfTFR4c25uUEVuYXFGQnNOdlFaeGJLbEN4TUlpdzRySU42M3VzNlVmNFdUQ1RabDlkLXhRZw?oc=5"
+ },
+ {
+  "id": "8dbd16373e",
+  "datum": "2026-11-15",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Is het mogelijk om cryptovaluta te traceren?",
+  "bron": "Vietnam.vn",
+  "verzameld_via": "Nieuws — Crypto & digitaal geld",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Crypto & digitaal geld"
+  ],
+  "tags": [
+   "cryptovaluta"
+  ],
+  "samenvatting": "Is het mogelijk om cryptovaluta te traceren? Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRMElxYXBzQlhIUzE1ZGxlYWdTQ0UyYzhZNjdzeVEzSTZYcnpaWjJFXzk3V2lncjB0dGw2MEFnQi1xZXdpVDV3NmNkQ29aWmhidWdzUWFoWVEzWHE4R016YWpLcw?oc=5"
  },
  {
   "id": "47ae46dfd4",
@@ -111438,6 +111485,25 @@
   ],
   "samenvatting": "Politie vindt hennepkwekerij met 400 planten aan Karspeldreef, woning 3 maanden dicht AT5",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRmphcHZRbXQ3TmFJUk9ENm9aZUNPcUhuWXJEMWpfQjlmWTVQZEdFMTF2eDMxZHpWdmt2ZTZJemNfMWgxNnZvajY2V01aUDA2d200a3NmeGVqQ196N3JOTUlldHFqeDFsbW1IZUlTX3RBbGhXQ25IN0NLbVRCVVBjdGUtalN6Y0N5YS1TUjFnSGNzRVM2WjN4QU5iNy1DZEdKMTNGRkhYcFAya2MyLTROaG1aMHMyUWc4U3RDQw?oc=5"
+ },
+ {
+  "id": "0e34150a49",
+  "datum": "2025-11-20",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Aanwijzing voor trustkantoor Pan-Invest B.V. in 2021 vanwege vastgestelde tekortkomingen in SIRA en cliëntenonderzoek",
+  "bron": "De Nederlandsche Bank",
+  "verzameld_via": "Nieuws — Trustkantoren & rechtspersonen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "trustkantoor"
+  ],
+  "samenvatting": "Aanwijzing voor trustkantoor Pan-Invest B.V. in 2021 vanwege vastgestelde tekortkomingen in SIRA en cliëntenonderzoek De Nederlandsche Bank",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbHR1Q2dYLXhwQW1xMTZMcjdNMldQRmt6dVJDbFhtOFZKdjFvYUdNRENjMlNXXzVIZ1RNbWZoUVVJWk1EbG05aFBJNEplV056TXVqVk4yLWxyOF9Xa1QxOThGS3ZXMDNVREZlOUZMVGJGRDQwaWRSTWwzY0dCR0RzU0d5dEFWeW8tUzFkbEdmUUhTdGVGOHUzWFVXZDBKcmxCTHVSMWJHdDd1WkYtTGxsR3ZNcmEwVFhvZHYzLUFab1F5ZXpwZFdQb2d1em8wcW00MWw1bTFqVlFOU3QwX1luWFdOSUtiTEFGTm1qdEtVZGFxS18xc2ZqLXJvTWZjOFV3QkI1YkdNb2Q5UQ?oc=5"
  },
  {
   "id": "89974cd553",
