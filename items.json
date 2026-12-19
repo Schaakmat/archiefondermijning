@@ -1,5 +1,91 @@
 [
  {
+  "id": "7d6f45571b",
+  "datum": "2026-12-19",
+  "tijd": "08:30",
+  "nieuw": true,
+  "titel": "Lelystad - Toeslagenouder Kristie Rongen uit Lelystad: 'Ze houden ons niet klein, wij komen hier bovenop'",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Milieucriminaliteit & afval",
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "grond",
+   "toeslagen"
+  ],
+  "samenvatting": "Voor Kristie Rongen uit Lelystad is het toeslagenschandaal nog lang geen verleden tijd. Het herstel van de schade die zij en duizenden andere ouders hebben opgelopen, loopt volgens haar vast. Terwijl de aandacht voor de affaire afneemt, wachten veel gedupeerden nog altijd op een oplossing. \"Het maakt me boos. Wij zijn ",
+  "link": "https://www.omroepflevoland.nl/nieuws/536002/toeslagenouder-kristie-rongen-uit-lelystad:-'ze-houden-ons-niet-klein-wij-komen-hier-bovenop'"
+ },
+ {
+  "id": "d31435631b",
+  "datum": "2026-12-19",
+  "tijd": "07:00",
+  "nieuw": true,
+  "titel": "Stroomuitval en platgelegde banken: zorgen over ontwrichtende AI-aanvallen",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Criminele samenwerkingsverbanden",
+   "Geweld, liquidaties & bedreiging",
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "beveiliging",
+   "nctv",
+   "netwerk",
+   "organisatie",
+   "supermarkt",
+   "toezichthouder"
+  ],
+  "samenvatting": "Van verschillende kanten komen er waarschuwingen dat er binnen enkele weken of maanden een gevaarlijk incident zou kunnen plaatsvinden. Op de G20-top in Miami waren het deze week de Finse president Alexander Stubb en de Britse premier Andy Burnham die ervan overtuigd zijn dat AI binnenkort hele samenlevingen kan ontwri",
+  "link": "https://nos.nl/l/2644598"
+ },
+ {
+  "id": "5c2ed4033b",
+  "datum": "2026-12-19",
+  "tijd": "05:53",
+  "nieuw": true,
+  "titel": "Auto's in vlammen op • brand bij zwembad",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8560120/autos-in-vlammen-op-brand-bij-zwembad"
+ },
+ {
+  "id": "7f36b67bd3",
+  "datum": "2026-12-19",
+  "tijd": "04:48",
+  "nieuw": true,
+  "titel": "Is het probleem van zorgfraude in Twente echt zo groot als we denken?",
+  "bron": "1Twente",
+  "verzameld_via": "Nieuws — Zorgfraude & sociale zekerheid",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "zorgfraude"
+  ],
+  "samenvatting": "Is het probleem van zorgfraude in Twente echt zo groot als we denken? 1Twente",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEdGSzRkYnJFZFFzOVdVMXdxSU02M3Vod1BxYXVIdVRuNUp4b01tS3NZbHVnc3RLNk8xV0JyTlo4SzdZd2FETDRnZXJRN1AzZW93UXVjNkVaRWFvSTllZmRiZmhWWExfdklYQWZZZTE1MUFZbWkwR01rNFBacXFacm5pUzdGNW5tbWd6MlUwOWtLWGx5QnZWT244ZEd1MjJtcHJDd1ZiOFBubTA?oc=5"
+ },
+ {
   "id": "b8e704b4d7",
   "datum": "2026-12-19",
   "tijd": "01:46",
@@ -29,11 +115,9 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Cocaine, haven & logistiek",
    "Geweld, liquidaties & bedreiging"
   ],
   "tags": [
-   "drugssmokkel",
    "moord"
   ],
   "samenvatting": "Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd kan worden voor de moord op Natalee Holloway. Dat meldt het OM. De moeder van Holloway deed afgelopen maart in Nederland aangifte van moord en/of doodslag tegen Van der S",
@@ -61,30 +145,11 @@
   "link": "https://nos.nl/l/2644581"
  },
  {
-  "id": "b9a6a10485",
-  "datum": "2026-12-18",
-  "tijd": "20:56",
-  "nieuw": true,
-  "titel": "Poging tot overval bij pizzazaak in Tilburg, overvallers slaan op de vlucht",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "wapen"
-  ],
-  "samenvatting": "Overvallers hebben vrijdagavond geprobeerd een overval te plegen bij een pizzazaak aan de Wandelboslaan in Tilburg. Het lijkt er niet op dat de daders iets buit hebben gemaakt. Ze zijn gevlucht en de politie is op zoek naar getuigen. Agenten zijn naar de pizzazaak toegekomen en doen onderzoek. Het is niet duidelijk of ",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039844/poging-tot-overval-bij-pizzazaak-in-tilburg-overvallers-slaan-op-de-vlucht"
- },
- {
-  "id": "4917353ac6",
+  "id": "267251f6bd",
   "datum": "2026-12-18",
   "tijd": "20:03",
   "nieuw": true,
-  "titel": "Man vlucht voor politie en blijkt nog gevangenisstraf open te hebben staan",
+  "titel": "Automobilist stapelt fout op fout en wordt na achtervolging aangehouden",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
   "soort": "Nieuwsbericht",
@@ -98,7 +163,7 @@
    "kentekens"
   ],
   "samenvatting": "Een automobilist is vrijdagochtend gevlucht voor de politie toen hij een stopteken kreeg ter hoogte van de Willem de Zwijgerweg in Best. Agenten zetten de achtervolging in en wisten hem aan te houden. De man bleek geen rijbewijs te hebben, onder invloed van drugs te zijn en nog een gevangenisstraf open te hebben staan.",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039837/man-vlucht-voor-politie-en-blijkt-nog-gevangenisstraf-open-te-hebben-staan"
+  "link": "https://www.omroepbrabant.nl/nieuws/6039837/automobilist-stapelt-fout-op-fout-en-wordt-na-achtervolging-aangehouden"
  },
  {
   "id": "48ed9f51c1",
@@ -240,7 +305,7 @@
   "id": "fb9775edf5",
   "datum": "2026-12-18",
   "tijd": "18:07",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man (71) uit Enkhuizen veroordeeld voor mensensmokkel met zeilboot vanaf Texel",
   "bron": "NH Nieuws",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -259,7 +324,7 @@
   "id": "d0734a8283",
   "datum": "2026-12-18",
   "tijd": "18:07",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man (71) uit Enkhuizen veroordeeld voor mensensmokkel met zeilboot vanaf Texel",
   "bron": "NH Nieuws",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -378,35 +443,6 @@
   ],
   "samenvatting": "Maatregelen tegen femicide In het Verenigd Koninkrijk kan het al: bij de politie opvragen of je partner of ex ooit is veroordeeld voor geweld. Na Australië en Canada wil ook Nederland een voorbeeld nemen aan de Britten. Het is één van de maatregelen waarmee het kabinet iets wil doen aan partnergeweld en femicide. Te ga",
   "link": "https://nos.nl/l/2644534"
- },
- {
-  "id": "e04b71bfe1",
-  "datum": "2026-12-18",
-  "tijd": "15:59",
-  "nieuw": false,
-  "titel": "Flevoland - Er mag straks meer op voormalige boerenerven, maar niet alles",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Arbeidsuitbuiting & mensenhandel",
-   "Beleid, wetgeving & toezicht",
-   "Buitengebied & recreatie",
-   "Criminele samenwerkingsverbanden",
-   "Milieucriminaliteit & afval",
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "arbeidsmigranten",
-   "bende",
-   "boerderij",
-   "erf",
-   "grond",
-   "makelaar"
-  ],
-  "samenvatting": "Het wordt in de nabije toekomst makkelijker om te wonen en niet-agrarische bedrijfsactiviteiten op te zetten op voormalige boerenerven. Provinciale Staten hebben ingestemd met een nieuwe concept-verordening, die binnenkort ter inzage wordt gelegd voor reacties. In de loop van 2027 wordt de verordening definitief vastge",
-  "link": "https://www.omroepflevoland.nl/nieuws/535981/er-mag-straks-meer-op-voormalige-boerenerven-maar-niet-alles"
  },
  {
   "id": "55b8b8112c",
@@ -658,6 +694,25 @@
   "link": "https://nos.nl/l/2644516"
  },
  {
+  "id": "604e5de7fa",
+  "datum": "2026-12-18",
+  "tijd": "15:06",
+  "nieuw": false,
+  "titel": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland",
+  "bron": "Headliner.nl",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
+ },
+ {
   "id": "ecb12fdc67",
   "datum": "2026-12-18",
   "tijd": "15:01",
@@ -907,27 +962,6 @@
   ],
   "samenvatting": "Moeder en zus Bolle Jos veroordeeld voor witwassen De Telegraaf",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTJ6S3YzSmo1N0dvVTI3SkZXYWc0U3Q2NFFWQ1VNbm92TFp4V0hOcGVZbFNXUGtKX3JWWGZvOWdjQS1FVXZQekpaWmxxTVo5YjdSODZCWUROa2poQ1hna0VuR3FSaUxia2JkeGhGY3NUam04STRRaWREdUw1V0N6cTdjMFkyMFFadHltNkRrTkN4b2J0a0ctdmtkbGZ5S0R3blBN?oc=5"
- },
- {
-  "id": "e08eba5fec",
-  "datum": "2026-12-18",
-  "tijd": "13:00",
-  "nieuw": false,
-  "titel": "Hond Roef beet mensen en honden, maar hoeft toch geen muilkorf om",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Buitengebied & recreatie"
-  ],
-  "tags": [
-   "burgemeester",
-   "erf"
-  ],
-  "samenvatting": "Hond Roef uit Gassel heeft meerdere keren mensen en andere honden gebeten. Toch hoeft hij geen muilkorf om. Volgens de Raad van State ligt de oorzaak van het bijten niet bij de hond, maar bij een jarenlange ruzie tussen zijn baasje en een buurtgenoot. De twee baasjes wonen aan dezelfde weg in Gassel. De buurman van Roe",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039794/hond-roef-beet-mensen-en-honden-maar-hoeft-toch-geen-muilkorf-om"
  },
  {
   "id": "e0fcd08e79",
@@ -3632,6 +3666,23 @@
   ],
   "samenvatting": "Geheim Europees netwerk helpt Oekraïne De Volkskrant heeft vandaag een onderzoek gepubliceerd waaruit blijkt dat Noord-Europese geheime diensten, waaronder die van Nederland, vergaande steun verlenen aan Oekraïne. Die steun zou veel verder gaan dan tot nu toe bekend was. De landen werken samen in een geheim netwerk, da",
   "link": "https://nos.nl/l/2644029"
+ },
+ {
+  "id": "db2933914a",
+  "datum": "2026-12-15",
+  "tijd": "15:27",
+  "nieuw": false,
+  "titel": "senior ggp planverantwoordelijke - Basisteam Nieuw West-Zuid - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "senior ggp planverantwoordelijke - Basisteam Nieuw West-Zuid Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQazBVNjctazhhQkhOQU0tOWlFQlRjVzhNYlc5X2JQdVVyNWdYM3UwQ0E3cHUyTUdOOHQ4SmFzX29zNzBwcEd4ZXdYbldUaTE4aUNjYy0zTUJUZGlLbUJhMGI1R2QzZEFCbHBBY2xqcGJSN0VJc1VqazFFTm9HV0dNM282SS1rZnpRQ0ZfQnhpZjcyMUxBVmZhVnpBUFlUMGstRUxEaWlrV3Jrd0k3SWpXbA?oc=5"
  },
  {
   "id": "601d159c11",
@@ -10627,6 +10678,25 @@
   ],
   "samenvatting": "Opinie: ‘Na mogelijk witwassen van jongerenorganisaties moet je ingrijpen, maar zorg dat de jongeren zelf niet de dupe worden’ Het Parool",
   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ1NNUnNtdl9XbTNhQk9rQlJpcC0xUkY3em9KUUdiTWlUQldlWHFqV1IzV1g4YnFEZ0dQZDFxbjByN2Mwa2ZqeWlNWWplazlHOEpVM1ppcUp3cElmM3F6Y280R01tTnE2ZmVtcWpMM2ZpOXBjRUNmcnc1QXdUQmxKTUo1UXk3Wk02ZTIxOXJ6cVVrcmpXclhkMUxZbjZHbzdZRVp6SGpLd3BvUTVvMnNwODVaWVpvamhDRFBqRW5obVFET2JIdlZVbFhJNmxZTVJCbTlwYnhpTFkzR1JvNC0tb3dYdFhaMWVlajdTU3d6dEVPNFhlb3lrSDUzUHZIUQ?oc=5"
+ },
+ {
+  "id": "b96cbc18ce",
+  "datum": "2026-12-05",
+  "tijd": "00:19",
+  "nieuw": false,
+  "titel": "Gemeente Land van Cuijk stopt samenwerking met TopParken na Bibob-onderzoek",
+  "bron": "Omroep Land van Cuijk",
+  "verzameld_via": "Nieuws — Bibob & bestuurlijke aanpak",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "bibob"
+  ],
+  "samenvatting": "Gemeente Land van Cuijk stopt samenwerking met TopParken na Bibob-onderzoek Omroep Land van Cuijk",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOHM3aHk5R2NGU1ZWSW10ZkwzYjhnTEFDMXRweVh1MkhETnRtakRKMGdzQUY3aGtKU1VtSHdsU0thMy1hUG5ZbXdGazJFX0JqREU1SWJ4V2puc0JMU2ZsRncyal9lS0ltS29PWENSMTJUU2NwTjdxejMyc0pjOTZaUW9RQ3BUbHdST0RMRVV5TTN0MktmVlZCY2UtTk5JM0JDM2lxai03cVV6RkMxNVUxMldDVUhoV3FmWHgwZDdZSlVhMVlOTUc2bkdnVm5mR2t6UUxsdTFlRFZ2SjIzRWhUeWlTY0JMUQ?oc=5"
  },
  {
   "id": "e86e1ac935",
