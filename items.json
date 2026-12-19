@@ -1,5 +1,45 @@
 [
  {
+  "id": "b8e704b4d7",
+  "datum": "2026-12-19",
+  "tijd": "01:46",
+  "nieuw": true,
+  "titel": "Hubertustunnel Den Haag weer open na lange renovatie",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "stal"
+  ],
+  "samenvatting": "De Hubertustunnel in Den Haag is in de nacht van vrijdag op zaterdag weer opengegaan voor verkeer. Eind juli 2025 werd de tunnel gesloten voor een grote renovatie, in eerste instantie voor zo'n negen maanden. De 1,6 kilometer lange tunnel is bijna anderhalf jaar dicht geweest. Tijdens de renovatie zijn meer dan veertig",
+  "link": "https://nos.nl/l/2644592"
+ },
+ {
+  "id": "d731d839f3",
+  "datum": "2026-12-19",
+  "tijd": "00:23",
+  "nieuw": true,
+  "titel": "OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "drugssmokkel",
+   "moord"
+  ],
+  "samenvatting": "Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd kan worden voor de moord op Natalee Holloway. Dat meldt het OM. De moeder van Holloway deed afgelopen maart in Nederland aangifte van moord en/of doodslag tegen Van der S",
+  "link": "https://nos.nl/l/2644589"
+ },
+ {
   "id": "29d642a3eb",
   "datum": "2026-12-18",
   "tijd": "23:01",
@@ -216,10 +256,29 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVNxMTlvUXlwbExadDh6UVd0dU9KVy1seWM4akg1bHBKek9CWmc1RkNKTUtYUTY5N0JzZmI3SVNPS3FUVkszVmJkNDF1bEVpNlhsQkQyRHRtMHlycVhvTWVQMC1IQ2ZjR3VJMWlLa21hdy1RZENVcVhURVZQQVVZVHlyWmpCT3BrRG1MdHdYdXVDUTZobEZzUl8ybGRSa2E1dlNvdGNFdk1IdGVxWXFiSjBiSUs?oc=5"
  },
  {
+  "id": "d0734a8283",
+  "datum": "2026-12-18",
+  "tijd": "18:07",
+  "nieuw": true,
+  "titel": "Man (71) uit Enkhuizen veroordeeld voor mensensmokkel met zeilboot vanaf Texel",
+  "bron": "NH Nieuws",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensensmokkel"
+  ],
+  "samenvatting": "Man (71) uit Enkhuizen veroordeeld voor mensensmokkel met zeilboot vanaf Texel NH Nieuws",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDlnR29LOUdrRUN6WDE5VUx0SkhYSVpPdGtNVXpSZnRwdE1rd01hWmpfYl92aUF6NEE2X1MxZkl3SmtRY01nNGtnZXBCSVBXRGh1UWVpR1VZTUEzbDBQM2I4QTRKVWNRVjJxSjFJR1Z4T2I2MGx4M3UwUG9QaVY1U0w3WHZvbnJGV2wtQXAtZjh2ZjFzU3dWMXlOQkJHWmJabmxqZjlpbFNGLUtDM1FnQ3lid2ZEUQ?oc=5"
+ },
+ {
   "id": "ff418d346d",
   "datum": "2026-12-18",
   "tijd": "17:24",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Fietser en stepbestuurder vermoedelijk aangereden, traumahelikopter ingezet",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -238,7 +297,7 @@
   "id": "124b5ffa14",
   "datum": "2026-12-18",
   "tijd": "17:17",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politiewagens en helikopter achtervolgen auto op de A16 bij Breda",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -257,7 +316,7 @@
   "id": "b777191a45",
   "datum": "2026-12-18",
   "tijd": "17:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Honderd jaar oud Moluks kruidnagelbootje duikt op in Den Bosch",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -282,7 +341,7 @@
   "id": "6de06f06dd",
   "datum": "2026-12-18",
   "tijd": "16:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Serious Request van start in Arnhem: 3FM-dj's sluiten zich voor een week op",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -303,7 +362,7 @@
   "id": "0d0e970e3f",
   "datum": "2026-12-18",
   "tijd": "16:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "18/12 in Nieuwsuur: Onderzoek naar wet tegen partnergeweld • Dreigingsbeeld van de NCTV • De moeizame hulpverlening in Gaza",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -324,7 +383,7 @@
   "id": "e04b71bfe1",
   "datum": "2026-12-18",
   "tijd": "15:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Flevoland - Er mag straks meer op voormalige boerenerven, maar niet alles",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -353,7 +412,7 @@
   "id": "55b8b8112c",
   "datum": "2026-12-18",
   "tijd": "15:52",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie vindt meer dan 23 kilo illegaal vuurwerk na anonieme tip in Helmond",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -373,7 +432,7 @@
   "id": "eab0f248a4",
   "datum": "2026-12-18",
   "tijd": "15:40",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Amsterdammer duikt opnieuw op in haven van Vlissingen, probeert nu medewerkers te ronselen",
   "bron": "Omroep Zeeland",
   "verzameld_via": "Omroep Zeeland",
@@ -392,7 +451,7 @@
   "id": "e8005c5408",
   "datum": "2026-12-18",
   "tijd": "15:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Taakstraf voor mensensmokkel met zeilboot vanaf Texel",
   "bron": "Strandweer.nu",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -411,7 +470,7 @@
   "id": "a4ca475665",
   "datum": "2026-12-18",
   "tijd": "15:34",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Slingerende automobilist met lachgas en harddrugs in auto betrapt op de N65",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -430,7 +489,7 @@
   "id": "39f6fde62c",
   "datum": "2026-12-18",
   "tijd": "15:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Ideeën rechts-extremisten over afdwingen 'blank Nederland' dreigen te verharden",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -1304,25 +1363,6 @@
   "link": "https://www.gld.nl/nieuws/8559772/gelderse-ziekenhuizen-zonder-contract-met-zilveren-kruis-wat-betekent-dat-voor-patienten"
  },
  {
-  "id": "5f97d4fdb6",
-  "datum": "2026-12-18",
-  "tijd": "06:46",
-  "nieuw": false,
-  "titel": "Wekdienst 18/12: Uitspraak in witwaszaak tegen familie Bolle Jos • Serious Request van start",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Jeugd & jonge aanwas"
-  ],
-  "tags": [
-   "jongeren"
-  ],
-  "samenvatting": "Goedemorgen! De rechtbank doet vandaag uitspraak in de zaak tegen de moeder en zus van drugscrimineel Jos Leijdekkers en de dj's van Serious Request stappen in Arnhem in het Glazen Huis. Eerst het weer: Veel bewolking vandaag en soms wat regen of motregen. In de middag is er ook af en toe zon. Het wordt 10 of 11 graden",
-  "link": "https://nos.nl/l/2644441"
- },
- {
   "id": "f0e891182b",
   "datum": "2026-12-18",
   "tijd": "06:30",
@@ -1460,31 +1500,6 @@
   ],
   "samenvatting": "Een 46-jarige man uit Sint Willebrord is donderdagnacht met zijn auto tegen meerdere voertuigen gereden in Breda. Na het ongeluk rende de man weg, maar de politie wist hem verderop alsnog aan te houden. De politie kreeg 's nachts een melding van de roekeloze bestuurder. Uit een blaastest bleek de man te veel gedronken ",
   "link": "https://www.omroepbrabant.nl/nieuws/6039676/dronken-bestuurder-veroorzaakt-ravage-in-breda-en-rent-weg"
- },
- {
-  "id": "1157e49710",
-  "datum": "2026-12-18",
-  "tijd": "03:06",
-  "nieuw": false,
-  "titel": "Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Horeca, winkels & dienstverlening",
-   "Jeugd & jonge aanwas",
-   "Milieucriminaliteit & afval"
-  ],
-  "tags": [
-   "burgemeester",
-   "grond",
-   "horeca",
-   "jongeren"
-  ],
-  "samenvatting": "Wat na jarenlang politiek gesteggel een feestelijke dag had moeten worden voor de islamitische gemeenschap in Enschede, draait uit op een teleurstelling. Het moskeebestuur heeft besloten de ceremonie aan het begin van de bouw van de nieuwe moskee uit te stellen vanwege aangekondigde demonstraties. De anti-islamitische ",
-  "link": "https://nos.nl/l/2644437"
  },
  {
   "id": "961aa88307",
@@ -2249,6 +2264,25 @@
   ],
   "samenvatting": "Een 30-jarige Rotterdammer wordt verdacht van chantage en het verspreiden van seksueel beeldmateriaal van de directeur van een middelbare school in Houten. Dat bevestigt het Openbaar Ministerie aan RTV Utrecht.",
   "link": "https://www.rijnmond.nl/nieuws/2301458/school-opgelucht-na-arrestatie-in-chantagezaak-met-seksvideo-schooldirecteur"
+ },
+ {
+  "id": "045d08f89b",
+  "datum": "2026-12-17",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Europol maakt balans op van internationale misdaadbestrijding in 2026: 354 arrestaties op het darkweb, miljoenenfraude, mensenhandel, cyberafpersing en voortvluchtigen opgespoord",
+  "bron": "indegazette.be",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensenhandel"
+  ],
+  "samenvatting": "Europol maakt balans op van internationale misdaadbestrijding in 2026: 354 arrestaties op het darkweb, miljoenenfraude, mensenhandel, cyberafpersing en voortvluchtigen opgespoord indegazette.be",
+  "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNNjVkclBRODFONDdickIyaVFvdVAyWXNEUGQxNk5wSDV5N1hPYkdUVEpZN2lUTFdCN0NYeFA3amhiUTQxZUphaDltRXBoeGJrR0VJbVFKcjJzUmhZZnJ2U3VPeUFmQmJqNzUzVm9mR3RYaXBaaklJeDVIaE9nUXRUcXNlakJ6aEJINDJLU0w5eGwyOXdXeEl5Y2lENzRPYm56WXF2WWNoc2NvMzBNaW9OWFN5cFVicXI5aEpQUGR3bFg2Y0l4SWpQd2dRQ2VEaHkycTVOVEQ3T0J2dHR0Ul8xUURsc3M3eWJ5NGJCbWFFeGFMRkdRUk1zUVh3VGJUVUhGSjNJaVFXUnhuQ2xyajBNcVI3NFpXS21jb1ZZdllFYkluWFpCY2NSTVF3?oc=5"
  },
  {
   "id": "a242afaa11",
