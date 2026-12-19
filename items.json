@@ -1,10 +1,118 @@
 [
  {
-  "id": "7d6f45571b",
+  "id": "76767f1f8b",
+  "datum": "2026-12-19",
+  "tijd": "12:08",
+  "nieuw": true,
+  "titel": "Automobilist neemt de benen • dure fiets niet terug na proefrit",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8560120/automobilist-neemt-de-benen-dure-fiets-niet-terug-na-proefrit"
+ },
+ {
+  "id": "ed0338a60a",
+  "datum": "2026-12-19",
+  "tijd": "10:55",
+  "nieuw": true,
+  "titel": "Na twee explosies bij Klaas Otto looft buurt ton uit voor gouden tip",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden",
+   "Geweld, liquidaties & bedreiging",
+   "Goudhandel & edelmetalen",
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "explosie",
+   "geweld",
+   "goud",
+   "motorclub",
+   "no surrender",
+   "witwassen"
+  ],
+  "samenvatting": "Harde knallen, kapotte ramen en onrust in de buurt: in november zorgden twee explosieven in één week tijd daarvoor aan de Rijsselbergen in Bergen op Zoom. Doelwit was de woning van Klaas Otto, de oprichter van de verboden motorclub No Surrender. Nu loven de bewoners van de straat een beloning van 100.000 euro uit aan d",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039864/na-twee-explosies-bij-klaas-otto-looft-buurt-ton-uit-voor-gouden-tip"
+ },
+ {
+  "id": "4d9f7a5ff9",
+  "datum": "2026-12-19",
+  "tijd": "10:15",
+  "nieuw": true,
+  "titel": "Grote hennepkwekerij vlak over Duitse grens gevonden: twee Nederlanders aangehouden",
+  "bron": "De Gelderlander",
+  "verzameld_via": "Nieuws — Hennep & wietteelt",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt"
+  ],
+  "tags": [
+   "hennep",
+   "hennepkwekerij"
+  ],
+  "samenvatting": "Grote hennepkwekerij vlak over Duitse grens gevonden: twee Nederlanders aangehouden De Gelderlander",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZU5XeXZyOXpobzFRSWdMWEN5NUFfX3JQS0lvOGRhUkdKSnRzVG5iYXlHVjNNMDQ5dzhYRC1raFcwVV9WbE9XSV85dEpFbXBDRHBPNHNXMFFUVjdNVWljUmtWMjZ3elBNRmlCa3Q3aGtnMVA2RzB2dUhDcVJYcUxWZHJ2NTdhUFdDUFVreVhoNXo3NkhyY1JXZ3NTTzN0dHl5UG96YzJtejBURVhydk5yejNGMXNiOHNBNDNpaDZRdzc0dG5aOGVfTmlNZw?oc=5"
+ },
+ {
+  "id": "6ae17247b3",
+  "datum": "2026-12-19",
+  "tijd": "09:02",
+  "nieuw": true,
+  "titel": "Naakte man zwaargewond op TU-terrein, zat vast na klimmen over hek",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "beveiliging",
+   "stal"
+  ],
+  "samenvatting": "Een poedelnaakte man veroorzaakte zaterdagochtend commotie in het centrum van Eindhoven. Hij werd gezien op het rangeerterrein bij station Eindhoven Centraal, maar toen de politie daar aankwam, vluchtte hij richting het terrein van de Technische Universiteit. Tijdens zijn vlucht besloot de man over een twee meter hoog ",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039865/naakte-man-zwaargewond-op-tu-terrein-zat-vast-na-klimmen-over-hek"
+ },
+ {
+  "id": "24d2dedd9a",
+  "datum": "2026-12-19",
+  "tijd": "08:43",
+  "nieuw": true,
+  "titel": "Brand bij zwembad in Twello",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "stal"
+  ],
+  "samenvatting": "Bij zwembad De Schaek in Twello is zaterdagochtend brand uitgebroken in een elektrische installatie. De brand was relatief klein, maar veroorzaakte veel rookontwikkeling. Het zwembad is voorlopig gesloten.",
+  "link": "https://www.gld.nl/nieuws/8560164/brand-bij-zwembad-in-twello"
+ },
+ {
+  "id": "cb83c70e75",
   "datum": "2026-12-19",
   "tijd": "08:30",
   "nieuw": true,
-  "titel": "Lelystad - Toeslagenouder Kristie Rongen uit Lelystad: 'Ze houden ons niet klein, wij komen hier bovenop'",
+  "titel": "Lelystad - Voor Kristie Rongen is het toeslagenschandaal nog lang niet voorbij: 'Wij zijn al die jaren aan het vechten'",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
   "soort": "Nieuwsbericht",
@@ -18,7 +126,7 @@
    "toeslagen"
   ],
   "samenvatting": "Voor Kristie Rongen uit Lelystad is het toeslagenschandaal nog lang geen verleden tijd. Het herstel van de schade die zij en duizenden andere ouders hebben opgelopen, loopt volgens haar vast. Terwijl de aandacht voor de affaire afneemt, wachten veel gedupeerden nog altijd op een oplossing. \"Het maakt me boos. Wij zijn ",
-  "link": "https://www.omroepflevoland.nl/nieuws/536002/toeslagenouder-kristie-rongen-uit-lelystad:-'ze-houden-ons-niet-klein-wij-komen-hier-bovenop'"
+  "link": "https://www.omroepflevoland.nl/nieuws/536002/voor-kristie-rongen-is-het-toeslagenschandaal-nog-lang-niet-voorbij:-'wij-zijn-al-die-jaren-aan-het-vechten'"
  },
  {
   "id": "d31435631b",
@@ -223,26 +331,6 @@
   "link": "https://www.oost.nl/nieuws/3732305/eternit-uit-goor-wil-strafzaak-rond-asbestdoden-van-tafel"
  },
  {
-  "id": "892b4b3488",
-  "datum": "2026-12-18",
-  "tijd": "18:52",
-  "nieuw": true,
-  "titel": "Lelystad - Rechtbank spreekt Lelystedeling (19) vrij van aanranding jonge meisjes",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Jeugd & jonge aanwas"
-  ],
-  "tags": [
-   "jeugd",
-   "school"
-  ],
-  "samenvatting": "Een 19-jarige man uit Lelystad die dinsdag voor de rechter stond voor het aanranden van drie jonge meisjes, is vrijdag vervroegd vrijgesproken. Volgens de rechters is er onvoldoende bewijs dat hij de dader is, ondanks verschillende overeenkomsten tussen de verdachte en het signalement van de man die de meisjes lastigvi",
-  "link": "https://www.omroepflevoland.nl/nieuws/536043/rechtbank-spreekt-lelystedeling-(19)-vrij-van-aanranding-jonge-meisjes"
- },
- {
   "id": "6a79102b30",
   "datum": "2026-12-18",
   "tijd": "18:50",
@@ -284,7 +372,7 @@
   "id": "a95df46945",
   "datum": "2026-12-18",
   "tijd": "18:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Familie Bolle Jos veroordeeld en postbode krijgt reis: dit gebeurde vandaag",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -1038,6 +1126,25 @@
   ],
   "samenvatting": "Zus en moeder van Bolle Jos veroordeeld voor witwassen, straffen fors lager dan eis van OM BN DeStem",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVZOZEtzX0xhN2paRzh4MzFFR2NGMmRLTktUanlvODlBT3pIRTZ6UlFMSnV1VUp1QWtqS013VG5SWUZaN3RKcDNmcGY2dDVYdGhWWE83VGZmWG9FQUVrOW5PZmdKRDZsN3dNNGs0MTYtMVZTX1JTcndoTHdUbFRZSGdZYkdqU2pNNmNxdEoxa3VWemZIekRxM3Q5aDhVX3lsakRqZFRhSmcxcE0xN251UkVUemt5dVdHSGFwZWRDSjFxRDRzakhFLWxWNGJSNUU?oc=5"
+ },
+ {
+  "id": "280b6b1e80",
+  "datum": "2026-12-18",
+  "tijd": "12:49",
+  "nieuw": false,
+  "titel": "Zus en moeder van Bolle Jos veroordeeld voor witwassen, straffen fors lager dan eis van OM",
+  "bron": "Brabants Dagblad",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Zus en moeder van Bolle Jos veroordeeld voor witwassen, straffen fors lager dan eis van OM Brabants Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOREdmS29ZTUhVZVk2dFRRZW9ibjFDTVcyVFFTa0k5UFBzaEZvbVc2YlIxSTdJX1dUdXJoV1d0eHp2VXpmTUsyMW5iMzM2NHQ3RGpVZ3lCLU1TWjBNZUxvTFBNdW9vTkFxbG1zeFZmU0ZrdzBmUWF6bzlnR3NMVzdWQ2s0OXdPX2NpWXNvWXp2N2wtbWROWS0wTkVzWVQyQXJRSjl3MW9sOWFDMVVkYTBMalNaLW1teEZCeHNDbF9seEJpUEFXbzlv?oc=5"
  },
  {
   "id": "b6c0c7299f",
@@ -3816,6 +3923,23 @@
   ],
   "samenvatting": "Hilversummer veroordeeld voor mensensmokkel van twee Venezolaanse vrouwen; man hoeft niet terug de cel in HilversumsNieuws",
   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaTROZ2hBTERKS01NcFJQLVhLWFFudE9YTWpwaU5HcUlhMF9HeGFLU0tERUNKRDc3aUx2OGxkX3VPbnREWjJibG9UaEJYdmRjRzd1OXJoRTRNQVNsTkJma012MHplczBVc19hLVVUX0M3MFg4T2NQNVAtcExfc1JyVERSRkRzdlJVQXZQM2xHRUhEVEpqR1lOOU01Ukl4S1VOUFNLdDhzNUQ2QzJxeWROSFVjd1FmLXhxTGxjcjU3SFFzQ01YRWlDLW9ZckJITjlHRVEycW16clRRX3BDVW83TE5raktpelY4dVZYc2dBamVxMFZadzdrVXBhdVI4c053TWlXSU43b0s?oc=5"
+ },
+ {
+  "id": "38ed952a8b",
+  "datum": "2026-12-15",
+  "tijd": "12:26",
+  "nieuw": false,
+  "titel": "wijkagent - Basisteam Nieuw West-Noord - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "wijkagent - Basisteam Nieuw West-Noord Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2tnWHA1RzF1SUROYnRXNVAxUE1FbF9vTUJvOU9BbWh0NFlkY1p0VXFKQzJ0ejFKZXBmRzFfbWdNeEdSb2pFc1lMZTRZN25uZHZOYk80U19FeE1TZi1oVE5WU3BqWHlTbjZSdDExNmdnU2QtV0htWDhVZTRTVU1ld2FiODVtQ29sa2xVSnBGMXFmSWs?oc=5"
  },
  {
   "id": "576961a482",
@@ -9815,6 +9939,25 @@
   ],
   "samenvatting": "De preventieve aanpak van ondermijning vraagt om meer dan veiligheid alleen Sociaalweb",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjZJX3VTeXBPT3RNdGtEVVZRUmNHYm13Ql9XWlJmY3BqZVd1WUo4S0FlY0l6ZjRnSGFDdEJKVzhwX0ZuWDlPV2hkaFZ5TEZnR2oxY2NtVk1pYUlVWUJqRXl1VDZYUHNPYUh0S3V3SHd3MWlqd2JUUFk0X0Y2RG5ELUlWQWRvbDcxUGNEZzN3Z0c4YnhHTk4wanJfLUVIcmtlWW93dG1fblo?oc=5"
+ },
+ {
+  "id": "7b458f327b",
+  "datum": "2026-12-07",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Zes mannen opgepakt voor mensensmokkel: betrapt met rubberboten en zwemvesten in auto",
+  "bron": "L1",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensensmokkel"
+  ],
+  "samenvatting": "Zes mannen opgepakt voor mensensmokkel: betrapt met rubberboten en zwemvesten in auto L1",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXBqYTZXa1VWd3pxNXFiTml5MG8xZmtoRlY4RTBrTnIyMXc4YXFNZWlWLVZLOWg4ZUdhUmdzdVJDcGdxMlZ0ZFdCTlgyOFloblEyWDhxeTh5V2hZZVFnSFo1Sjg0OTZkd2VDV3JrcWFJaWhhNmVmV2dCOHJPcGxkWW9uenlDYjBRT1hBNktrb2piQW45eFhqeEhKY3p3OXlHcDVpZWRRalhZSkt5T0NTUXdHdkw4XzJl?oc=5"
  },
  {
   "id": "b19fecea8f",
@@ -20002,6 +20145,27 @@
   ],
   "samenvatting": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen AD.nl",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeklwdGtZNDVLVWlwUWNrcVJNcXZPb3ZMcDVvSmU1eFdSc0lFYktwdXk1RWN6a3dUWWZXWENvdVNIVjU1aVRXc3FxX0p1ZjNpbEdaclZVLXgzOGNrVmptbzhfek9wTGhYamJUTTltUlZEMVZVWG96R0pXaUkwVVg1R0xXZnhfT0N2MkJld0xLU2dKTk8wNUFBX3BZMWRPWlhDNEVYcFYxRGdkWk5mMlFZdU9ibXkwOWFrcGtoUGg3aGlUVDJGUTRXbmhuMWhnV1RuVFE?oc=5"
+ },
+ {
+  "id": "8a34538540",
+  "datum": "2026-11-24",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen",
+  "bron": "BN DeStem",
+  "verzameld_via": "Nieuws — Beleid, wetgeving & toezicht",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Autobranche & garages",
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [
+   "garage",
+   "ondermijning"
+  ],
+  "samenvatting": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen BN DeStem",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGxFMlNxTTB5RkJXZ2p2Z3ZGZlhDRUhVZWY3NkxNc0JiV18xclVvb3l0d2IwTk9FcHJhb3NGZmNxMF9EX1VqS2hxTnlOQ1U3Q2w3WnZ5dXZfd2pXSnRqTlo3WnhUMWRvaTJhSmhtZy1vSVI3N2I4N3k4RzVsT0lGQWpYVnpJZy1wQnBvV0xvRlZYbk9HalZxWkJOZ1NLakoyakg2aUM4ZnRQX3VobHpPcWVDNXp2cXVsMW9HaDk0ZndndFdkUVV4LS1hZGFSbEZHY0M0Z1RkRDAxUQ?oc=5"
  },
  {
   "id": "398a97f4d1",
