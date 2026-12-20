@@ -1,5 +1,73 @@
 [
  {
+  "id": "4869c716e2",
+  "datum": "2026-12-20",
+  "tijd": "21:49",
+  "nieuw": true,
+  "titel": "Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "stal"
+  ],
+  "samenvatting": "Na een week van vertragingen en uitgevallen treinen rijden vanaf morgenochtend de treinen op het traject tussen Coevorden en Bad Bentheim in Duitsland weer volgens de dienstregeling. De Duitse spoorvervoerder Bentheimer Eisenbahn laat weten dat de schade langs het spoor, die door sabotage was ontstaan, is hersteld. De ",
+  "link": "https://nos.nl/l/2644831"
+ },
+ {
+  "id": "5033739679",
+  "datum": "2026-12-20",
+  "tijd": "20:10",
+  "nieuw": true,
+  "titel": "Creil - Jarenlang overtredingen in varkensbedrijf bij Creil: hoe kon dit zo lang doorgaan?",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Bibob & bestuurlijke aanpak",
+   "Buitengebied & recreatie",
+   "Criminele samenwerkingsverbanden",
+   "Milieucriminaliteit & afval",
+   "Ondernemers & weerbaarheid",
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder",
+   "bibob",
+   "erf",
+   "leider",
+   "mest",
+   "ondernemers"
+  ],
+  "samenvatting": "Een varkensbedrijf aan het Zuidermeerpad 4 in Creil heeft jarenlang op grote schaal de regels voor milieu, mest en dierenwelzijn overtreden. Hoewel toezichthouders al vanaf 2005 herhaaldelijk misstanden bij het bedrijf vaststelden, startte de provincie Flevoland pas eind 2020 een procedure die uiteindelijk leidde tot h",
+  "link": "https://www.omroepflevoland.nl/nieuws/536050/jarenlang-overtredingen-in-varkensbedrijf-bij-creil:-hoe-kon-dit-zo-lang-doorgaan"
+ },
+ {
+  "id": "f6629a8e1c",
+  "datum": "2026-12-20",
+  "tijd": "19:00",
+  "nieuw": true,
+  "titel": "Nieuw schilderij kan niet in klamme tent van boulesclub: 'Het is triest'",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak"
+  ],
+  "tags": [
+   "gemeenteraad"
+  ],
+  "samenvatting": "Een schilderij dat eindelijk wat kleur moest geven aan de grijze, barre petanque-tenten van boulesclub Bois le Duc in Den Bosch. Al langere tijd smeekt de vereniging de gemeente om een nieuwe accommodatie waar de sporters droog en warm hun balletjes kunnen gooien. De gemeente gaat daar echter niet in mee en tot overmaa",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039953/nieuw-schilderij-kan-niet-in-klamme-tent-van-boulesclub-het-is-triest"
+ },
+ {
   "id": "57fa988b6b",
   "datum": "2026-12-20",
   "tijd": "18:49",
@@ -19,6 +87,47 @@
   ],
   "samenvatting": "De gemeente Dronten heeft een protocol opgesteld voor het geval bij het ruimen van graven waardevolle spullen worden gevonden. Dat blijkt uit een besluit van het college van burgemeester en wethouders. De afgelopen jaren is het aantal grafruimingen op begraafplaats De Wissel volgens de gemeente fors toegenomen. Daarmee",
   "link": "https://www.omroepflevoland.nl/nieuws/535657/dronten-legt-vast-wat-er-gebeurt-met-waardevolle-spullen-uit-geruimde-graven"
+ },
+ {
+  "id": "23537ae725",
+  "datum": "2026-12-20",
+  "tijd": "18:37",
+  "nieuw": true,
+  "titel": "In Duitse bunkers liggen stapels met illegaal vuurwerk voor Nederlanders",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "vuurwerk"
+  ],
+  "samenvatting": "Schuurtjes, oude bunkers en soms zelfs woongebouwen: illegale vuurwerkhandelaren in de Duitse deelstaat Noordrijn-Westfalen maken er al te graag gebruik van. Er liggen stapels explosieven opgeslagen die vermoedelijk bestemd zijn voor Nederland.",
+  "link": "https://www.oost.nl/nieuws/3732981/in-duitse-bunkers-liggen-stapels-met-illegaal-vuurwerk-voor-nederlanders"
+ },
+ {
+  "id": "e2ded47af6",
+  "datum": "2026-12-20",
+  "tijd": "18:03",
+  "nieuw": true,
+  "titel": "Schouten verwacht ondanks vuurwerkverbod geen rustige jaarwisseling: 'We zijn niet naïef'",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "burgemeester",
+   "vuurwerk"
+  ],
+  "samenvatting": "De Rotterdamse burgemeester Carola Schouten verwacht niet dat er tijdens de komende jaarwisseling geen vuurwerk zal worden afgestoken. Ondanks het landelijke vuurwerkverbod is er volgens haar nog veel vuurwerk in omloop. De gemeente Rotterdam heeft daarom samen met de politie en het Openbaar Ministerie de opsporing fli",
+  "link": "https://www.rijnmond.nl/nieuws/2302762/schouten-verwacht-ondanks-vuurwerkverbod-geen-rustige-jaarwisseling-we-zijn-niet-naief"
  },
  {
   "id": "1e3431fc4b",
@@ -282,7 +391,7 @@
   "id": "3634349e60",
   "datum": "2026-12-20",
   "tijd": "09:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Emmeloord - Poldermuseum in Poldertoren Emmeloord komt een stap dichterbij",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -305,7 +414,7 @@
   "id": "4eb4f1d0bd",
   "datum": "2026-12-20",
   "tijd": "07:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie vermoedt drugsafval in gedumpte trailer met tanks en vaten",
   "bron": "Maasduinencentraal",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -327,7 +436,7 @@
   "id": "711c8cfb71",
   "datum": "2026-12-20",
   "tijd": "07:02",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Wekdienst 20/12: Derde dag Serious Request • Hockeyers spelen in Spanje",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -348,7 +457,7 @@
   "id": "0fe96e307e",
   "datum": "2026-12-20",
   "tijd": "06:10",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Spoor rond dodelijke aanval in Overasselt leidt naar Marokko",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -369,7 +478,7 @@
   "id": "fbf3bb7320",
   "datum": "2026-12-20",
   "tijd": "06:08",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Zottegem laat speeltoestellen controleren, maar lezer trekt aan alarmbel over drugsafval en sluikstorten",
   "bron": "Nieuws uit de Vlaamse Ardennen",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -391,7 +500,7 @@
   "id": "f4d2dd9261",
   "datum": "2026-12-20",
   "tijd": "05:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Automobilist ontsnapt aan vlammenzee • fietser gewond",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -410,7 +519,7 @@
   "id": "4ac620e2c5",
   "datum": "2026-12-20",
   "tijd": "01:49",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "'Man opgepakt in Marokko voor aansturen aanval Overasselt'",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -1417,6 +1526,26 @@
   ],
   "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
+ },
+ {
+  "id": "ecb12fdc67",
+  "datum": "2026-12-18",
+  "tijd": "15:01",
+  "nieuw": false,
+  "titel": "Eén knal veranderde het leven van Tycho (14)",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "vuurwerk"
+  ],
+  "samenvatting": "Tycho (14) wilde met een vriendje een cobra afsteken. De bedoeling was om de zware knal te filmen, maar het liep helemaal fout. Het vuurwerk ontplofte vlakbij z'n hand, die werd opengespleten door de explosie. Met de jaarwisseling in zicht trekt de vader van Tycho langs scholen om kinderen te wijzen op de gevaren van i",
+  "link": "https://www.gld.nl/nieuws/8553661/een-knal-veranderde-het-leven-van-tycho-14"
  },
  {
   "id": "0bec61454f",
@@ -102354,6 +102483,23 @@
   ],
   "samenvatting": "Jeugd in Noorden vaker betrapt met verboden wapen. Politie neemt ruim 450 wapens in beslag bij minderjarigen DVHN",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcGVGMlg3NUdkeVdDNnBLQnBFck8yNXFmWlhuRE4tT0xaTXBPUUJ5dGpoaXZNUDV2Mk83ZUUydy13aGZ6MjM0VGY1QWtZOG1iMWdHQUIyR1Zxa2xCbER5ODNwQXp1cGJFX2xOOFVPaTdvTEd5bkRNNjh2ZUhjMTEtNHpqd19MdE5wQkczSjRtQngyQWRGWWVVczVNcVNaM1lxN0pWUFJyZmd6ZlNnTnhUZU9TRjJsdVhoWHo3UXgydWpneHRLM3pHd0JlZkw4TUZDQ29RendpTFBfcmZaX2NYZlI4aUpBZFJta25fM1pR?oc=5"
+ },
+ {
+  "id": "5aacfe79db",
+  "datum": "2026-05-16",
+  "tijd": "04:51",
+  "nieuw": false,
+  "titel": "Verdacht van criminaliteit - WODC - Wetenschappelijk Onderzoek- en Datacentrum",
+  "bron": "WODC",
+  "verzameld_via": "WODC",
+  "soort": "Rapport",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "Verdacht van criminaliteit WODC - Wetenschappelijk Onderzoek- en Datacentrum",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGxDYWVSRUx1eFFpdTlUWklOMWtaeFpjVERGcTE0MEpCUnU4cmkzTVQ1SFRqUHR1QjJCaFprNUxHemltTXd6QkpPaFI5cWx0c3Nyd1FLcmRaN1dwOTlwRzBCRTR2N3VybUR3WlU2ZzRVXzd3Q2o4cS1wMzVLS29IVlVxT1M4VkNVdGRXWg?oc=5"
  },
  {
   "id": "e533dd6cdc",
