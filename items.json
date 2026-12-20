@@ -1,5 +1,96 @@
 [
  {
+  "id": "711c8cfb71",
+  "datum": "2026-12-20",
+  "tijd": "07:02",
+  "nieuw": true,
+  "titel": "Wekdienst 20/12: Derde dag Serious Request • Hockeyers spelen in Spanje",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "erf",
+   "liquidatie"
+  ],
+  "samenvatting": "Goedemorgen! In Spanje spelen zowel de Nederlandse vrouwen en mannen vandaag hun vijfde wedstrijd in de Hockey Pro League en in Rotterdam wordt een bijzondere afscheidsrit gemaakt over de Lage Erfbrug. Eerst het weer: Het is vrijwel overal droog, met alleen in het zuiden soms een enkele bui. Het is overwegend bewolkt, ",
+  "link": "https://nos.nl/l/2644727"
+ },
+ {
+  "id": "fbf3bb7320",
+  "datum": "2026-12-20",
+  "tijd": "06:08",
+  "nieuw": true,
+  "titel": "Zottegem laat speeltoestellen controleren, maar lezer trekt aan alarmbel over drugsafval en sluikstorten",
+  "bron": "Nieuws uit de Vlaamse Ardennen",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs",
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "afval",
+   "drugsafval",
+   "stort"
+  ],
+  "samenvatting": "Zottegem laat speeltoestellen controleren, maar lezer trekt aan alarmbel over drugsafval en sluikstorten Nieuws uit de Vlaamse Ardennen",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaG9CazdTbnNtbkFrMW1fYTFiMFFUTl8tdGltUXhHOWxYdm1RY291YWVQbU5wQmNqWkNHLWNBUk9idkNQNGVnWTAweWhobHhCZ05KZHRtMXJ0ejd2Z1pFMm1wQ0N4dHJoNm9QTERiYXJpc2Z3czA0LTVUcHNONkZ4TF9TcHAtWmtYU3BlaFRSTE1WcTY3b09odmt1ZlFDcDJQWGNIR2JETjdEa1lQbld0dldKUjNEcHZoN2Q4QkdPRlFmVmUzelpGRlJXcHlkMnBx?oc=5"
+ },
+ {
+  "id": "f4d2dd9261",
+  "datum": "2026-12-20",
+  "tijd": "05:30",
+  "nieuw": true,
+  "titel": "Automobilist ontsnapt aan vlammenzee • fietser gewond",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8560395/automobilist-ontsnapt-aan-vlammenzee-fietser-gewond"
+ },
+ {
+  "id": "d724824a27",
+  "datum": "2026-12-20",
+  "tijd": "05:00",
+  "nieuw": true,
+  "titel": "Vuurwerkhandelaren in Baarle: 'Wij zijn ook tegen vuurwerkslachtoffers'",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Cocaine, haven & logistiek",
+   "Goudhandel & edelmetalen",
+   "Milieucriminaliteit & afval",
+   "Ondernemers & weerbaarheid",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "afval",
+   "burgemeester",
+   "container",
+   "goud",
+   "ondernemers",
+   "vuurwerk"
+  ],
+  "samenvatting": "Ze verkopen legaal vuurwerk, zeggen te investeren in het terugdringen van overlast en zien zichzelf zelfs als bondgenoten in de strijd tegen vuurwerkletsel. Toch voelen vuurwerkhandelaren Pedro Kibbing en Pieter Loots uit Baarle-Hertog zich in een kwaad daglicht gesteld. Ondertussen merken ze de gevolgen van het Nederl",
+  "link": "https://www.omroepbrabant.nl/nieuws/6039134/vuurwerkhandelaren-in-baarle-wij-zijn-ook-tegen-vuurwerkslachtoffers"
+ },
+ {
   "id": "4ac620e2c5",
   "datum": "2026-12-20",
   "tijd": "01:49",
@@ -10,13 +101,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Cocaine, haven & logistiek",
    "Geweld, liquidaties & bedreiging"
   ],
   "tags": [
-   "geweld",
-   "liquidatie",
-   "vrachtwagen"
+   "liquidatie"
   ],
   "samenvatting": "In Marokko is een man aangehouden die volgens criminele bronnen een grote rol had bij het organiseren van de aanval in Overasselt, meldt Het Parool . Volgens de krant gaat het om de 34-jarige Said K. die naast Overasselt ook mogelijk betrokken was bij pogingen tot liquidatie in Haarlem en Amsterdam en handel in drugs. ",
   "link": "https://nos.nl/l/2644720"
@@ -161,6 +249,40 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6039893/minderjarigen-gewond-na-steekpartij-den-bosch-man-69-aangehouden"
  },
  {
+  "id": "92b55338f1",
+  "datum": "2026-12-19",
+  "tijd": "16:54",
+  "nieuw": true,
+  "titel": "senior ggp planverantwoordelijke - Basisteam Nieuw West-Zuid - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "senior ggp planverantwoordelijke - Basisteam Nieuw West-Zuid Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNU9TRVJIU3kxazVIZmtvWUNZVUw0VS1FUDgxaXdURnNNNGh5WUxBUmpBd0psT0cxZE1yVzRsX0NwZFA0dGxDaDUyanhQYm1PdG5QbUlNOERzbnE3VnYtLXp4MkxUVFZyMFh5MFFqUTBtbENaM3VQUXlxTnE2aV8zS0xrZkVzSGRyc2I3U2ljeFBkcmg4SlI5V1JtNEZDM0dTQm9HdENwbWFtYmdqbW5v?oc=5"
+ },
+ {
+  "id": "3bbc70e92b",
+  "datum": "2026-12-19",
+  "tijd": "16:52",
+  "nieuw": true,
+  "titel": "hbo-bachelor rechercheur (3 jaar) - Kom bij de politie",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "hbo-bachelor rechercheur (3 jaar) Kom bij de politie",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeS1jQzZEUVFzOFV4Yjh6TDJQMG12XzlRYVFWSWxNN0RxMWRfRkhvMEJma1JkcDV0OWVnN3BjWUU0ZmNrQWN5S2FyTHJzTlREYWlfTlFyeml1WmRtVjBZWjI4aXlFdHBic0RjaFREODVtdHljX1daMmZ4SkhBWTJlcmI3MzB5M244clVr?oc=5"
+ },
+ {
   "id": "2c4c66e19b",
   "datum": "2026-12-19",
   "tijd": "16:23",
@@ -225,7 +347,7 @@
   "id": "cc15392d3a",
   "datum": "2026-12-19",
   "tijd": "13:35",
-  "nieuw": false,
+  "nieuw": true,
   "titel": "Politie pakt Alblasserdammer (42) op voor stalkingszaak, mogelijk ook link met autobranden",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -1143,6 +1265,25 @@
   ],
   "samenvatting": "Zus en moeder van Bolle Jos hoeven niet de cel in voor witwassen AD.nl",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRnSzBVU3NuOE1ET3hnd0hXRVpkQlM5dVp5d0toTUlhLTdJLVRPRGJ2NVdNUXdGdV9sSXd6blp4Z3lUOXlHdXRRWFZTZ083cmlmaGdIRWxZUllNbnlia3phS0lNakttazVnMkNrdk40Wi1EbFRteGt1bjFLVTZzRFE3dkF0LVlPRjQ3bzVOYmRVVnpqX0lhWTdCU0lMaUFua0JUVm4wNEFER1E?oc=5"
+ },
+ {
+  "id": "5e7d28b86b",
+  "datum": "2026-12-18",
+  "tijd": "13:47",
+  "nieuw": false,
+  "titel": "Zus en moeder van Bolle Jos hoeven niet de cel in voor witwassen",
+  "bron": "AD.nl",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Zus en moeder van Bolle Jos hoeven niet de cel in voor witwassen AD.nl",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUXVKbDdUV3ZidEd4bExMY2FYakZNRlExWVFSc3lpQ3NjUGdjZ09oOUZESURubEJBY3JBUkR5bGx5YzBPSjViZWNIeDBXNjlXS1VvZ1JjU0ZjWno3a2o4T1hmeks2OXNpcUZ3MG5oc0pITUI3blpKeUtUdm1RRWpmUHh3cmxMS0pDS19wQ0Fqd2NfWVlVSjlFdzF4TGR2ZnFaSUZRYXJJNEl0Zw?oc=5"
  },
  {
   "id": "9bbb0c1f2a",
@@ -135360,6 +135501,23 @@
   ],
   "samenvatting": "Veroordelingen en vrijspraken in wapenhandelzaak Ultegra De Rechtspraak",
   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeUdEMUthZkpXNFFsaHdJaTQ5cDNxd1pvRC1LSjJGTUxCMEcxYVBlZTloWjExZVFxWWJUZDcwMkNNV25aWE5wSEtOdU9oVzJmS0hoN1pKVTBERmE1Wl9ZaE5ERHRZN3hWTUdCdE9QdUpDc2RrYzZPZHNlLVdCUGhtTGNtX3VRUjRJc3hxMWxhcUVpNWc5NElIaC1UaEV1Y3JBUUoxTGE2Yl9kVVIyYlVFSHhaUFRfaHFVUi12R1hfYmNkT2ZtSWhfOFVwUURjeGJVZ3BTWU5kdmlqMDBsTDduZlkxRG1TalZ1ZEhXbjh2SFlnOUVvVU9nRmxJSXJoQlhZ?oc=5"
+ },
+ {
+  "id": "c530886fde",
+  "datum": "2021-07-27",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Fraudeur Ronald S. hielp honderden criminelen aan luxeappartementen",
+  "bron": "Het Parool",
+  "verzameld_via": "RIEC / LIEC / CCV",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "Fraudeur Ronald S. hielp honderden criminelen aan luxeappartementen Het Parool",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUJfWG5jNTRvMl9NSEVRRm5PSmRVZFptWDZ1VTVVd1BzY043RFd0aGZfS3N6b2JXNnNhQUVCVkdLZWdJekgzaVNZRFhzem11MUFSVW9XNm5EZkI5aktzX1pJaUU3aFFQdjNXdGQ5S2k4MklGMFFFVWpnS1ZIaF9falJvaUZvWUp3OVUwSEFpajFqNU9Ba3JLVWVsakNhd3kza2ozMlNDSHVDeG9D?oc=5"
  },
  {
   "id": "c5fa98f5d5",
