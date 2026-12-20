@@ -1,12 +1,12 @@
 {
- "run": "06:23",
+ "run": "12:36",
  "datum": "2026-12-20",
- "nieuw": 18,
- "totaal": 7309,
- "verwijderd": 10,
+ "nieuw": 23,
+ "totaal": 7320,
+ "verwijderd": 12,
  "geweigerd": {
-  "niet-nederlands": 1064,
-  "geen dossier": 467
+  "niet-nederlands": 1009,
+  "geen dossier": 460
  },
  "bronnen": [
   {
@@ -14,7 +14,7 @@
    "url": "news.google.com/rss/search?q=drugslab%20OR%20drugslaboratorium%20OR%20dr",
    "methode": "Zoekfeed",
    "ritme": "1 uur",
-   "items": 558,
+   "items": 559,
    "status": "1 nieuw",
    "ok": true
   },
@@ -69,7 +69,7 @@
    "methode": "Zoekfeed",
    "ritme": "1 uur",
    "items": 531,
-   "status": "1 nieuw",
+   "status": "bij",
    "ok": true
   },
   {
@@ -159,8 +159,8 @@
    "methode": "Zoekfeed",
    "ritme": "1 uur",
    "items": 63,
-   "status": "bij",
-   "ok": true
+   "status": "fout 429",
+   "ok": false
   },
   {
    "naam": "Officiele publicaties — Bibob & bestuurlijke aanpak",
@@ -248,8 +248,8 @@
    "url": "news.google.com/rss/search?q=%22explosie%20woning%22%20OR%20handgranaat%",
    "methode": "Zoekfeed",
    "ritme": "1 uur",
-   "items": 121,
-   "status": "bij",
+   "items": 122,
+   "status": "1 nieuw",
    "ok": true
   },
   {
@@ -419,8 +419,8 @@
    "url": "news.google.com/rss/search?q=site:politie.nl+ondermijning+OR+drugslab+OR",
    "methode": "Zoekfeed",
    "ritme": "1 uur",
-   "items": 104,
-   "status": "2 nieuw",
+   "items": 107,
+   "status": "3 nieuw",
    "ok": true
   },
   {
@@ -446,8 +446,8 @@
    "url": "news.google.com/rss/search?q=site:wodc.nl+OR+%22WODC%22+ondermijning+OR+",
    "methode": "Zoekfeed",
    "ritme": "1 dag",
-   "items": 82,
-   "status": "bij",
+   "items": 83,
+   "status": "1 nieuw",
    "ok": true
   },
   {
@@ -456,7 +456,7 @@
    "methode": "Zoekfeed",
    "ritme": "1 dag",
    "items": 48,
-   "status": "1 nieuw",
+   "status": "bij",
    "ok": true
   },
   {
@@ -464,8 +464,8 @@
    "url": "feeds.nos.nl/nosnieuwsbinnenland",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 300,
-   "status": "7 nieuw",
+   "items": 301,
+   "status": "8 nieuw",
    "ok": true
   },
   {
@@ -491,8 +491,8 @@
    "url": "www.omroepbrabant.nl/rss",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 493,
-   "status": "3 nieuw",
+   "items": 495,
+   "status": "5 nieuw",
    "ok": true
   },
   {
@@ -509,7 +509,7 @@
    "url": "www.omroepgelderland.nl/rss",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 535,
+   "items": 536,
    "status": "2 nieuw",
    "ok": true
   },
@@ -545,8 +545,8 @@
    "url": "www.omroepflevoland.nl/RSS",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 252,
-   "status": "1 nieuw",
+   "items": 253,
+   "status": "2 nieuw",
    "ok": true
   },
   {
