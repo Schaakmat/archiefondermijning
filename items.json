@@ -1,5 +1,27 @@
 [
  {
+  "id": "4ac620e2c5",
+  "datum": "2026-12-20",
+  "tijd": "01:49",
+  "nieuw": true,
+  "titel": "'Man opgepakt in Marokko voor aansturen aanval Overasselt'",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "geweld",
+   "liquidatie",
+   "vrachtwagen"
+  ],
+  "samenvatting": "In Marokko is een man aangehouden die volgens criminele bronnen een grote rol had bij het organiseren van de aanval in Overasselt, meldt Het Parool . Volgens de krant gaat het om de 34-jarige Said K. die naast Overasselt ook mogelijk betrokken was bij pogingen tot liquidatie in Haarlem en Amsterdam en handel in drugs. ",
+  "link": "https://nos.nl/l/2644720"
+ },
+ {
   "id": "1dec9922ce",
   "datum": "2026-12-19",
   "tijd": "20:10",
@@ -120,11 +142,11 @@
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2hjZ09XTnFUQTQ1cEx5djd0MlZfYmFBVE5qWVZ3czdrV29JSDEyNm5OTzI4SGV5a1hXeDUtSHAxc1BWUEZWT2NLcm14Y3h6NWRMQXZMVXJsd1puZUpvREZMMnNBRWZLMmdEZmRyTW5UTHJsdFp3WFdkdlRJdVdpVlBsa3k2eDNZRE9tT19JLXhWY0N1YTVkQ2xCVHM3cS10NHhWQlZKdTljTEx6ZlRVdWV0OUVqQ0Excjg0Zw?oc=5"
  },
  {
-  "id": "107d552b10",
+  "id": "0dfaafdd7c",
   "datum": "2026-12-19",
   "tijd": "17:00",
   "nieuw": true,
-  "titel": "Minderjarigen gewond na steekpartij Den Bosch, man mogelijk ook betrokken",
+  "titel": "Minderjarigen gewond na steekpartij Den Bosch, man (69) aangehouden",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
   "soort": "Nieuwsbericht",
@@ -136,7 +158,7 @@
    "jongeren"
   ],
   "samenvatting": "Twee minderjarige jongens zijn zaterdagmiddag zwaargewond geraakt bij een steekpartij aan de Nieuwe Hofstad in Den Bosch. Zij zouden elkaar hebben gestoken. Later is een 69-jarige man aangehouden. Hij zou mogelijk ook betrokken zijn bij het conflict. De steekpartij vond plaats rond 17.30 uur. Een woordvoerder van de po",
-  "link": "https://www.omroepbrabant.nl/nieuws/6039893/minderjarigen-gewond-na-steekpartij-den-bosch-man-mogelijk-ook-betrokken"
+  "link": "https://www.omroepbrabant.nl/nieuws/6039893/minderjarigen-gewond-na-steekpartij-den-bosch-man-69-aangehouden"
  },
  {
   "id": "2c4c66e19b",
@@ -203,7 +225,7 @@
   "id": "cc15392d3a",
   "datum": "2026-12-19",
   "tijd": "13:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie pakt Alblasserdammer (42) op voor stalkingszaak, mogelijk ook link met autobranden",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -224,7 +246,7 @@
   "id": "76767f1f8b",
   "datum": "2026-12-19",
   "tijd": "12:08",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Automobilist neemt de benen • dure fiets niet terug na proefrit",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -243,7 +265,7 @@
   "id": "ed0338a60a",
   "datum": "2026-12-19",
   "tijd": "10:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Na twee explosies bij Klaas Otto looft buurt ton uit voor gouden tip",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -263,7 +285,7 @@
   "id": "4d9f7a5ff9",
   "datum": "2026-12-19",
   "tijd": "10:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Grote hennepkwekerij vlak over Duitse grens gevonden: twee Nederlanders aangehouden",
   "bron": "De Gelderlander",
   "verzameld_via": "Nieuws — Hennep & wietteelt",
