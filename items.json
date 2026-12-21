@@ -19,6 +19,25 @@
   "link": "https://nos.nl/l/2644831"
  },
  {
+  "id": "850ea4c7ed",
+  "datum": "2026-12-20",
+  "tijd": "21:20",
+  "nieuw": true,
+  "titel": "Fietser gewond bij botsing • twee gewonden bij straatrace",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8560395/fietser-gewond-bij-botsing-twee-gewonden-bij-straatrace"
+ },
+ {
   "id": "5033739679",
   "datum": "2026-12-20",
   "tijd": "20:10",
@@ -30,20 +49,11 @@
   "regio": "Flevoland",
   "dossiers": [
    "Beleid, wetgeving & toezicht",
-   "Bibob & bestuurlijke aanpak",
-   "Buitengebied & recreatie",
-   "Criminele samenwerkingsverbanden",
-   "Milieucriminaliteit & afval",
-   "Ondernemers & weerbaarheid",
-   "Trustkantoren & rechtspersonen"
+   "Milieucriminaliteit & afval"
   ],
   "tags": [
-   "bestuurder",
-   "bibob",
-   "erf",
-   "leider",
    "mest",
-   "ondernemers"
+   "toezichthouder"
   ],
   "samenvatting": "Een varkensbedrijf aan het Zuidermeerpad 4 in Creil heeft jarenlang op grote schaal de regels voor milieu, mest en dierenwelzijn overtreden. Hoewel toezichthouders al vanaf 2005 herhaaldelijk misstanden bij het bedrijf vaststelden, startte de provincie Flevoland pas eind 2020 een procedure die uiteindelijk leidde tot h",
   "link": "https://www.omroepflevoland.nl/nieuws/536050/jarenlang-overtredingen-in-varkensbedrijf-bij-creil:-hoe-kon-dit-zo-lang-doorgaan"
@@ -64,7 +74,7 @@
   "tags": [
    "gemeenteraad"
   ],
-  "samenvatting": "Een schilderij dat eindelijk wat kleur moest geven aan de grijze, barre petanque-tenten van boulesclub Bois le Duc in Den Bosch. Al langere tijd smeekt de vereniging de gemeente om een nieuwe accommodatie waar de sporters droog en warm hun balletjes kunnen gooien. De gemeente gaat daar echter niet in mee en tot overmaa",
+  "samenvatting": "Een schilderij dat eindelijk wat kleur moest geven aan de grijze, barre jeu de boules-tenten van Pétanque Union Bois le Duc in Den Bosch. Al langere tijd smeekt de vereniging de gemeente om een nieuwe accommodatie waar de sporters droog en warm hun balletjes kunnen gooien. De gemeente gaat daar echter niet in mee en to",
   "link": "https://www.omroepbrabant.nl/nieuws/6039953/nieuw-schilderij-kan-niet-in-klamme-tent-van-boulesclub-het-is-triest"
  },
  {
@@ -312,7 +322,7 @@
   "id": "286df8fd07",
   "datum": "2026-12-20",
   "tijd": "10:58",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man in boa-uniform spoort aan om vuurwerk af te steken: politie grijpt in",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -331,7 +341,7 @@
   "id": "117b6c2814",
   "datum": "2026-12-20",
   "tijd": "09:42",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Vermeend handlanger van Bolle Jos aangehouden in Marokko",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -353,7 +363,7 @@
   "id": "106343ac77",
   "datum": "2026-12-20",
   "tijd": "09:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Enorme buit bij woninginbraak, maar vooral dit detail valt op",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -372,7 +382,7 @@
   "id": "4a9499e4e2",
   "datum": "2026-12-20",
   "tijd": "09:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie ontruimt nachtclub Den Haag vanwege 'grimmige sfeer'",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -1526,26 +1536,6 @@
   ],
   "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
- },
- {
-  "id": "ecb12fdc67",
-  "datum": "2026-12-18",
-  "tijd": "15:01",
-  "nieuw": false,
-  "titel": "Eén knal veranderde het leven van Tycho (14)",
-  "bron": "Omroep Gelderland",
-  "verzameld_via": "Omroep Gelderland",
-  "soort": "Nieuwsbericht",
-  "regio": "Gelderland",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "explosie",
-   "vuurwerk"
-  ],
-  "samenvatting": "Tycho (14) wilde met een vriendje een cobra afsteken. De bedoeling was om de zware knal te filmen, maar het liep helemaal fout. Het vuurwerk ontplofte vlakbij z'n hand, die werd opengespleten door de explosie. Met de jaarwisseling in zicht trekt de vader van Tycho langs scholen om kinderen te wijzen op de gevaren van i",
-  "link": "https://www.gld.nl/nieuws/8553661/een-knal-veranderde-het-leven-van-tycho-14"
  },
  {
   "id": "0bec61454f",
@@ -137863,6 +137853,27 @@
   ],
   "samenvatting": "Trustkantoor TMF in hoger beroep tegen boete voor rol in Mozambikaans fraudeschandaal Transparency International Nederland",
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTJjQW10am9OMDdpb1Z3aGdfQUtWTFVYTWhROUxjWHB1MHplNUpTN1F3dE5vaWZVVmJEMGJGYkVVOVdQVnBNcVhwM2dNZml5WVA3NDU1YlNfZlV0RzZWdm5wRGs2cHVpeHFlaDduNVNBbm1LYUpkZ3dsT296NjdrUTN0YlR0ZC1ESEVfYmJnYTIzWU1qdjZjVDZtem5oOFkxNHJBWXBENUw2SlVDbldUQjlROS14bGNodldtNHlxMjhqS3NvbzVvaw?oc=5"
+ },
+ {
+  "id": "3bcb8e2591",
+  "datum": "2020-12-10",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Uithalers verblijven vaak langere tijd op een containerterminal",
+  "bron": "Schuttevaer.nl",
+  "verzameld_via": "Nieuws — Cocaine, haven & logistiek",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "containerterminal",
+   "uithaler",
+   "uithalers"
+  ],
+  "samenvatting": "Uithalers verblijven vaak langere tijd op een containerterminal Schuttevaer.nl",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmVBTEE0TzR2OEJkRU1FMHA0UFl2cUYwY1hkZnNHTER6RG1Nd0pEcC1VRmg5MXR3SndCT3BBQ3lqeExCUGtEYk5pQllDRlhGU2dsUVFycV9FeHRPRHcwUlQ1RDh4MjRqdENUaWVMZEpqWUhnZlRnZlhQRU9WVHppRnRkMHZZUkplV0w5MWVVLUstQU5JR055amhMM2swSlFSUGdIWHhISU9DQXpaOGpvOTR0SkNSV0Fo?oc=5"
  },
  {
   "id": "30eb5d9df2",
