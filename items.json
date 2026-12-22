@@ -1,5 +1,83 @@
 [
  {
+  "id": "5b4be2879a",
+  "datum": "2026-12-22",
+  "tijd": "08:42",
+  "nieuw": true,
+  "titel": "Lelystad - Meerdere gesneuvelde ramen en tuinen bezaaid met scherven na explosie in de Kempenaar",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "woning"
+  ],
+  "samenvatting": "Twee woningen in de Kempenaar in Lelystad zijn maandagavond beschadigd geraakt door een explosie. Dat gebeurde rond 22.45 uur. Het gaat om twee woningen in straat nummer 23. Op beelden is te zien dat de ruiten in de voorgevel gesneuveld zijn en de tuinen bezaaid liggen met glasscherven. De brandweer kwam met spoed ter ",
+  "link": "https://www.omroepflevoland.nl/nieuws/536426/meerdere-gesneuvelde-ramen-en-tuinen-bezaaid-met-scherven-na-explosie-in-de-kempenaar"
+ },
+ {
+  "id": "c3723eccf5",
+  "datum": "2026-12-22",
+  "tijd": "05:59",
+  "nieuw": true,
+  "titel": "Nieuwe vorm van oplichting: nep-collectanten vragen om donaties",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "supermarkt"
+  ],
+  "samenvatting": "Een nieuwe vorm van oplichting is opgedoken in Eindhoven. Bij supermarkten en op andere openbare plekken zijn mensen aangesproken door nep-collectanten die om een donatie voor het goede doel vragen. De politie waarschuwt op Instagram voor deze oplichters. \"Het lijkt een onschuldige donatie, maar pas op\", schrijft de po",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040254/nieuwe-vorm-van-oplichting-nep-collectanten-vragen-om-donaties"
+ },
+ {
+  "id": "c26faf8724",
+  "datum": "2026-12-22",
+  "tijd": "05:27",
+  "nieuw": true,
+  "titel": "Een van twee koelsystemen ruimtestation ISS uitgevallen",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden"
+  ],
+  "tags": [
+   "organisatie"
+  ],
+  "samenvatting": "Een van de twee externe koelsystemen van het internationale ruimtestation ISS is gisteren uitgevallen. Ruimtevaartorganisatie NASA meldt dat het andere koelsysteem nog werkt en dat de bemanning ongedeerd is. Op dit moment zijn er zeven mensen aan boord van het ISS. Teams op aarde werken eraan om het koelsysteem weer aa",
+  "link": "https://nos.nl/l/2644958"
+ },
+ {
+  "id": "6be78436bd",
+  "datum": "2026-12-22",
+  "tijd": "05:11",
+  "nieuw": true,
+  "titel": "Mini volledig uitgebrand op parkeerplaats in Vlijmen waar vaker overlast is",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Jeugd & jonge aanwas"
+  ],
+  "tags": [
+   "jongeren"
+  ],
+  "samenvatting": "De voorkant van een Mini Cooper is op maandagavond in brand gevlogen op de parkeerplaats aan het Van Greunsvenpark in Vlijmen. Er werd eerst gemeld dat er nog iemand in de auto zou zitten, maar dat bleek niet het geval. De politie sluit brandstichting niet uit. De auto stond volledig in brand toen de brandweer aan kwam",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040252/mini-volledig-uitgebrand-op-parkeerplaats-in-vlijmen-waar-vaker-overlast-is"
+ },
+ {
   "id": "5bc82fbfe3",
   "datum": "2026-12-21",
   "tijd": "21:21",
@@ -57,6 +135,25 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6040236/geiten-ontsnappen-twee-keer-en-belanden-langs-de-n389-bij-zevenbergen"
  },
  {
+  "id": "3284ed5c31",
+  "datum": "2026-12-21",
+  "tijd": "21:05",
+  "nieuw": true,
+  "titel": "Geiten nemen de benen en zorgen voor opschudding langs N389",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "erf"
+  ],
+  "samenvatting": "Twee geiten hadden maandagavond weinig zin om op hun eigen erf te blijven. De dieren ontsnapten en gingen aan de wandel langs de N389 bij Zevenbergen. Politie en handhaving wisten de dieren terug te drijven naar het terrein van de eigenaar, maar de geiten lieten zich niet zomaar tegenhouden. Rond zeven uur 's avonds kw",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040236/geiten-nemen-de-benen-en-zorgen-voor-opschudding-langs-n389"
+ },
+ {
   "id": "50efc1fc7f",
   "datum": "2026-12-21",
   "tijd": "20:49",
@@ -71,8 +168,6 @@
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "cobra 6",
-   "explosie",
    "vuurwerk",
    "woning"
   ],
@@ -99,6 +194,27 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6040234/philips-rondt-schikking-in-vs-rond-slaapapneu-affaire-af"
  },
  {
+  "id": "636a8860a3",
+  "datum": "2026-12-21",
+  "tijd": "19:27",
+  "nieuw": true,
+  "titel": "Voormalig Servisch premier Miloš Vučević opgepakt op verdenking van corruptie en witwassen",
+  "bron": "Newsmonkey -",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Corruptie & integriteit",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "corruptie",
+   "witwassen"
+  ],
+  "samenvatting": "Voormalig Servisch premier Miloš Vučević opgepakt op verdenking van corruptie en witwassen Newsmonkey -",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnZMWU4tT0NHMXc0ajRMS25Zc2IwaXdKNE1lNDZEMmZCSU9Cc3VPaTU0VmU4UzBndGU4Q2FHRDZxU2hYNk16bDFfMEF2YTFBYWJCbXVQVndUSkhUc05WWWFCQXhxbWkwVzRNdHJHOWpTN2p0UnV1VTdKX1F5b3A0S1Q5Y1ViaHNLRVVZaV9iRmdfSVFEYkJFOXBjUTR1QlMySFpUWFUzZl9fazFhMFZWTVRhTQ?oc=5"
+ },
+ {
   "id": "4e57f4fb7a",
   "datum": "2026-12-21",
   "tijd": "19:00",
@@ -110,37 +226,14 @@
   "regio": "Noord-Brabant",
   "dossiers": [
    "Autobranche & garages",
-   "Buitengebied & recreatie",
    "Vastgoed & huisvesting"
   ],
   "tags": [
-   "erf",
    "kentekens",
    "woning"
   ],
   "samenvatting": "Zeven bewoners en recreanten van recreatiepark d’n Mastendol in Rijen konden van de ene op de andere dag niet meer het terrein op met de auto. Hierdoor konden zij niet meer bij hun eigen woning of kavel komen. De beheerder had hun kentekens geblokkeerd in het systeem nadat zij niet instemden met het parkreglement. Maan",
   "link": "https://www.omroepbrabant.nl/nieuws/6040215/parkbeheerder-blokkeert-kentekens-bewoners-stappen-naar-rechter"
- },
- {
-  "id": "a4cef2815d",
-  "datum": "2026-12-21",
-  "tijd": "18:35",
-  "nieuw": true,
-  "titel": "Leerling slaat docent naar de grond en komt terug met zijn vader",
-  "bron": "Omroep Gelderland",
-  "verzameld_via": "Omroep Gelderland",
-  "soort": "Nieuwsbericht",
-  "regio": "Gelderland",
-  "dossiers": [
-   "Jeugd & jonge aanwas",
-   "Milieucriminaliteit & afval"
-  ],
-  "tags": [
-   "grond",
-   "school"
-  ],
-  "samenvatting": "Zonder aarzeling trok biologiedocent Tim twee vechtende leerlingen voor middelbare school Pantarijn in Wageningen uit elkaar. Een andere leerling viel hem daarop aan en sloeg de docent met een stevige hoek naar de grond. Even later kwam hij terug met zijn vader, die de docent ook te lijf ging. Ruim anderhalf jaar later",
-  "link": "https://www.gld.nl/nieuws/8558757/leerling-slaat-docent-naar-de-grond-en-komt-terug-met-zijn-vader"
  },
  {
   "id": "b07ee72d01",
@@ -172,11 +265,9 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Vastgoed & huisvesting",
-   "Wapens, explosieven & vuurwerk"
+   "Vastgoed & huisvesting"
   ],
   "tags": [
-   "vuurwerk",
    "woning"
   ],
   "samenvatting": "De politie heeft maandag in Bureau Brabant herkenbare beelden getoond van de man die op 12 september brand stichtte bij een woning aan de Muizenberglaan in Breda. Eerder werden alleen onherkenbare beelden van hem gedeeld, omdat hij mogelijk minderjarig is. Omdat de verdachte zich niet heeft gemeld, heeft de politie nu ",
@@ -268,10 +359,31 @@
   "link": "https://www.gld.nl/nieuws/8560961/oud-president-motorclub-caloh-wagoh-duikt-op-in-drugszaak-jan-g"
  },
  {
+  "id": "ab94871987",
+  "datum": "2026-12-21",
+  "tijd": "15:56",
+  "nieuw": true,
+  "titel": "Voormalig Servisch premier gearresteerd in verband met onderzoek naar corruptie, witwassen en belastingontduiking.",
+  "bron": "Vietnam.vn",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Corruptie & integriteit",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "corruptie",
+   "witwassen"
+  ],
+  "samenvatting": "Voormalig Servisch premier gearresteerd in verband met onderzoek naar corruptie, witwassen en belastingontduiking. Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3MyajU4QWdOZFh1SEdlZHJKY3VOZ2tsNTV1VUw5NHpNZTJZN0luaUZ3Rmh3NDBwb0NzRlVEN2RlR2ZHX2EzQ2V5WHdUeU5PQzQtak43ekNWdkJBYkc0ZHRMMnpUTlhJTDluU1FBRG9Pa2JYVFNkMTItUV9JMnA0R3dnUWhxS21SWXN1SDNZZ0VWQXBDUFVOYXl6U1lhZklxVVFzZXhPR3ppdw?oc=5"
+ },
+ {
   "id": "e1370f8a77",
   "datum": "2026-12-21",
   "tijd": "15:52",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Nederlandse drugsverdachte die 6 jaar op de vlucht was uitgeleverd door Emiraten",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -293,7 +405,7 @@
   "id": "f571cef1d8",
   "datum": "2026-12-21",
   "tijd": "15:43",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie denkt aan misdrijf na vondst van twee doden in flatwoning",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -314,7 +426,7 @@
   "id": "9c86430fdb",
   "datum": "2026-12-21",
   "tijd": "15:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Saints & Stars-oprichter Tom Moos krijgt taakstraf en boete van OM wegens mensensmokkel",
   "bron": "quotenet.nl",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -333,7 +445,7 @@
   "id": "993ed9d3d1",
   "datum": "2026-12-21",
   "tijd": "15:32",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Celstraffen tot 20 jaar voor mislukte moordaanslag op Iraanse activist in Haarlem",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -355,7 +467,7 @@
   "id": "6b45b530bb",
   "datum": "2026-12-21",
   "tijd": "15:28",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "21/12 in Nieuwsuur: Rechtszaak ShinyHunters • In gesprek met burgemeester Westerwolde • Situatie Cuba",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -378,7 +490,7 @@
   "id": "d229b99989",
   "datum": "2026-12-21",
   "tijd": "15:06",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Hacker Pepijn van der S. (24) zou opdracht hebben gegeven tot moord op lid hackersgroep ShinyHunters en een onderzoeker van Google - Het Parool",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -397,7 +509,7 @@
   "id": "e534334a5c",
   "datum": "2026-12-21",
   "tijd": "14:58",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Koningin Sonja in gesprek met slachtoffers van mensenhandel",
   "bron": "Plusonline.nl",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -416,7 +528,7 @@
   "id": "cac53c3b2f",
   "datum": "2026-12-21",
   "tijd": "14:44",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Voortvluchtige Amsterdammer (43) uitgeleverd vanuit Dubai voor cocaïnesmokkel en witwassen",
   "bron": "Headliner.nl",
   "verzameld_via": "Nieuws — Witwassen & geldstromen",
@@ -438,7 +550,7 @@
   "id": "87f8016148",
   "datum": "2026-12-21",
   "tijd": "14:44",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Koningin Sonja in gesprek met slachtoffers van mensenhandel",
   "bron": "RTL.nl",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -457,7 +569,7 @@
   "id": "c47ac36ab3",
   "datum": "2026-12-21",
   "tijd": "14:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Viereneenhalf jaar cel voor drugsbezit en drugsdumping in Overloon",
   "bron": "Omroep Land van Cuijk",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -476,7 +588,7 @@
   "id": "7a357cb856",
   "datum": "2026-12-21",
   "tijd": "14:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Dode gevonden in flat na melding van stank door buren",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -764,6 +876,25 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6040153/man-scheldt-medewerkers-kfc-uit-omdat-hij-geen-extra-saus-krijgt-taakstraf"
  },
  {
+  "id": "84621ae8f2",
+  "datum": "2026-12-21",
+  "tijd": "12:13",
+  "nieuw": false,
+  "titel": "Twee keer brand gesticht bij voordeur: bewoners lichtgewond",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een voordeur van een woning aan de Schermhorst in Doetinchem stond in de nacht van zondag op maandag twee keer in brand. De politie bevestigt dat het om brandstichtingen gaat.",
+  "link": "https://www.gld.nl/nieuws/8560713/twee-keer-brand-gesticht-bij-voordeur-bewoners-lichtgewond"
+ },
+ {
   "id": "970a8b1ec6",
   "datum": "2026-12-21",
   "tijd": "12:10",
@@ -855,25 +986,6 @@
   "tags": [],
   "samenvatting": "Justitiële verkenningen: bestrijding van criminaliteit met grote maatschappelijke schade WODC - Wetenschappelijk Onderzoek- en Datacentrum",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQTJhM2NveFJGSmsyTXBFOUg3NWpxdUxsNGhUb21ONjE5cGZJdlV3SC14dWtROGcxT18wR2h6VGFveFE5UDJtWFBZYkI0TjV0WWE2a2VGQUxpcThoQkZtSFpXajJoajVmNktGd3BLeGJzcGdwM0VCdFFVNUtHV2FrRU02M2FpU1NRTFF0ajQ0c3hmcERpY2FNaW9rTGFoNHlMMVpYZ1A1S0t0TXJuSU9SSmw2ZENWT28xZGVlS2pKUWUtSmstMkdiTlpoMF9tUQ?oc=5"
- },
- {
-  "id": "debf430d8e",
-  "datum": "2026-12-21",
-  "tijd": "10:30",
-  "nieuw": false,
-  "titel": "70-jarige beschoten met luchtbuks in Nuenen: opgepakte man langer vast",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "wapen"
-  ],
-  "samenvatting": "De man uit Eindhoven die woensdag werd opgepakt voor het beschieten van een 70-jarige man met een luchtbuks in Nuenen, blijft twee weken langer vastzitten. Het voorarrest van de 28-jarige Eindhovenaar werd vrijdag verlengd door de rechter-commissaris. Hij wordt verdacht van poging tot doodslag. De Eindhovenaar zou vori",
-  "link": "https://www.omroepbrabant.nl/nieuws/6040108/70-jarige-beschoten-met-luchtbuks-in-nuenen-opgepakte-man-langer-vast"
  },
  {
   "id": "c6aff12dcd",
@@ -1033,25 +1145,6 @@
   ],
   "samenvatting": "Goedemorgen! De Amerikaanse politiek buigt zich vandaag over veelbesproken exportcontroles van AI-chips, die ook Nederlandse bedrijven zullen treffen. Verder is er een uitspraak over de liquidatiepoging gericht tegen een Iraanse activist in Haarlem. Eerst het weer: Er is veel bewolking en vooral in het noordoosten kan ",
   "link": "https://nos.nl/l/2644853"
- },
- {
-  "id": "58554d5b85",
-  "datum": "2026-12-21",
-  "tijd": "07:00",
-  "nieuw": false,
-  "titel": "Urk - Urker mannenkoor Hallelujah viert 130-jarig jubileum met afscheidsconcert van dirigent",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Jeugd & jonge aanwas"
-  ],
-  "tags": [
-   "jonge aanwas"
-  ],
-  "samenvatting": "Het zal even wennen zijn voor de leden van Het Urker Mannenkoor Hallelujah. Na bijna 25 jaar staat dirigent Bert Moll binnenkort niet meer voor het koor. De 71-jarige Moll leidt nog de kerstconcerten en neemt eind januari afscheid tijdens een speciaal jubileumconcert van het mannenkoor. \"Als ik voor het koor sta, heb i",
-  "link": "https://www.omroepflevoland.nl/nieuws/535580/urker-mannenkoor-hallelujah-viert-130-jarig-jubileum-met-afscheidsconcert-van-dirigent"
  },
  {
   "id": "043c8ec6e0",
@@ -1309,27 +1402,6 @@
   ],
   "samenvatting": "Een varkensbedrijf aan het Zuidermeerpad 4 in Creil heeft jarenlang op grote schaal de regels voor milieu, mest en dierenwelzijn overtreden. Hoewel toezichthouders al vanaf 2005 herhaaldelijk misstanden bij het bedrijf vaststelden, startte de provincie Flevoland pas eind 2020 een procedure die uiteindelijk leidde tot h",
   "link": "https://www.omroepflevoland.nl/nieuws/536050/jarenlang-overtredingen-in-varkensbedrijf-bij-creil:-hoe-kon-dit-zo-lang-doorgaan"
- },
- {
-  "id": "57fa988b6b",
-  "datum": "2026-12-20",
-  "tijd": "18:49",
-  "nieuw": false,
-  "titel": "Dronten - Dronten legt vast wat er gebeurt met waardevolle spullen uit geruimde graven",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Buitengebied & recreatie"
-  ],
-  "tags": [
-   "burgemeester",
-   "stal"
-  ],
-  "samenvatting": "De gemeente Dronten heeft een protocol opgesteld voor het geval bij het ruimen van graven waardevolle spullen worden gevonden. Dat blijkt uit een besluit van het college van burgemeester en wethouders. De afgelopen jaren is het aantal grafruimingen op begraafplaats De Wissel volgens de gemeente fors toegenomen. Daarmee",
-  "link": "https://www.omroepflevoland.nl/nieuws/535657/dronten-legt-vast-wat-er-gebeurt-met-waardevolle-spullen-uit-geruimde-graven"
  },
  {
   "id": "23537ae725",
@@ -2611,6 +2683,26 @@
   ],
   "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
+ },
+ {
+  "id": "ecb12fdc67",
+  "datum": "2026-12-18",
+  "tijd": "15:01",
+  "nieuw": false,
+  "titel": "Eén knal veranderde het leven van Tycho (14)",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "vuurwerk"
+  ],
+  "samenvatting": "Tycho (14) wilde met een vriendje een cobra afsteken. De bedoeling was om de zware knal te filmen, maar het liep helemaal fout. Het vuurwerk ontplofte vlakbij z'n hand, die werd opengespleten door de explosie. Met de jaarwisseling in zicht trekt de vader van Tycho langs scholen om kinderen te wijzen op de gevaren van i",
+  "link": "https://www.gld.nl/nieuws/8553661/een-knal-veranderde-het-leven-van-tycho-14"
  },
  {
   "id": "0bec61454f",
@@ -22074,6 +22166,27 @@
   ],
   "samenvatting": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen BN DeStem",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGxFMlNxTTB5RkJXZ2p2Z3ZGZlhDRUhVZWY3NkxNc0JiV18xclVvb3l0d2IwTk9FcHJhb3NGZmNxMF9EX1VqS2hxTnlOQ1U3Q2w3WnZ5dXZfd2pXSnRqTlo3WnhUMWRvaTJhSmhtZy1vSVI3N2I4N3k4RzVsT0lGQWpYVnpJZy1wQnBvV0xvRlZYbk9HalZxWkJOZ1NLakoyakg2aUM4ZnRQX3VobHpPcWVDNXp2cXVsMW9HaDk0ZndndFdkUVV4LS1hZGFSbEZHY0M0Z1RkRDAxUQ?oc=5"
+ },
+ {
+  "id": "8d260c658f",
+  "datum": "2026-11-24",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen",
+  "bron": "AD.nl",
+  "verzameld_via": "Nieuws — Beleid, wetgeving & toezicht",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Autobranche & garages",
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [
+   "garage",
+   "ondermijning"
+  ],
+  "samenvatting": "Sluis zet speurhonden in tegen ondermijning, controles op Zwin College en bij 300 garageboxen AD.nl",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXdGa1RzQS1PRUY2a29wTTdZRDFJQ3FySHk1QkVyNWdBZEkwWVNydVdpOTFoM1gwRjVPN1E3LU9nZUVPNWs0NF9XR29wMG1lMHpaTFRTQnI4bHNPc1A5YVZmWmFGOWY0bnc2blBPdVdYTVJqU0NrbTg5NVVRSnlaZXc5TVJua1l4aEhPUmwzVDhxaFZnMkswdkVXZHBfYWI4eVJTR3F0bUlTYzNCZzdpSTdLZi1IOGhSV0ktWTBUcUtkaGVy?oc=5"
  },
  {
   "id": "398a97f4d1",
@@ -133215,6 +133328,30 @@
   ],
   "samenvatting": "Tot 9 jaar cel voor drugslab in Neerkant en opslag van drugs in Someren De Rechtspraak",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUUdyRmFpTEZmaG1zYkdfRWNZelI2UUJER01tMHdFbVJBS3QxeDhBUGUxclY0QmFLb29BaFpSLVRtUU5fVkpsMzdsZ3RBODB3aVpaSE1WNWhPUm41UVIxbnlRVVdhdDRwQWhRMFhfbFZkVU5JVDVEZjFZb2lJYUplVzhJNVU0bEY3MDVUTkpYVnQyZ0V2UXhjbTdzaldxbGNocHc5elh0VU1Gd05yNGpnc3lSYTA4QWVZNkxNLVNqSVhKVlFCSmlCelY4YW05UzdNaDd4X19NQUVfVTRxV1FubHdtWnpoaVBHRmZFUnlSZGpVOHZiOF9kNVFFcDk0dmxIcmlWMklEVk9YdHg4NFF0OA?oc=5"
+ },
+ {
+  "id": "762a3822cf",
+  "datum": "2023-01-17",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Burgemeester Spies aanwezig bij nieuw akkoord weerbaarheid tegen ondermijning in het buitengebied",
+  "bron": "Alphens.nl",
+  "verzameld_via": "Gemeenten & burgemeesters",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Bibob & bestuurlijke aanpak",
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "buitengebied",
+   "burgemeester",
+   "ondermijning",
+   "weerbaarheid tegen ondermijning"
+  ],
+  "samenvatting": "Burgemeester Spies aanwezig bij nieuw akkoord weerbaarheid tegen ondermijning in het buitengebied Alphens.nl",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXFPVXhPYXZaU29VR0VvekFIM2VpdnJLa25ud2tzUUFST2hYRXRVNVdQYXVlaEN6dndsOUFBV3NvTE1FYXVvdy1SYlh2V2dZT3VGOGtXQVJ1a25kbDZSR3FzVlFHaklVTGhqT0RWRl9NRDFtTXotWWN6Mlk3VjVFUWhGbk9uOEhPR3lJZnNKQm9yQk5hd1doTUhmWi1aczlHRmY4SV9rclJFTnkyZ01zVUM5VHg1UGpiWHlwQlYzR3ZyNzQwMkR1YklhR1nSAcsBQVVfeXFMTnBpaUFSMVRGY2UzZks4Zmw2OXo1YzNNNDljdWowd0FfaEZJSmU2cUlMUHFIbTh4c19zX0wwck1fMTl0TENYUmN2YktYTXBPU2lrM2R0dGdpRTluVHVmS0VqR0lsMTl0N3F3b1daLVN0Vmo5VFUzb09SekZjWmpYOFVZYmV3OVZkalk0dmVfTkJ4TmMyWldhY1ctNDVUSUNwUm9lVjcwSm9NS1BJcURpMEFVbmxvVjZDLVRGcDNSaVdtY3ByZzl6N2FFekk?oc=5"
  },
  {
   "id": "99fae4ef2d",
