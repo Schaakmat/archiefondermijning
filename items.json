@@ -1,5 +1,68 @@
 [
  {
+  "id": "85b9a13753",
+  "datum": "2026-12-22",
+  "tijd": "21:10",
+  "nieuw": true,
+  "titel": "Aanhouding na vondst 131 kilo vuurwerk • zware botsing tussen twee auto's",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk",
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8561077/aanhouding-na-vondst-131-kilo-vuurwerk-zware-botsing-tussen-twee-autos"
+ },
+ {
+  "id": "eccf667c32",
+  "datum": "2026-12-22",
+  "tijd": "18:54",
+  "nieuw": true,
+  "titel": "Twee Overijsselse militairen vervolgd na verwoestende brand in Wezep",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "loods"
+  ],
+  "samenvatting": "Het Openbaar Ministerie vervolgt twee militairen uit Overijssel voor een brand op de Prinses Margrietkazerne in Wezep. De twee worden verdacht van brand door schuld. Bij de brand in 2024 werd een loods verwoest en raakten meerdere militairen gewond.",
+  "link": "https://www.oost.nl/nieuws/3733945/twee-overijsselse-militairen-vervolgd-na-verwoestende-brand-in-wezep"
+ },
+ {
+  "id": "ac336182e4",
+  "datum": "2026-12-22",
+  "tijd": "18:35",
+  "nieuw": true,
+  "titel": "Twee militairen vervolgd voor verwoestende brand in kazerne Wezep",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Drugsproductie & labs",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "loods",
+   "vuurwerk"
+  ],
+  "samenvatting": "Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as legde. Het duo wordt verdacht van brand door schuld, laat een woordvoerder weten. In de nacht van 18 op 19 december brak brand uit in een loods van de Prinses Margrietkazer",
+  "link": "https://nos.nl/l/2645043"
+ },
+ {
   "id": "789b166c20",
   "datum": "2026-12-22",
   "tijd": "17:56",
@@ -10,22 +73,34 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Beleid, wetgeving & toezicht",
-   "Corruptie & integriteit",
-   "Criminele samenwerkingsverbanden",
    "Jeugd & jonge aanwas",
    "Zorgfraude & sociale zekerheid"
   ],
   "tags": [
-   "ambtenaar",
    "jeugd",
-   "jongeren",
-   "organisatie",
-   "toezichthouder",
    "zorgaanbieder"
   ],
   "samenvatting": "Vijf Flevolandse gemeenten hebben terecht de samenwerking met jeugdzorgaanbieder Careforyou beëindigd. Dat heeft de kortgedingrechter dinsdag bepaald. Volgens de rechter heeft het bedrijf het Flevolandse contract waarschijnlijk in de wacht gesleept met een valse referentieverklaring. De zorgaanbieder eiste onder meer b",
   "link": "https://www.omroepflevoland.nl/nieuws/536470/gemeenten-mochten-stoppen-met-jeugdzorginstelling-die-een-dubieuze-referentie-opvoerde"
+ },
+ {
+  "id": "a47d11a56b",
+  "datum": "2026-12-22",
+  "tijd": "17:30",
+  "nieuw": true,
+  "titel": "Begeleider regelt droomdag voor politiefan John op het bureau in Vlissingen: 'Hij fleurt helemaal op'",
+  "bron": "Omroep Zeeland",
+  "verzameld_via": "Omroep Zeeland",
+  "soort": "Nieuwsbericht",
+  "regio": "Zeeland",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden"
+  ],
+  "tags": [
+   "leider"
+  ],
+  "samenvatting": "Met zijn politiejas en pet beleeft John de dag van zijn leven. Zelfs een politiehond luistert naar hem.",
+  "link": "https://www.omroepzeeland.nl/nieuws/19056189/begeleider-regelt-droomdag-voor-politiefan-john-op-het-bureau-in-vlissingen-hij-fleurt-helemaal-op"
  },
  {
   "id": "a24bb32ee8",
@@ -47,6 +122,110 @@
   "link": "https://www.omroepflevoland.nl/nieuws/536468/'kut-kou'-op-kersttas-van-scooterrijder-in-dronten:-superleuk-maar-toch-een-waarschuwing"
  },
  {
+  "id": "2bc4719eaf",
+  "datum": "2026-12-22",
+  "tijd": "17:25",
+  "nieuw": true,
+  "titel": "Dronten - 'Kut kou' op kersttas van motorrijder in Dronten: superleuk maar toch een waarschuwing",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder"
+  ],
+  "samenvatting": "Een motorrijder in Dronten heeft maandagavond de aandacht getrokken met een opvallende kersttas. Op zijn rug droeg hij een tas met lichtjes, die afbeeldingen en teksten zoals 'Kerst' en 'Kut kou' toonden. De politie kan de versiering wel waarderen, maar heeft de bestuurder toch een waarschuwing gegeven. De verkeerspoli",
+  "link": "https://www.omroepflevoland.nl/nieuws/536468/'kut-kou'-op-kersttas-van-motorrijder-in-dronten:-superleuk-maar-toch-een-waarschuwing"
+ },
+ {
+  "id": "f28b2c940a",
+  "datum": "2026-12-22",
+  "tijd": "17:14",
+  "nieuw": true,
+  "titel": "Man neergestoken in Eindhoven, deel Woenselse Markt afgezet",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Horeca, winkels & dienstverlening"
+  ],
+  "tags": [
+   "kapper"
+  ],
+  "samenvatting": "Een man is rond half zes neergestoken voor een kapperszaak aan de Woenselse Markt in Eindhoven. Hij is met spoed met een ambulance naar het ziekenhuis gebracht. De verdachte ging er te voet vandoor. Veel agenten gingen naar hem op zoek. Korte tijd later hield de politie een verdachte aan. Een deel van de Woenselse Mark",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040424/man-neergestoken-in-eindhoven-deel-woenselse-markt-afgezet"
+ },
+ {
+  "id": "00e6ad3c56",
+  "datum": "2026-12-22",
+  "tijd": "17:14",
+  "nieuw": true,
+  "titel": "Overleden persoon aangetroffen in woning in Baars",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "In een woning in het Steenwijkerlandse Baars is vanmiddag een overleden persoon aangetroffen. De politie doet samen met de Forensische Opsporing onderzoek in de woning aan de Baarsweg.",
+  "link": "https://www.oost.nl/nieuws/3733939/overleden-persoon-aangetroffen-in-woning-in-baars"
+ },
+ {
+  "id": "8d74abb120",
+  "datum": "2026-12-22",
+  "tijd": "16:58",
+  "nieuw": true,
+  "titel": "Zes pups achtergelaten naast afvalcontainer in Enschede: 'Ze keken heel zielig'",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "afval",
+   "container"
+  ],
+  "samenvatting": "Een doos met daarin zes jonge puppy's naast een afvalcontainer. Zo trof iemand op 14 december de hondjes aan achter een hek aan de Rembrandtlaan in Enschede. De dieren waren daar achtergelaten, zonder hun moeder. De politie onderzoekt wie er verantwoordelijk is voor de dumping.",
+  "link": "https://www.oost.nl/nieuws/3733751/zes-pups-achtergelaten-naast-afvalcontainer-in-enschede-ze-keken-heel-zielig"
+ },
+ {
+  "id": "6b9f64770e",
+  "datum": "2026-12-22",
+  "tijd": "16:55",
+  "nieuw": true,
+  "titel": "Gebed zonder eind: Tom de Wal krijgt groen licht om door te gaan in Dussen",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Horeca, winkels & dienstverlening",
+   "Jeugd & jonge aanwas",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "exploitatievergunning",
+   "horeca",
+   "pand",
+   "school",
+   "vergunning"
+  ],
+  "samenvatting": "Gebedsgenezer Tom de Wal mag doorgaan met zijn diensten in het voormalige partycentrum in Dussen. Dat heeft de gemeente Altena besloten na advies van een onafhankelijke bezwarencommissie. De gemeente veegt de bezwaren van buurtbewoners daarmee van tafel. Buurtbewoner Helga Gardenier baalt: \"In onze ogen heeft hij nu gr",
+  "link": "https://www.omroepbrabant.nl/nieuws/6037343/gebed-zonder-eind-tom-de-wal-krijgt-groen-licht-om-door-te-gaan-in-dussen"
+ },
+ {
   "id": "775972aa6b",
   "datum": "2026-12-22",
   "tijd": "16:16",
@@ -57,11 +236,9 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Criminele samenwerkingsverbanden",
-   "Wapens, explosieven & vuurwerk"
+   "Criminele samenwerkingsverbanden"
   ],
   "tags": [
-   "explosie",
    "organisatie"
   ],
   "samenvatting": "Een 16-jarige jongen uit Hoeksche Waard wordt verdacht van het voorbereiden van een terroristische aanslag, dat meldt het Openbaar Ministerie (OM). Ook wordt hij verdacht van deelname aan een terroristische organisatie. Hij is vorige week opgepakt. De aanhouding vond afgelopen donderdag plaats in de Zuid-Hollandse geme",
@@ -78,63 +255,13 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Geweld, liquidaties & bedreiging",
-   "Vastgoed & huisvesting"
+   "Geweld, liquidaties & bedreiging"
   ],
   "tags": [
-   "moord",
-   "woning"
+   "moord"
   ],
   "samenvatting": "De rechtszaak rond de moord op de 40-jarige Poolse Pawel in Lelystad wordt op 21 mei inhoudelijk behandeld. Dat werd dinsdag duidelijk tijdens een voorbereidende zitting. De verdachte, Robert K. (33) uit Lelystad, zit in voorarrest. Pawel kwam door messteken in zijn hals en schouder om het leven eind september vorig ja",
   "link": "https://www.omroepflevoland.nl/nieuws/536463/verdachte-van-moord-op-poolse-man-in-lelystad-in-mei-voor-rechter"
- },
- {
-  "id": "ef9b808525",
-  "datum": "2026-12-22",
-  "tijd": "15:46",
-  "nieuw": true,
-  "titel": "Politie pakt crimineel contact op in zaak lekkende Tilburgse wijkagent",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Autobranche & garages",
-   "Criminele samenwerkingsverbanden",
-   "Horeca, winkels & dienstverlening",
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "criminele organisatie",
-   "kentekens",
-   "makelaar",
-   "organisatie",
-   "shishalounge",
-   "woning"
-  ],
-  "samenvatting": "De politie heeft een man opgepakt die mogelijk het contact vormde tussen een Tilburgse wijkagent en de onderwereld. De officier van justitie vertelde dat dinsdag op de tweede tussentijdse zitting rond de opgepakte Furkan U. (28) uit Veghel. Hij was wijkagent in Tilburg en zou tegen betaling informatie hebben opgezocht ",
-  "link": "https://www.omroepbrabant.nl/nieuws/6040388/politie-pakt-crimineel-contact-op-in-zaak-lekkende-tilburgse-wijkagent"
- },
- {
-  "id": "23286bf054",
-  "datum": "2026-12-22",
-  "tijd": "15:43",
-  "nieuw": true,
-  "titel": "Woede-uitbarsting op parkeerplaats in Budel: man ramt auto aan gort",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Horeca, winkels & dienstverlening",
-   "Trustkantoren & rechtspersonen"
-  ],
-  "tags": [
-   "bestuurder",
-   "supermarkt"
-  ],
-  "samenvatting": "Een man heeft zondag op een parkeerplaats aan de Dr. Anton Mathijsenstraat in Budel een auto flink toegetakeld met een knuppel. De bestuurder en een bijrijder waren nèt uitgestapt Op beelden die in het dorp rondgaan, is te zien hoe de man meerdere keren op de auto inslaat en zelfs de ruiten kapotslaat. Op de video is t",
-  "link": "https://www.omroepbrabant.nl/nieuws/6040408/woede-uitbarsting-op-parkeerplaats-in-budel-man-ramt-auto-aan-gort"
  },
  {
   "id": "e60d83795e",
@@ -175,10 +302,29 @@
   "link": "https://www.oost.nl/nieuws/3733722/veel-horecazaken-blijven-dicht-met-kerst-we-zijn-zuinig-op-onze-mensen"
  },
  {
+  "id": "d1f4555e36",
+  "datum": "2026-12-22",
+  "tijd": "15:00",
+  "nieuw": true,
+  "titel": "Amsterdammer (25) aangehouden voor neerschieten van man in woning in De Pijp - Het Parool",
+  "bron": "AT5 / Amsterdam",
+  "verzameld_via": "AT5 / Amsterdam",
+  "soort": "Nieuwsbericht",
+  "regio": "Amsterdam",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Amsterdammer (25) aangehouden voor neerschieten van man in woning in De Pijp Het Parool",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUNsUFhia3lVRnFjRHFUVWtaLTlqbWpjNjV6MTVYUEJyamtVdUkwYmJNVUl2Rk5sal90R0NYam9rbXVlTkY3ei1pckZJdkVsVjhvdkk1ZlpjY3NzX0hweFNRNXM0aVI2NTdZRWNGSVZjWlJYRWw2ZW1PTWZzNWZaYkxCQ3g0YV9teHZvaW4xTnN6SEpFRWczVGxicTJFTUdZWXRhNVhEUnVCSkYyTzlLY0ZkX1M1aXc?oc=5"
+ },
+ {
   "id": "c50a7d70e4",
   "datum": "2026-12-22",
   "tijd": "14:12",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "40 verwaarloosde katten uit ondergepoepte woning Eindhoven gehaald",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -197,7 +343,7 @@
   "id": "c790b7100c",
   "datum": "2026-12-22",
   "tijd": "13:45",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Explosieven-experts ingeschakeld na vondst zwaar illegaal vuurwerk in huis",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -220,7 +366,7 @@
   "id": "ef4d0a8f68",
   "datum": "2026-12-22",
   "tijd": "13:44",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Jongen (16) opgepakt voor voorbereiden terroristische aanslag",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -239,7 +385,7 @@
   "id": "2b54516fa6",
   "datum": "2026-12-22",
   "tijd": "13:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie geeft infoavond over herkennen van cannabisplantages en drugsafval in Meise",
   "bron": "HLN",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -260,7 +406,7 @@
   "id": "ebccbcc354",
   "datum": "2026-12-22",
   "tijd": "13:27",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie moet sieraden mogelijk teruggeven aan verdachten van oplichting",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -279,7 +425,7 @@
   "id": "88c17d9e07",
   "datum": "2026-12-22",
   "tijd": "12:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Snackbareigenaar niet de cel in na stiekem maken beelden op toilet",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -302,7 +448,7 @@
   "id": "cb2b2bd780",
   "datum": "2026-12-22",
   "tijd": "10:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man uit Losser moet 3,5 jaar de cel in voor drugslab in zijn woning en garage",
   "bron": "Tubantia",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -325,7 +471,7 @@
   "id": "efde3d4457",
   "datum": "2026-12-22",
   "tijd": "10:47",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Koffer vol heroïne en andere drugs op Eindhoven Airport: tweetal opgepakt",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -337,7 +483,6 @@
   ],
   "tags": [
    "beveiliging",
-   "drugssmokkel",
    "haven"
   ],
   "samenvatting": "Een man en vrouw worden verdacht van het smokkelen van meerdere kilo’s heroïne en andere drugs op Eindhoven Airport. De drugs werden vorige week gevonden in een koffer na het scannen van de bagage voorafgaand aan de vlucht. De koffer was onderweg naar Boekarest, maar de luchthavenbeveiliging zag verdachte vlakken op de",
@@ -347,7 +492,7 @@
   "id": "0bc2bcea2b",
   "datum": "2026-12-22",
   "tijd": "10:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "336 lachgascilinders gevonden in bedrijfsbusje: bestuurder (23) aangehouden",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -366,7 +511,7 @@
   "id": "f8110e67fd",
   "datum": "2026-12-22",
   "tijd": "10:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Laconiek en bezorgd: ASML-medewerkers reageren wisselend op exportwet",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -389,7 +534,7 @@
   "id": "88acd20d18",
   "datum": "2026-12-22",
   "tijd": "10:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Verdachte aangehouden na relationele ruzie: slachtoffer en agent gewond geraakt",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -408,7 +553,7 @@
   "id": "b7ec2304c7",
   "datum": "2026-12-22",
   "tijd": "09:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Inbrekers slaan nu ook op klaarlichte dag toe: politie waarschuwt",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -427,7 +572,7 @@
   "id": "08a74d1da5",
   "datum": "2026-12-22",
   "tijd": "08:33",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Drugs, stiletto's en patronen in woning Westdorpe, bewoner zit nog vast",
   "bron": "Omroep Zeeland",
   "verzameld_via": "Omroep Zeeland",
@@ -446,7 +591,7 @@
   "id": "40a9fa5663",
   "datum": "2026-12-22",
   "tijd": "08:17",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Integrale controles hoger om handel in drugs en witwassen tegen te gaan in gemeente Nijkerk",
   "bron": "stadnijkerk.nl",
   "verzameld_via": "Nieuws — Witwassen & geldstromen",
@@ -465,7 +610,7 @@
   "id": "b54cd0a06b",
   "datum": "2026-12-22",
   "tijd": "08:12",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie krijgt twee miljoen extra en wil voortaan 24/7 aanwezig zijn in de haven",
   "bron": "Omroep Zeeland",
   "verzameld_via": "Omroep Zeeland",
@@ -484,7 +629,7 @@
   "id": "c3723eccf5",
   "datum": "2026-12-22",
   "tijd": "05:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Nieuwe vorm van oplichting: nep-collectanten vragen om donaties",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -503,7 +648,7 @@
   "id": "1119ff388f",
   "datum": "2026-12-22",
   "tijd": "05:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Nieuwe vorm van oplichting: nepcollectanten vragen om donaties",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -522,7 +667,7 @@
   "id": "c26faf8724",
   "datum": "2026-12-22",
   "tijd": "05:27",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Een van twee koelsystemen ruimtestation ISS uitgevallen",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -541,7 +686,7 @@
   "id": "679c7371ef",
   "datum": "2026-12-22",
   "tijd": "05:04",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Brand in rijksmonument • zwaar vuurwerk in weiland",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -562,7 +707,7 @@
   "id": "5bc82fbfe3",
   "datum": "2026-12-21",
   "tijd": "21:21",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Kind omgekomen bij mogelijk verkeersongeluk Noordwolde, verdachte aangehouden",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -581,7 +726,7 @@
   "id": "a4acebd550",
   "datum": "2026-12-21",
   "tijd": "21:20",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Auto rijdt door garagedeur • zwaar vuurwerk in weiland",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -604,7 +749,7 @@
   "id": "f925c1c8e6",
   "datum": "2026-12-21",
   "tijd": "21:05",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Geiten ontsnappen twee keer en belanden langs de N389 bij Zevenbergen",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -623,7 +768,7 @@
   "id": "3284ed5c31",
   "datum": "2026-12-21",
   "tijd": "21:05",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Geiten nemen de benen en zorgen voor opschudding langs N389",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -642,7 +787,7 @@
   "id": "50efc1fc7f",
   "datum": "2026-12-21",
   "tijd": "20:49",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie vindt kilo's zeer zwaar vuurwerk in woning in Almere, deel verstopt in bankstel",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -3111,6 +3256,26 @@
   ],
   "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
+ },
+ {
+  "id": "ecb12fdc67",
+  "datum": "2026-12-18",
+  "tijd": "15:01",
+  "nieuw": false,
+  "titel": "Eén knal veranderde het leven van Tycho (14)",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "vuurwerk"
+  ],
+  "samenvatting": "Tycho (14) wilde met een vriendje een cobra afsteken. De bedoeling was om de zware knal te filmen, maar het liep helemaal fout. Het vuurwerk ontplofte vlakbij z'n hand, die werd opengespleten door de explosie. Met de jaarwisseling in zicht trekt de vader van Tycho langs scholen om kinderen te wijzen op de gevaren van i",
+  "link": "https://www.gld.nl/nieuws/8553661/een-knal-veranderde-het-leven-van-tycho-14"
  },
  {
   "id": "0bec61454f",
