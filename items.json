@@ -1,5 +1,26 @@
 [
  {
+  "id": "5f6b2c0bf6",
+  "datum": "2026-12-22",
+  "tijd": "21:22",
+  "nieuw": true,
+  "titel": "Gewonden bij aanrijding • aanhouding na vuurwerkvondst",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk",
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8561077/gewonden-bij-aanrijding-aanhouding-na-vuurwerkvondst"
+ },
+ {
   "id": "85b9a13753",
   "datum": "2026-12-22",
   "tijd": "21:10",
@@ -52,15 +73,56 @@
   "regio": "Landelijk",
   "dossiers": [
    "Buitengebied & recreatie",
-   "Drugsproductie & labs",
-   "Wapens, explosieven & vuurwerk"
+   "Drugsproductie & labs"
   ],
   "tags": [
-   "loods",
-   "vuurwerk"
+   "loods"
   ],
   "samenvatting": "Het Openbaar Ministerie vervolgt twee militairen die worden verdacht van betrokkenheid bij de grote brand die eind 2024 een loods in Wezep in de as legde. Het duo wordt verdacht van brand door schuld, laat een woordvoerder weten. In de nacht van 18 op 19 december brak brand uit in een loods van de Prinses Margrietkazer",
   "link": "https://nos.nl/l/2645043"
+ },
+ {
+  "id": "4525b9db5b",
+  "datum": "2026-12-22",
+  "tijd": "18:03",
+  "nieuw": true,
+  "titel": "Chris ging wandelen en kwam nooit meer thuis: moord al 30 jaar onopgelost",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Corruptie & integriteit",
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "ambtenaar",
+   "doodgeschoten",
+   "kamervragen",
+   "moord"
+  ],
+  "samenvatting": "Op zondag 22 december 1996 wordt de 43-jarige milieuambtenaar Chris van de Werken doodgeschoten aangetroffen in de bossen bij Epe. Een boswandeling vlak voor kerst wordt hem fataal. Een uitgebreid politieonderzoek, een beloning van 20.000 euro en Kamervragen volgen. Vandaag, precies dertig jaar later, is nog altijd nie",
+  "link": "https://www.gld.nl/nieuws/8561465/chris-ging-wandelen-en-kwam-nooit-meer-thuis-moord-al-30-jaar-onopgelost"
+ },
+ {
+  "id": "eea4f17cbb",
+  "datum": "2026-12-22",
+  "tijd": "18:00",
+  "nieuw": true,
+  "titel": "Brand in stokoude villa, gestolen kerstman en vrijspraak voor agent op 22 december",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk"
+  ],
+  "samenvatting": "Een agent is vrijgesproken nadat een politiehond een demonstrante in Nijmegen beet en een Apeldoorner is veroordeeld voor het verspreiden van bangalijsten. Ondertussen is in Zwartebroek 131 kilo illegaal vuurwerk ontdekt, woedde in Zoelen brand in een stokoude villa en is het dorp Kilder in de ban van een gestolen kers",
+  "link": "https://www.gld.nl/nieuws/8561461/brand-in-stokoude-villa-gestolen-kerstman-en-vrijspraak-voor-agent-op-22-december"
  },
  {
   "id": "789b166c20",
@@ -203,7 +265,7 @@
   "id": "6b9f64770e",
   "datum": "2026-12-22",
   "tijd": "16:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gebed zonder eind: Tom de Wal krijgt groen licht om door te gaan in Dussen",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -226,10 +288,29 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6037343/gebed-zonder-eind-tom-de-wal-krijgt-groen-licht-om-door-te-gaan-in-dussen"
  },
  {
+  "id": "18c8614c80",
+  "datum": "2026-12-22",
+  "tijd": "16:37",
+  "nieuw": false,
+  "titel": "Slimme truc met blaastest leidt naar verdachte verkrachting Lettele in 1997",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "geweld"
+  ],
+  "samenvatting": "Een nietsvermoedende man die afgelopen zomer een blaastest doet, is volgens justitie de verdachte naar wie de politie al bijna dertig jaar zoekt. De 61-jarige Apeldoorner staat terecht voor twee gewelddadige verkrachtingen in de jaren 90, waaronder die van een vrouw uit Holten. Het OM eist cel.",
+  "link": "https://www.oost.nl/nieuws/3733878/slimme-truc-met-blaastest-leidt-naar-verdachte-verkrachting-lettele-in-1997"
+ },
+ {
   "id": "775972aa6b",
   "datum": "2026-12-22",
   "tijd": "16:16",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "16-jarige jongen verdacht van voorbereiden terroristische aanslag",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -248,7 +329,7 @@
   "id": "2319107a96",
   "datum": "2026-12-22",
   "tijd": "16:07",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Lelystad - Verdachte van moord op Poolse man in Lelystad in mei voor rechter",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -267,7 +348,7 @@
   "id": "e60d83795e",
   "datum": "2026-12-22",
   "tijd": "15:04",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gemeente heeft twee maanden in geheim actie gevoerd in centrum Geleen om ondermijning tegen te gaan",
   "bron": "De Limburger",
   "verzameld_via": "Nieuws — Beleid, wetgeving & toezicht",
@@ -286,7 +367,7 @@
   "id": "a1ea273054",
   "datum": "2026-12-22",
   "tijd": "15:01",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Veel horecazaken blijven dicht met kerst: 'We zijn zuinig op onze mensen'",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -305,7 +386,7 @@
   "id": "d1f4555e36",
   "datum": "2026-12-22",
   "tijd": "15:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Amsterdammer (25) aangehouden voor neerschieten van man in woning in De Pijp - Het Parool",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -466,6 +547,29 @@
   ],
   "samenvatting": "Man uit Losser moet 3,5 jaar de cel in voor drugslab in zijn woning en garage Tubantia",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG5tSXVlWHF0c3YxQVU4eVBack5BQzVmU0NOOFYyU0QwSklQLXF1dTBudVdlamhncnE5OXd1bzFGVXVOMjUtRG9DeGVQYjlucEhXT2lmZ3VNWmotMEFJeW9fRnFsSndXSk5Zd0MzcFlFdTRHbm1Bb1o2ekIxTGNKNHFtX3B3TmM3WVZUZVJ4U0ZHTnZpbDJWV2Fab3RwS0ZNTlBSejU2WnpoaFZNdEVRemdZZkU5SXJzNkE?oc=5"
+ },
+ {
+  "id": "32e6717d46",
+  "datum": "2026-12-22",
+  "tijd": "10:55",
+  "nieuw": false,
+  "titel": "Man uit Losser moet 3,5 jaar de cel in voor drugslab in zijn woning en garage",
+  "bron": "AD.nl",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Autobranche & garages",
+   "Drugsproductie & labs",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "drugslab",
+   "garage",
+   "woning"
+  ],
+  "samenvatting": "Man uit Losser moet 3,5 jaar de cel in voor drugslab in zijn woning en garage AD.nl",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFpJaFVqeWVxVnhENUdfZ0d4RjV2QVQ2Ym85Wlo5aXBRX0tueXIzM2tUMkRpOXRzSkVJb0RkaV9HNEVHLWFMYzhPZmJYZTNCQjd2dkFOS1FBQlRKalE0cThYbUNRLXI1M2c2RnhMSFE0SEw0R08tU3FYbkhFZHRkVlVvY29YQmxEd3pQSXU4c3ZEVHhTY2VHQjVJVlFvUXFPTmZveUpUZUxGRVNGbS0wRGxB?oc=5"
  },
  {
   "id": "efde3d4457",
@@ -1525,6 +1629,25 @@
   ],
   "samenvatting": "Justitie legt Saints & Stars een tweede boete op en ceo Tom Moos krijgt een taakstraf wegens mensensmokkel AD.nl",
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaVROSjdGNlZ3RVdxbVJzUHR6UWF5OW82aElHSVAtX1JaVkJFUnd0aW1EaUtIb3NLUlZWV05vVjc2ZFdFcXFMaENiUjZmMlZFVHV6SGEyTTlIZnhwVXY4YVNzMDBidnA0bkpfTy11SUV5cGZnS2hpbTR3TkJHNElIRW9CeFIyQjJVbUlNVVBOMUZvcF9aeEY2THpoekdPQUc4RVE1M0F3ZWdpOElMSWc4LXpvZ1puNWxpRllRYkp6STVFV0IyS2lQbmNGWGhZcF9qajVLaVlNcEZmcVRUc09j?oc=5"
+ },
+ {
+  "id": "054315c213",
+  "datum": "2026-12-21",
+  "tijd": "12:10",
+  "nieuw": false,
+  "titel": "Justitie legt Saints & Stars een tweede boete op en ceo Tom Moos krijgt een taakstraf wegens mensensmokkel",
+  "bron": "Brabants Dagblad",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensensmokkel"
+  ],
+  "samenvatting": "Justitie legt Saints & Stars een tweede boete op en ceo Tom Moos krijgt een taakstraf wegens mensensmokkel Brabants Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYm1TOGpNbkdPbUdibGVwVDZ6MWlid1lIR2MxV05EWGZDR1ozVXNfM2RRXzRQNVMwQXRfM3VZTGZ6WFVRZHp6aFFnOEZNdzIyNi03NHJMSHZwT1h6VXNXY0Vrdi1XRFdpdnZBejBhYVEtb0gxMkNaOEt4SEJNU2RkSWpiQ0xLN0xRWWRRTEViS2ItUDJ2ZWxrNlBDOW5XcFBoRW9ELTRmblpWcWpHWnJ1aS1qVG9CQmhNU3BVanhmRUU2bU42NnI1LVhnTmJlRzIxUE5BbnJMQVhUQXQ5S1M0?oc=5"
  },
  {
   "id": "f2928873bf",
@@ -3256,26 +3379,6 @@
   ],
   "samenvatting": "Vrouw uit Almere gezocht voor witwassen na arrestatie in Dubai uitgeleverd aan Nederland Headliner.nl",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaS1iVXc2NHJDNGtBbm5hdHl1S2ZmcF9fcXdvSVkwa0FUY1UyRnB5OFF2N1dCY0FGWEZvVWdjb0U3V0dUSGdKVTZTSzZ3c1U0R3QyQkZkNXQzTHdPeklBV2hDMmp1R2ctVUFtZDJHRjRzU3FzVkZvTUQ2VDRScE95TTY1WU1RaWw1X0VQQlFwdmg2REMyc0Q2VnlhRDdIOW1CYURsZll4LXk2dWJudlF4VlVURDg0c3gwZG9tOW9oQ2ZSQXpheXo0Mjl4X2tpNWxMNmtRNA?oc=5"
- },
- {
-  "id": "ecb12fdc67",
-  "datum": "2026-12-18",
-  "tijd": "15:01",
-  "nieuw": false,
-  "titel": "Eén knal veranderde het leven van Tycho (14)",
-  "bron": "Omroep Gelderland",
-  "verzameld_via": "Omroep Gelderland",
-  "soort": "Nieuwsbericht",
-  "regio": "Gelderland",
-  "dossiers": [
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "explosie",
-   "vuurwerk"
-  ],
-  "samenvatting": "Tycho (14) wilde met een vriendje een cobra afsteken. De bedoeling was om de zware knal te filmen, maar het liep helemaal fout. Het vuurwerk ontplofte vlakbij z'n hand, die werd opengespleten door de explosie. Met de jaarwisseling in zicht trekt de vader van Tycho langs scholen om kinderen te wijzen op de gevaren van i",
-  "link": "https://www.gld.nl/nieuws/8553661/een-knal-veranderde-het-leven-van-tycho-14"
  },
  {
   "id": "0bec61454f",
@@ -118971,6 +119074,23 @@
   "tags": [],
   "samenvatting": "Nieuw rapport over fraude en criminaliteit in de zorg: 'Limburg loopt grote risico's' L1 Nieuws",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0FSSEZUWW1lV1ExVFJCRkxQMzZBQUhHSE9ic21aMGRIaXAyZWZYelBZaFpjTnVQc2NUaWxvYlM3R1NvejdWRUdwZkZtZ3RiVEgxM3FPellMRmVSaGNjZlEyVXpiS2xzdkJPN2EzZUhzcWRwWUF3VmJlTVpGVDdCX3ktaVIyUVQxQ2VCajhkUExrM2hHZGJzUFRZWHZ6OHpub1A0aXVzaG5Zcmt4VjJuemJnSWZSdkZNU3dMZA?oc=5"
+ },
+ {
+  "id": "c446f5faab",
+  "datum": "2025-08-27",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Nieuw rapport over fraude en criminaliteit in de zorg: 'Limburg loopt grote risico's'",
+  "bron": "L1",
+  "verzameld_via": "RIEC / LIEC / CCV",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [],
+  "samenvatting": "Nieuw rapport over fraude en criminaliteit in de zorg: 'Limburg loopt grote risico's' L1",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0pJTmRlbnYwMjNQcG1ZLS1UUmhaYTd5YmJfZDVzMHE0Q204aWJVUm9hM1JDcm8xN0hoZ0V0Y0oySUVhV0R2QU5MV254dlZ1VlBuaHNIRnJEYnUxNU5xQnNoUWdnRlJPZXQ4YUF1eGRKZ2YyTy1xOVMyTnpJbHFzNF9RN2lVa0RQcjR6clBfU29Wd0llUmFLRDM3MGYtYlFEYmRFZmtvdGlqZ2hUVF84Q2R2Ni1lM04wOFE?oc=5"
  },
  {
   "id": "07b2180df5",
