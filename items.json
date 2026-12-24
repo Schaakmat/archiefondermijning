@@ -1,5 +1,25 @@
 [
  {
+  "id": "037f3f63cb",
+  "datum": "2026-12-24",
+  "tijd": "00:13",
+  "nieuw": true,
+  "titel": "Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "cocaïne",
+   "drugssmokkel"
+  ],
+  "samenvatting": "De advocaten van oud-voetballer Quincy Promes gaan in cassatie bij de Hoge Raad tegen de uitspraak van het gerechtshof. Dat hebben de advocaten Geert-Jan en Carry Knoops bij het tv-programma Pauw & De Wit laten weten. Volgens de advocaten ging het hof \"op eigen gevoel af\" nadat de oud-voetballer verklaringen had afgele",
+  "link": "https://nos.nl/l/2645187"
+ },
+ {
   "id": "220c43e8ed",
   "datum": "2026-12-23",
   "tijd": "21:55",
@@ -10,13 +30,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Geweld, liquidaties & bedreiging",
-   "Wapens, explosieven & vuurwerk"
+   "Geweld, liquidaties & bedreiging"
   ],
   "tags": [
-   "bedreiging",
-   "moord",
-   "wapen"
+   "bedreiging"
   ],
   "samenvatting": "De 23-jarige Muhamad Z. uit Almere is woensdag door de rechtbank in Lelystad veroordeeld tot achttien maanden gevangenisstraf, waarvan zes maanden voorwaardelijk. Hij ontvoerde vorig jaar een vrouw en filmde haar onder bedreiging naakt bij een maïsveld. Z. leerde de vrouw kennen via een datingapp. Hij raakte ervan over",
   "link": "https://www.omroepflevoland.nl/nieuws/536620/anderhalf-jaar-cel-voor-ontvoering-en-filmen-naakte-vrouw-in-almere"
@@ -32,19 +49,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Beleid, wetgeving & toezicht",
-   "Milieucriminaliteit & afval",
-   "Ondernemers & weerbaarheid",
-   "Vastgoed & huisvesting",
-   "Zorgfraude & sociale zekerheid"
+   "Vastgoed & huisvesting"
   ],
   "tags": [
-   "afval",
-   "bedrijventerrein",
-   "ondernemers",
-   "pand",
-   "toezichthouder",
-   "uitkering"
+   "pand"
   ],
   "samenvatting": "Twee slaapbanken, dekbedden, kussens en tassen vol kleding. Volgens de gemeente Almere overnachten werknemers boven afhaalrestaurant Pandy Food. Dat kan de verhuurder van het pand op een dwangsom van 15.000 euro komen te staan. De verhuurder probeerde daarom woensdag via de rechter de restauranteigenaar uit het pand te",
   "link": "https://www.omroepflevoland.nl/nieuws/536619/slapen-werknemers-boven-almeers-afhaalrestaurant-verhuurder-wil-ondernemer-uit-pand-zetten"
@@ -79,15 +87,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Milieucriminaliteit & afval",
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "burgemeester",
-   "grond",
-   "vuurwerk",
-   "zwaar illegaal vuurwerk"
+   "vuurwerk"
   ],
   "samenvatting": "De politie heeft vandaag langs de Belgische grens vuurwerkcontroles uitgevoerd. Met onder meer drones werd jacht gemaakt op Nederlanders die over de grens vuurwerk insloegen en dat vervolgens mee naar huis wilden nemen. Bij de controles, verspreid over dertien controleposten, nam de politie ruim 200 kilo vuurwerk in be",
   "link": "https://nos.nl/l/2645171"
@@ -103,13 +106,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Flevoland",
   "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Vastgoed & huisvesting"
+   "Bibob & bestuurlijke aanpak"
   ],
   "tags": [
-   "pand",
-   "vergunning",
-   "woning"
+   "vergunning"
   ],
   "samenvatting": "De sloop van het Dokter Jansencentrum in Emmeloord begint in maart. Dat blijkt uit navraag bij de gemeente Noordoostpolder. De laatste huurder, de PI Groep, vertrekt eind januari. Daarna volgen nog meerdere onderzoeken, waarna de sloopvergunning kan worden aangevraagd. Het Dokter Jansencentrum gaat verdwijnen omdat is ",
   "link": "https://www.omroepflevoland.nl/nieuws/536581/dokter-jansencentrum-in-maart-tegen-de-vlakte-laatste-huurders-maken-zich-klaar-voor-vertrek"
@@ -137,7 +137,7 @@
   "id": "dbda1a60d4",
   "datum": "2026-12-23",
   "tijd": "19:50",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Flevoland - Nieuwsoverzicht 23/12 | Sportwagen crasht in Lelystad • Opnieuw grote vuurwerkvondst",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -145,15 +145,11 @@
   "regio": "Flevoland",
   "dossiers": [
    "Jeugd & jonge aanwas",
-   "Trustkantoren & rechtspersonen",
-   "Vastgoed & huisvesting",
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "bestuurder",
    "jongeren",
-   "vuurwerk",
-   "woning"
+   "vuurwerk"
   ],
   "samenvatting": "Goedenavond. Elke doordeweekse dag rond 19.00 uur informeren we je met dit nieuwsoverzicht over het belangrijkste en opvallendste nieuws van de dag. Met vandaag: • Automobilist zwaargewond bij ongeluk met exclusieve sportauto in Lelystad • Politie vindt opnieuw grote partij illegaal vuurwerk in Almere • Jongerenavonden",
   "link": "https://www.omroepflevoland.nl/nieuws/536605/nieuwsoverzicht-2312-or-sportwagen-crasht-in-lelystad-*-opnieuw-grote-vuurwerkvondst"
@@ -162,7 +158,7 @@
   "id": "eeefb1dd44",
   "datum": "2026-12-23",
   "tijd": "19:37",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Zwaar vuurwerk in woning • brand in bedrijfspand",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -184,7 +180,7 @@
   "id": "39e6921554",
   "datum": "2026-12-23",
   "tijd": "19:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Zwaar vuurwerk aangetroffen in woning: Explosieven Opruimingsdienst Defensie ter plaatse",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -206,7 +202,7 @@
   "id": "ef5b34a3fe",
   "datum": "2026-12-23",
   "tijd": "18:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Alonso is net afgekickt, maar moet nu gaan samenwonen met gebruikers",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -225,7 +221,7 @@
   "id": "4c9b9d3b09",
   "datum": "2026-12-23",
   "tijd": "18:29",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Speurhonden en 100 agenten bij Belgische grens voor grote vuurwerkcontrole",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -244,7 +240,7 @@
   "id": "61495d76fc",
   "datum": "2026-12-23",
   "tijd": "18:21",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Bewoner van pand waarin drugslab werd ontdekt, mag weer naar huis: politieonderzoek loopt nog",
   "bron": "AD.nl",
   "verzameld_via": "Nieuws — Drugsproductie & labs",
@@ -265,7 +261,7 @@
   "id": "9db2b089b8",
   "datum": "2026-12-23",
   "tijd": "18:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Vuurwerkwinkels onder druk en het drugsjaar 2026: dit gebeurde vandaag",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -294,7 +290,7 @@
   "id": "8b6a5560d0",
   "datum": "2026-12-23",
   "tijd": "18:11",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -317,7 +313,7 @@
   "id": "28fa1297a4",
   "datum": "2026-12-23",
   "tijd": "17:26",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - Politie doet opnieuw grote vondst van illegaal vuurwerk in Almere: 117 kilo afgevoerd",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -338,7 +334,7 @@
   "id": "76ba3e3cc2",
   "datum": "2026-12-23",
   "tijd": "16:21",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Frans stel waant zich in film als shishalounge onder vuur ligt: 'Dit lijkt wel schieten'",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -357,7 +353,7 @@
   "id": "b42b54e3b3",
   "datum": "2026-12-23",
   "tijd": "15:07",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Lelystad - Gewonde bij ongeluk met exclusieve auto, traumahelikopter opgeroepen",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -376,7 +372,7 @@
   "id": "f053213932",
   "datum": "2026-12-23",
   "tijd": "15:06",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Zes mannen, onder wie twee uit Sierra Leone, aangehouden om drugshandel",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -397,7 +393,7 @@
   "id": "2218848e31",
   "datum": "2026-12-23",
   "tijd": "14:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Gemeente wil jachthaven met roerige geschiedenis verkopen aan Defensie",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -26100,6 +26096,30 @@
   ],
   "samenvatting": "Ondernemers wapenen zich tegen ondermijnende criminaliteit westfrieslandinbedrijf.nl",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGI5N3NtMUxISmFJLWtIZ2s2RGZWbWI0amtwNjBacmJJOWlGVjcxMTdxMjN6U0JhS2RIb2JpTzRadEdTY0Q0Qk5sRkZQQ0Rha1g4aXFaVE9uSGZKVGJPV1pCV21hUmFWMkZaTkJTRWthbjF2YjlKekNjOE9FNmtuTmlXOEczdWd3TE9ZOUhIeTRKY0kySDBWTGpnNjNJeVFudjBkUmFCTnA?oc=5"
+ },
+ {
+  "id": "8f598197b3",
+  "datum": "2026-11-20",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Ondernemers wapenen zich tegen ondermijnende criminaliteit",
+  "bron": "westfrieslandinbedrijf.nl",
+  "verzameld_via": "Nieuws — Beleid, wetgeving & toezicht",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht",
+   "Ondernemers & weerbaarheid",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "ondermijnend",
+   "ondermijnende criminaliteit",
+   "ondernemers",
+   "wapen"
+  ],
+  "samenvatting": "Ondernemers wapenen zich tegen ondermijnende criminaliteit westfrieslandinbedrijf.nl",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVV5bFZIMWRYVzhSbzNseklCZE5pNGV4akYyZjQwSnIwSFZ6QjhXRWRzMzhIZTYzcFBQY3JVaXl4bDJWbE1xVGFWX2ZjaTZBU1V6alBCbWVJOE1VRmZHVTlJb25ZV19YeHlScmtSNUlXQldFelVlV2UtN1RVZ1d6QUU4eFNmTzEtRTJ4eEZHSUl5WTlxUVg5SThnSUZSX3JpMVB4bFNiaXd4ZEU?oc=5"
  },
  {
   "id": "b4ea83e4c1",
