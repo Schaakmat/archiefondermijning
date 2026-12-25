@@ -1,5 +1,43 @@
 [
  {
+  "id": "3f1bdb7494",
+  "datum": "2026-12-25",
+  "tijd": "23:29",
+  "nieuw": true,
+  "titel": "Gijzeling gaande in tbs-kliniek Nijmegen, politiediensten massaal aanwezig",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "wapen"
+  ],
+  "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel zwaarbewapende agenten ter plekke en meerdere ambulances. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Het is niet duidelijk o",
+  "link": "https://nos.nl/l/2645364"
+ },
+ {
+  "id": "ba9dff193e",
+  "datum": "2026-12-25",
+  "tijd": "19:51",
+  "nieuw": true,
+  "titel": "Huis onbewoonbaar na brand tijdens kerstdiner",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Tijdens het kerstdiner is donderdagavond brand uitgebroken in een slaapkamer van een woning aan de Kraaijenberg in Wijchen. Een familielid hoorde iets verdachts en ontdekte het vuur toen ze boven ging kijken.",
+  "link": "https://www.gld.nl/nieuws/8562438/huis-onbewoonbaar-na-brand-tijdens-kerstdiner"
+ },
+ {
   "id": "395012f334",
   "datum": "2026-12-25",
   "tijd": "16:45",
@@ -36,44 +74,6 @@
   ],
   "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
   "link": "https://www.gld.nl/nieuws/8562257/meerdere-botsingen-op-a12-sloopauto-in-brand-gestoken"
- },
- {
-  "id": "bd284115f4",
-  "datum": "2026-12-25",
-  "tijd": "14:56",
-  "nieuw": true,
-  "titel": "Treinverkeer rond Den Haag komt op gang, ook Den Haag Centraal weer bereikbaar",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Criminele samenwerkingsverbanden"
-  ],
-  "tags": [
-   "leider"
-  ],
-  "samenvatting": "Sinds 18.00 uur rijden er weer mondjesmaat treinen van en naar Den Haag Centraal. Eerder was er al wel treinverkeer mogelijk naar andere stations in en om Den Haag. Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt sinds vanochtend voor grote problemen met het treinverkeer rond d",
-  "link": "https://nos.nl/l/2645328"
- },
- {
-  "id": "814578104e",
-  "datum": "2026-12-25",
-  "tijd": "13:13",
-  "nieuw": true,
-  "titel": "Fietsster gewond na aanrijding met auto in Den Bosch",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Trustkantoren & rechtspersonen"
-  ],
-  "tags": [
-   "bestuurder"
-  ],
-  "samenvatting": "Een vrouw op de fiets is vrijdag gewond geraakt bij een aanrijding met een auto op de rotonde van de Helftheuvelweg en de Kooikersweg in Den Bosch. Het slachtoffer is met een ambulance naar het ziekenhuis gebracht. Het ongeluk gebeurde rond tien voor half twaalf 's middags. De bestuurder van de auto kwam vanuit de Zand",
-  "link": "https://www.omroepbrabant.nl/nieuws/6040949/fietsster-gewond-na-aanrijding-met-auto-in-den-bosch"
  },
  {
   "id": "e07d9b1bfd",
@@ -255,7 +255,7 @@
   "id": "135c84ad9c",
   "datum": "2026-12-24",
   "tijd": "19:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Agenten troosten kinderen • politie ontdekt zwaar vuurwerk",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -276,7 +276,7 @@
   "id": "7c841eeedc",
   "datum": "2026-12-24",
   "tijd": "18:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Flevoland - Nieuwsoverzicht 24/12 | Dierenwinkel sluit na 34 jaar • Hoogspanningskabels door park",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -300,7 +300,7 @@
   "id": "b3f1dcc857",
   "datum": "2026-12-24",
   "tijd": "18:33",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie getuige van woningoverval in West, tassen heroïne ter waarde van 3,5 miljoen euro aangetroffen - Het Parool",
   "bron": "AT5 / Amsterdam",
   "verzameld_via": "AT5 / Amsterdam",
@@ -319,7 +319,7 @@
   "id": "b91aa81028",
   "datum": "2026-12-24",
   "tijd": "18:16",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man stalkte zijn ex en veroorzaakte explosies, maar hoeft niet terug de cel in",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -66422,6 +66422,25 @@
   ],
   "samenvatting": "Drie mannen in Eindhoven aangehouden in onderzoek naar drugs en witwassen van crimineel geld AD.nl",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaWlzMlRwOEE1SHFzX2JUcVRjdXlrV0l1NFA4TkxzeTVWNXk1bjEtb1FqQ25RWFNjQl82OEppTVgxeFJxUXoxSWJhMkw4LW5wbC1uTVpZYThQTzd2eUY3YUh2OTdWWkRnWmdISnpPdFYzamdHSFJVSjMzUGpFcVpjOC1reFUyU2dMc3FzMkNnSEd2ODBVQVNSWUYtQjdON1ZkbVAyYVZKdTRCZ244Z1pwN3AwSE5RcnJqeDRjY0plZjRIZGRoZEY1OGdB?oc=5"
+ },
+ {
+  "id": "bf31d629a4",
+  "datum": "2026-09-29",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Drie mannen in Eindhoven aangehouden in onderzoek naar drugs en witwassen van crimineel geld",
+  "bron": "De Gelderlander",
+  "verzameld_via": "Regio — zuid & oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Regio",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Drie mannen in Eindhoven aangehouden in onderzoek naar drugs en witwassen van crimineel geld De Gelderlander",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFVfM1hCZjl2V1FuRmFwODRfTEQzb3VaYmhpb185UEs3dC1EUC1QNWFYRUpHTUhfY0RMNlozN2NKSjg2WFZVQ19ZVHdmRFBxd1NFakp0b0VtR09BYmFZaXpXXy1vbUpJQ2RsRG5pN3BBRHk0V3ZyUXJ3czZwWnFNQ2QwMGVMUm9wVk85djZWWjR4VVFQWXlXaUdWTjU0UTJWdXlWaS10anA3N1EyYXBsS0dnUUF0NllnLWx3Z0FYLUhDMWZPNEd2d3F4a0NuRGNtbjRiQ0xfQQ?oc=5"
  },
  {
   "id": "bbb8163207",
