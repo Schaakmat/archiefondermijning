@@ -1,5 +1,100 @@
 [
  {
+  "id": "395012f334",
+  "datum": "2026-12-25",
+  "tijd": "16:45",
+  "nieuw": true,
+  "titel": "Dronten - Politie heeft handen vol aan verwarde man, straat in Dronten afgezet",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "grond"
+  ],
+  "samenvatting": "De politie is vrijdagmiddag druk bezig geweest met een incident in een bosgebied in Dronten. Rond 15.00 uur kwamen meerdere politieagenten ter plaatse vanwege een man die verward gedrag vertoonde. Volgens een 112-fotograaf zou de man zonder broek in het bos hebben gestaan, met zijn handen omhoog. Meerdere agenten ginge",
+  "link": "https://www.omroepflevoland.nl/nieuws/536763/politie-heeft-handen-vol-aan-verwarde-man-straat-in-dronten-afgezet"
+ },
+ {
+  "id": "bc5a841d37",
+  "datum": "2026-12-25",
+  "tijd": "15:46",
+  "nieuw": true,
+  "titel": "Meerdere botsingen op A12 • sloopauto in brand gestoken",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8562257/meerdere-botsingen-op-a12-sloopauto-in-brand-gestoken"
+ },
+ {
+  "id": "bd284115f4",
+  "datum": "2026-12-25",
+  "tijd": "14:56",
+  "nieuw": true,
+  "titel": "Treinverkeer rond Den Haag komt op gang, ook Den Haag Centraal weer bereikbaar",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden"
+  ],
+  "tags": [
+   "leider"
+  ],
+  "samenvatting": "Sinds 18.00 uur rijden er weer mondjesmaat treinen van en naar Den Haag Centraal. Eerder was er al wel treinverkeer mogelijk naar andere stations in en om Den Haag. Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt sinds vanochtend voor grote problemen met het treinverkeer rond d",
+  "link": "https://nos.nl/l/2645328"
+ },
+ {
+  "id": "814578104e",
+  "datum": "2026-12-25",
+  "tijd": "13:13",
+  "nieuw": true,
+  "titel": "Fietsster gewond na aanrijding met auto in Den Bosch",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder"
+  ],
+  "samenvatting": "Een vrouw op de fiets is vrijdag gewond geraakt bij een aanrijding met een auto op de rotonde van de Helftheuvelweg en de Kooikersweg in Den Bosch. Het slachtoffer is met een ambulance naar het ziekenhuis gebracht. Het ongeluk gebeurde rond tien voor half twaalf 's middags. De bestuurder van de auto kwam vanuit de Zand",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040949/fietsster-gewond-na-aanrijding-met-auto-in-den-bosch"
+ },
+ {
+  "id": "e07d9b1bfd",
+  "datum": "2026-12-25",
+  "tijd": "10:37",
+  "nieuw": true,
+  "titel": "Tot ruim drie jaar cel voor vijf betrokkenen bij drugslab in Lichtaart",
+  "bron": "RTV",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "drugslab"
+  ],
+  "samenvatting": "Tot ruim drie jaar cel voor vijf betrokkenen bij drugslab in Lichtaart RTV",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3RvUDdQOFFkdHhrME9UZnJtUllMcjJGbXNHMWYwRWxfQnNXTHhDV1FsOGN4STlpRUJZdTZ1QU5UVVFjOEVEeVNrMzlWelBJRHZzM1VLMTdENTltNXA0Qy1XXzZmOGREY01MYVFuQUxXYXhtODlKNW5ndGtjdDh2N21qZ1RFRzVKZmFoQjVQNkp6bEkwTC1EU0dGNXhhbklXZlhETHktREVEZw?oc=5"
+ },
+ {
   "id": "3e4e2249ec",
   "datum": "2026-12-25",
   "tijd": "10:29",
@@ -10,11 +105,9 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Geweld, liquidaties & bedreiging",
    "Jeugd & jonge aanwas"
   ],
   "tags": [
-   "moord",
    "school"
   ],
   "samenvatting": "De 17-jarige verdachte van de dodelijke steekpartij op een mbo-school in Dordrecht blijft toch langer in voorarrest. Vorige week liet de rechter-commissaris hem vrij, maar het Openbaar Ministerie ging in beroep. Nu is besloten hem toch opnieuw op te sluiten, in ieder geval twee weken. De raadkamer van de rechtbank in R",
@@ -140,6 +233,25 @@
   "link": "https://www.omroepflevoland.nl/nieuws/536709/druk-drukker-drukst:-op-urk-moeten-de-boodschappen-nu-echt-binnen-zijn"
  },
  {
+  "id": "1273cd095c",
+  "datum": "2026-12-24",
+  "tijd": "19:55",
+  "nieuw": true,
+  "titel": "Meta-bril, waarmee je stiekem kunt filmen, verboden door rechter: 'Heb er een bubbeltje op gedronken'",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "geweld"
+  ],
+  "samenvatting": "De verkoop van de camerabril van Meta wordt in Nederland verboden. Dat heeft de rechtbank vandaag beslist. Volgens de rechter maakt de camerabril het te makkelijk om mensen stiekem te filmen of te fotograferen. Stichting The Firewall, die opstaat tegen Big Tech, is dolblij: “Ik heb vanochtend een bubbeltje gedronken op",
+  "link": "https://www.rijnmond.nl/nieuws/2305550/meta-bril-waarmee-je-stiekem-kunt-filmen-verboden-door-rechter-heb-er-een-bubbeltje-op-gedronken"
+ },
+ {
   "id": "135c84ad9c",
   "datum": "2026-12-24",
   "tijd": "19:38",
@@ -229,7 +341,7 @@
   "id": "d918f0ce9e",
   "datum": "2026-12-24",
   "tijd": "18:02",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man in Rotterdam verzet zich tegen arrestatie, valt agent en politiehonden aan",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -254,7 +366,7 @@
   "id": "afed00215e",
   "datum": "2026-12-24",
   "tijd": "17:52",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Lelystad - Lelystedeling (23) krijgt maand cel en taakstraf voor schoolbrand",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -273,7 +385,7 @@
   "id": "8f9fed93d0",
   "datum": "2026-12-24",
   "tijd": "17:24",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Syriër (21) opgepakt in Ede, wilde mogelijk aanslag plegen",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -292,7 +404,7 @@
   "id": "1f4b51efa2",
   "datum": "2026-12-24",
   "tijd": "17:09",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man krijgt drie jaar cel voor witwassen Bitcoin en phishingsoftware",
   "bron": "Crypto Insiders",
   "verzameld_via": "Nieuws — Witwassen & geldstromen",
@@ -314,7 +426,7 @@
   "id": "43a7590ff1",
   "datum": "2026-12-24",
   "tijd": "16:33",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Derde aanhouding na vondst dode man en vrouw in Rotterdamse woning",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -335,7 +447,7 @@
   "id": "8cae903a47",
   "datum": "2026-12-24",
   "tijd": "16:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Kleine kerncentrales in Gorinchem, Zwijndrecht en Dordrecht? Provincie ziet kansen",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -354,7 +466,7 @@
   "id": "ca3c033fe4",
   "datum": "2026-12-24",
   "tijd": "15:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - Auto beschoten op parkeerplaats in Almere, politie hoort het pas uren later",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -373,7 +485,7 @@
   "id": "d3a29149c8",
   "datum": "2026-12-24",
   "tijd": "15:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Almere - Dierenwinkel Muziekwijk sluit na 34 jaar de deuren: 'Dit kan niet meer uit'",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -387,29 +499,6 @@
   ],
   "samenvatting": "Na 34 jaar gaat dierenspeciaalzaak Discus Zodiak in Winkelcentrum Muziekwijk dicht. Het kan niet meer uit, zegt eigenaar Michel Mulder. Hij wijt dit aan de concurrentie van grotere ketens, tuincentra en webshops. De winkel beleeft donderdag zijn laatste dag. Discus Zodiak is een begrip in Almere. De winkel heeft twee v",
   "link": "https://www.omroepflevoland.nl/nieuws/536667/dierenwinkel-muziekwijk-sluit-na-34-jaar-de-deuren:-'dit-kan-niet-meer-uit'"
- },
- {
-  "id": "4d9a89a9bf",
-  "datum": "2026-12-24",
-  "tijd": "15:17",
-  "nieuw": true,
-  "titel": "Ronny reed vrouw dood en probeerde dat te verhullen: zeven maanden celstraf",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Autobranche & garages",
-   "Buitengebied & recreatie",
-   "Geweld, liquidaties & bedreiging"
-  ],
-  "tags": [
-   "beveiliging",
-   "camping",
-   "garage"
-  ],
-  "samenvatting": "De 55-jarige Ronny van den B. uit Schijndel heeft volgens de rechtbank op allerlei manieren geprobeerd zijn betrokkenheid bij een dodelijk ongeluk te verhullen. Hij reed vorig jaar een 79-jarige vrouw dood, verstopte zijn auto, loog tegen de politie en wiste camerabeelden. De rechtbank noemt zijn gedrag onbegrijpelijk ",
-  "link": "https://www.omroepbrabant.nl/nieuws/6040898/ronny-reed-vrouw-dood-en-probeerde-dat-te-verhullen-zeven-maanden-celstraf"
  },
  {
   "id": "dd4105b1d1",
@@ -846,27 +935,6 @@
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRzVFY3g1VHNwR05JVE5xaEV5V0h6ZTZ0WlA2UEduLVhJOUQyV0V5MmFLbjVOc1dFNzNVMXdiOTNhbi1GVUZFWVgyY3h2ZHNYSlc1VVVfQW5uTlQyNnVfSXhMTExKTTFyWldadzNrNlpKVWtUekRSZ0JCUU1yeWlXWGFNR0lHTG1oemhNemlPTGh1MEM3UUZtbl9TdEhwSHhuNmtZYUNSSnRfaVFUdEdoSjI2d1NIbDlzRjFkelpCZUdXNnd6SFlrTDBBTHFBUjVudndoSDR4Zk1NUlJCRjBB?oc=5"
  },
  {
-  "id": "a6170b6897",
-  "datum": "2026-12-24",
-  "tijd": "08:17",
-  "nieuw": false,
-  "titel": "Lelystad - Een dag na busongeluk zat Qinoâ (16) alweer in de bus: 'Ik kan lastig niet meer met de bus gaan'",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Cocaine, haven & logistiek",
-   "Jeugd & jonge aanwas"
-  ],
-  "tags": [
-   "school",
-   "vrachtwagen"
-  ],
-  "samenvatting": "Zoals iedere schooldag zat de zestienjarige Qinoâ Vasilda uit Lelystad op woensdagochtend 25 november in lijnbus 207 naar Harderwijk. Met zijn oordopjes in en zijn blik op zijn telefoon was hij onderweg naar school, toen plotseling het glas naast hem brak. Bijna een maand na het busongeluk op de Larserweg kijkt hij opv",
-  "link": "https://www.omroepflevoland.nl/nieuws/536608/een-dag-na-busongeluk-zat-qinoa-(16)-alweer-in-de-bus:-'ik-kan-lastig-niet-meer-met-de-bus-gaan'"
- },
- {
   "id": "642dccd67d",
   "datum": "2026-12-24",
   "tijd": "07:59",
@@ -1026,26 +1094,6 @@
   ],
   "samenvatting": "Eigenaar van parenclub in Harelbeke en discotheek in Gent schuldig aan oplichting en witwassen van geld VRT",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnk1N0plbGxHT1V1eDllYUxrd2pFT1RTQ1FmOGZ0V3ZMaHFsdjJtM2lxNy01ZnctVWtpVUhMVmU0OXBNeGw5OWZEVUdlaEFBdThwRGNIUEQwLVZpYWNudjl6Um84VDlBVTRpN1MtV0hQaDRsaW1LeDRFTUtOR3lDWm1NT2loTmpMcUh3d3NWaTktRWJyejlwOXpQbjdyVDV1RGc?oc=5"
- },
- {
-  "id": "037f3f63cb",
-  "datum": "2026-12-24",
-  "tijd": "00:13",
-  "nieuw": false,
-  "titel": "Oud-voetballer Quincy Promes in cassatie na hogere celstraf bij het hof",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Cocaine, haven & logistiek"
-  ],
-  "tags": [
-   "cocaïne",
-   "drugssmokkel"
-  ],
-  "samenvatting": "De advocaten van oud-voetballer Quincy Promes willen dat de Hoge Raad naar zijn strafzaak gaat kijken. Dat hebben de advocaten Geert-Jan en Carry Knoops bij het tv-programma Pauw & De Wit laten weten, op de dag dat het gerechtshof uitspraak deed. Volgens de advocaten ging het hof \"op eigen gevoel af\" nadat de oud-voetb",
-  "link": "https://nos.nl/l/2645187"
  },
  {
   "id": "220c43e8ed",
@@ -1542,6 +1590,25 @@
   ],
   "samenvatting": "Een man moet 4,5 jaar de cel in voor een drugslab in zijn chalet in de gemeente Rucphen. De politie vond daar 133 liter en ruim 30 kilo van de harddrug flakka. De man is ook veroordeeld omdat hij een agent een kopstoot gaf en zijn eigen vader mishandelde en met een vork bedreigde. Dat heeft de rechtbank in Breda dinsda",
   "link": "https://www.omroepbrabant.nl/nieuws/6040645/flakkalab-in-chalet-kopstoten-en-bedreiging-met-vork-man-krijgt-45-jaar"
+ },
+ {
+  "id": "b08b015cdd",
+  "datum": "2026-12-23",
+  "tijd": "11:11",
+  "nieuw": false,
+  "titel": "Drugslab in chalet en kopstoot voor agent: man moet 4,5 jaar de cel in",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "drugslab"
+  ],
+  "samenvatting": "Drugslab in chalet en kopstoot voor agent: man moet 4,5 jaar de cel in Omroep Brabant",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXYwUS1neG9ERmExeXZ1UUoyd3JxbXd6bzNHVGRkdmpwWC1mZHg5MWdoMXZ0WThTdDZtX0pEaVRzY3d0eGtveFBReGRwNkliRHJENmIxRzhBSUUwNkZrdGtKT0owelJNb3NOamhwRGNzRnhfeUhEcFRNbUtNTml5Tkw2LTZHQnVMR3g4Q0N3N3c0enlNd1V4THpWTkVCbFBmamc2ckMwck9TWVZYWFllUWx3?oc=5"
  },
  {
   "id": "92e266a48c",
@@ -86962,6 +87029,25 @@
   "link": "https://www.gld.nl/nieuws/8517564/woning-jan-g-in-overasselt-met-onmiddellijke-ingang-gesloten"
  },
  {
+  "id": "cda768fcea",
+  "datum": "2026-09-03",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Oud-bestuurder Satudarah werkte als beveiliger op Schiphol, nu wil hij die toestemming terug",
+  "bron": "de Stentor",
+  "verzameld_via": "Nieuws — Criminele samenwerkingsverbanden",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden"
+  ],
+  "tags": [
+   "satudarah"
+  ],
+  "samenvatting": "Oud-bestuurder Satudarah werkte als beveiliger op Schiphol, nu wil hij die toestemming terug de Stentor",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbzNLVHhSaVZCX25mWkNaSGVYUElrYlhmT3JYalE0YnZuUmRuTHBoQ1dkaVBOT04tUXNDa0tZbFJMTF91Q1QwaDVXa3NuU3I2XzFaSFpnSHFHeDFtekcxd0hqVi1XcW0zeFhJTmFPcUhlaER1c1FTTnpWQ1hIbWcwTVFraG1IUExUbFlEV25sdkxXQkhxaFBqLXZzT19VWWJMRlJ1ZXVHSG9FZmluaHZqZ05HUlpjSkxqalg3TUNIbHRCRm52bGpHVkoyRVl6TkhHd3l3?oc=5"
+ },
+ {
   "id": "da4bd0adb1",
   "datum": "2026-09-03",
   "tijd": "06:22",
@@ -120230,6 +120316,25 @@
   "dossiers": [
    "Beleid, wetgeving & toezicht"
   ]
+ },
+ {
+  "id": "ee7df55f50",
+  "datum": "2025-09-24",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Koppel uit Breda opgepakt: €2,6 miljoen aan crypto in beslag genomen",
+  "bron": "Crypto Insiders",
+  "verzameld_via": "Nieuws — Crypto & digitaal geld",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Crypto & digitaal geld"
+  ],
+  "tags": [
+   "crypto"
+  ],
+  "samenvatting": "Koppel uit Breda opgepakt: €2,6 miljoen aan crypto in beslag genomen Crypto Insiders",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVhNcW5yOWN3SXJHQ2Uta2h0SmtmbWtUQnozMTZOMl9RWUNDSmhwRE9wOVVUQTRJbUxkazVNT0pNVW84SEQ0S2MxZEtfWm5HMmNZU0VXNDFwM2E3dmVsZ1p2LW91bXh5eFg2d1FkUk9wRFJLQTNwLWJUUjdtVGNEME1vS0txYVM3RG1GTGo4TTlraklFcEV6VW11c2NtRlVGQzdvNGRHSlNMZ0VZOEZHU1RWcw?oc=5"
  },
  {
   "id": "a087733b63",
