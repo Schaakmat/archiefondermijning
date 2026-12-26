@@ -1,12 +1,12 @@
 {
- "run": "23:09",
- "datum": "2026-12-25",
- "nieuw": 13,
- "totaal": 7554,
- "verwijderd": 12,
+ "run": "03:20",
+ "datum": "2026-12-26",
+ "nieuw": 11,
+ "totaal": 7555,
+ "verwijderd": 10,
  "geweigerd": {
-  "niet-nederlands": 1029,
-  "geen dossier": 470
+  "niet-nederlands": 1067,
+  "geen dossier": 472
  },
  "bronnen": [
   {
@@ -78,7 +78,7 @@
    "methode": "SRU",
    "ritme": "1 dag",
    "items": 0,
-   "status": "fout: URLError",
+   "status": "fout 404",
    "ok": false
   },
   {
@@ -285,8 +285,8 @@
    "methode": "Zoekfeed",
    "ritme": "1 uur",
    "items": 101,
-   "status": "fout 429",
-   "ok": false
+   "status": "bij",
+   "ok": true
   },
   {
    "naam": "Officiele publicaties — Corruptie & integriteit",
@@ -348,7 +348,7 @@
    "methode": "SRU",
    "ritme": "1 dag",
    "items": 0,
-   "status": "fout: URLError",
+   "status": "fout 404",
    "ok": false
   },
   {
@@ -366,7 +366,7 @@
    "methode": "SRU",
    "ritme": "1 dag",
    "items": 0,
-   "status": "fout 404",
+   "status": "fout: URLError",
    "ok": false
   },
   {
@@ -384,7 +384,7 @@
    "methode": "SRU",
    "ritme": "1 dag",
    "items": 0,
-   "status": "fout: URLError",
+   "status": "fout 404",
    "ok": false
   },
   {
@@ -464,7 +464,7 @@
    "url": "feeds.nos.nl/nosnieuwsbinnenland",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 317,
+   "items": 318,
    "status": "4 nieuw",
    "ok": true
   },
@@ -510,7 +510,7 @@
    "methode": "RSS",
    "ritme": "1 uur",
    "items": 569,
-   "status": "1 nieuw",
+   "status": "bij",
    "ok": true
   },
   {
@@ -564,7 +564,7 @@
    "methode": "Zoekfeed",
    "ritme": "1 uur",
    "items": 130,
-   "status": "1 nieuw",
+   "status": "bij",
    "ok": true
   },
   {

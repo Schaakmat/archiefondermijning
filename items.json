@@ -1,5 +1,24 @@
 [
  {
+  "id": "af2dc89a90",
+  "datum": "2026-12-26",
+  "tijd": "03:33",
+  "nieuw": true,
+  "titel": "Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Bij een steekpartij in Den Haag zijn vier mensen gewond geraakt. Eén persoon is aangehouden. De politie zegt dat de verdachte een van de gewonden is. Het incident gebeurde gisteravond rond 20.00 uur aan de Dautzenbergstraat. Volgens Omroep West was de steekpartij in een woning. Wat eraan vooraf is gegaan is onbekend. D",
+  "link": "https://nos.nl/l/2645366"
+ },
+ {
   "id": "3f1bdb7494",
   "datum": "2026-12-25",
   "tijd": "23:29",
@@ -196,7 +215,7 @@
   "id": "244f5a73ff",
   "datum": "2026-12-25",
   "tijd": "05:23",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Man voorkomt autobrand • sloopauto in brand gestoken",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -215,7 +234,7 @@
   "id": "ef0777732a",
   "datum": "2026-12-24",
   "tijd": "20:04",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Urk - Druk, drukker, drukst: op Urk moeten de boodschappen nu echt binnen zijn",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -236,7 +255,7 @@
   "id": "1273cd095c",
   "datum": "2026-12-24",
   "tijd": "19:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Meta-bril, waarmee je stiekem kunt filmen, verboden door rechter: 'Heb er een bubbeltje op gedronken'",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
