@@ -51,12 +51,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Drugsproductie & labs",
-   "Trustkantoren & rechtspersonen"
+   "Drugsproductie & labs"
   ],
   "tags": [
-   "amfetamine",
-   "bestuurder"
+   "amfetamine"
   ],
   "samenvatting": "Een 39-jarige bromfietser is zaterdag op de Markendaalseweg in Breda aangehouden omdat hij onder invloed van drugs reed. De man uit Breda bleek amfetamine, GHB en medicijnen te hebben gebruikt. Ook had hij een flesje GHB in zijn jaszak. Agenten zagen de bromfietser rijden en merkten dat de vrouw achterop geen helm droe",
   "link": "https://www.omroepbrabant.nl/nieuws/6041004/man-39-rijdt-onder-invloed-van-drugs-en-wordt-aangehouden-in-breda"
@@ -72,13 +70,11 @@
   "soort": "Nieuwsbericht",
   "regio": "Landelijk",
   "dossiers": [
-   "Cocaine, haven & logistiek",
    "Geweld, liquidaties & bedreiging",
    "Vastgoed & huisvesting"
   ],
   "tags": [
    "geweld",
-   "haven",
    "woning"
   ],
   "samenvatting": "Twee verdachten die betrokken zouden zijn geweest bij de gewelddadige dood van een man en een vrouw in een Rotterdams huis, zijn weer vrij. De mannen worden nog wel gezien als verdachten in de zaak, schrijft de politie. Zondagavond laat werden de lichamen van de 29-jarige man en de 28-jarige vrouw aangetroffen in een a",
@@ -115,12 +111,10 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Criminele samenwerkingsverbanden",
-   "Vastgoed & huisvesting"
+   "Criminele samenwerkingsverbanden"
   ],
   "tags": [
-   "leider",
-   "woning"
+   "leider"
   ],
   "samenvatting": "Politiehond Buddy heeft vrijdag tijdens zijn allereerste dienst op straat meteen laten zien wat hij in huis heeft. Samen met zijn geleider had hij net zijn certificaat behaald, en tijdens de kerstdagen moest hij al flink aan de bak. Hij hielp de politie bij het aanhouden van vier inbrekers. Een van hen schrok zo van Bu",
   "link": "https://www.omroepbrabant.nl/nieuws/6040997/politiehond-buddy-beleeft-spannende-eerste-werkdag-vier-inbrekers-gepakt"
@@ -266,7 +260,7 @@
   "id": "214fdba788",
   "datum": "2026-12-26",
   "tijd": "08:40",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Supportersvereniging PSV droomt van een rode 'Gelbe Wand' in nieuw stadion",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -285,7 +279,7 @@
   "id": "f1cb6e0b51",
   "datum": "2026-12-26",
   "tijd": "07:35",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Wekdienst 26/12: Protesten in Israël • Tweede kerstdag",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -306,7 +300,7 @@
   "id": "d23d10c881",
   "datum": "2026-12-26",
   "tijd": "06:00",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Hoe is het nu met... de oud-Euro­commissaris die geld zou hebben witgewassen via loterij­tickets",
   "bron": "Follow the Money",
   "verzameld_via": "Follow the Money",
@@ -325,7 +319,7 @@
   "id": "af2dc89a90",
   "datum": "2026-12-26",
   "tijd": "03:33",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Vier gewonden bij steekpartij in Den Haag, één verdachte opgepakt",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -1167,6 +1161,28 @@
   ],
   "samenvatting": "Opinie | Twijfels over (ondermijning van) doel en toepassing van de Moeder-dochterrichtlijn na NEO Group Taxence",
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRzVFY3g1VHNwR05JVE5xaEV5V0h6ZTZ0WlA2UEduLVhJOUQyV0V5MmFLbjVOc1dFNzNVMXdiOTNhbi1GVUZFWVgyY3h2ZHNYSlc1VVVfQW5uTlQyNnVfSXhMTExKTTFyWldadzNrNlpKVWtUekRSZ0JCUU1yeWlXWGFNR0lHTG1oemhNemlPTGh1MEM3UUZtbl9TdEhwSHhuNmtZYUNSSnRfaVFUdEdoSjI2d1NIbDlzRjFkelpCZUdXNnd6SFlrTDBBTHFBUjVudndoSDR4Zk1NUlJCRjBB?oc=5"
+ },
+ {
+  "id": "f9b565a2fd",
+  "datum": "2026-12-24",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Ruim 2700 kilo illegaal vuurwerk en een hennepkwekerij aangetroffen in Leimuiderbrug - Politie.nl",
+  "bron": "Politie",
+  "verzameld_via": "Politie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "hennep",
+   "hennepkwekerij",
+   "vuurwerk"
+  ],
+  "samenvatting": "Ruim 2700 kilo illegaal vuurwerk en een hennepkwekerij aangetroffen in Leimuiderbrug Politie.nl",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbzRuT2xNSWE5NDJkTWxTQmRvVlVxR295MUxzRk85QVlRQUNQY3FCM2V2ZUs3T0kteFZ1em52V3FHRURXOU1pOFZGcVd4bjJuMDdvTUticDVodG1wVG5DaDVpUE1FbFU4T3paLWZKWXVwQmhLbDJtMkw5Z3hRMkxsckNqRG1oM2hNbldBYkVZalNnbGxWbEFZU2tfZDB2SnNBVXpQdnpqOWVya0ZlVW9BYm1ZR0p2eDJpb2puekVYZkVnMGF2TTUydXotR0JSNzlhT2l3cHFxWkFlSzRwT1VDdXRtbw?oc=5"
  },
  {
   "id": "642dccd67d",
@@ -41901,6 +41917,25 @@
   ],
   "samenvatting": "Nederland blijkt belangrijke schakel bij mensensmokkel: rubberboten hier opgeslagen en klaargemaakt de Stentor",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2tNTmtlaDVycmFteXBCalZoS0dHWDlnanBxYW8yU2VycWF5cW1mdDQxTTFHVnlPVkpJSnhDZGJJSkU0MUN0Y21rZ3dQMkhCdFYwZ0JEUjllQkhnZFpZNXNhWlZqR2hMLW1VX0VIamh2VXAxdFphYUx6ZWxTaGJuOFd6OFZaZ0pUQlQxZF8tcno3NzJHVEU1aWdxVGlOSUwxRXQzbWJCMmJZcEVPZnd1eWlialhFdEVwT0JsSEk1R1IwV1haZi02U1RHdThza29LTmNsUG9DMHNTeVli?oc=5"
+ },
+ {
+  "id": "17962607e2",
+  "datum": "2026-11-02",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Verantwoord zakendoen, zonder corruptie: handreiking voor de toepassing van gepaste zorgvuldigheid bij anti-corruptie",
+  "bron": "BijzonderStrafrecht.nl",
+  "verzameld_via": "Nieuws — Corruptie & integriteit",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Corruptie & integriteit"
+  ],
+  "tags": [
+   "corruptie"
+  ],
+  "samenvatting": "Verantwoord zakendoen, zonder corruptie: handreiking voor de toepassing van gepaste zorgvuldigheid bij anti-corruptie BijzonderStrafrecht.nl",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaURsdllGRFhPdUJoSGZKZ0NQWlQxckhQVmVnVDBPdFV2MDBNQ3dEMmRkdi1SRE4ybXJ5Zm03Z2hDREV4U1Zjb3k3bXRjaHl2VFpISGk1WkJpM2RXWllheGhjcmYtdURwYUk2X3JyNFl1ODR5ZnBsQy1vRmQ3N3pXcFE4N1d4ZjBfNUdOUEt3MGIzdm0zYXM3cjk5dHZ0VC01WVlVemtTdF80dUk0alo2QlI0bG5WSWpnbU91Znd0aVZLaC13OVZMQjFpWms5d2hsNDNsZnN5RVNmVE9rMk84a1N0WG9XYzJReGJB?oc=5"
  },
  {
   "id": "c4e1c7c10a",
