@@ -1,12 +1,12 @@
 {
- "run": "14:48",
+ "run": "19:50",
  "datum": "2026-12-27",
- "nieuw": 21,
- "totaal": 7587,
- "verwijderd": 11,
+ "nieuw": 16,
+ "totaal": 7589,
+ "verwijderd": 14,
  "geweigerd": {
   "niet-nederlands": 1051,
-  "geen dossier": 482
+  "geen dossier": 485
  },
  "bronnen": [
   {
@@ -312,7 +312,7 @@
    "methode": "SRU",
    "ritme": "1 dag",
    "items": 0,
-   "status": "fout: URLError",
+   "status": "fout 404",
    "ok": false
   },
   {
@@ -392,7 +392,7 @@
    "url": "news.google.com/rss/search?q=ondermijning%20OR%20%22ondermijnende%20crim",
    "methode": "Zoekfeed",
    "ritme": "1 uur",
-   "items": 159,
+   "items": 160,
    "status": "1 nieuw",
    "ok": true
   },
@@ -429,7 +429,7 @@
    "methode": "Zoekfeed",
    "ritme": "1 uur",
    "items": 181,
-   "status": "1 nieuw",
+   "status": "bij",
    "ok": true
   },
   {
@@ -491,7 +491,7 @@
    "url": "www.omroepbrabant.nl/rss",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 532,
+   "items": 533,
    "status": "7 nieuw",
    "ok": true
   },
@@ -500,8 +500,8 @@
    "url": "www.rijnmond.nl/rss/nieuws",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 582,
-   "status": "2 nieuw",
+   "items": 581,
+   "status": "bij",
    "ok": true
   },
   {
@@ -509,8 +509,8 @@
    "url": "www.omroepgelderland.nl/rss",
    "methode": "RSS",
    "ritme": "1 uur",
-   "items": 573,
-   "status": "3 nieuw",
+   "items": 574,
+   "status": "1 nieuw",
    "ok": true
   },
   {
