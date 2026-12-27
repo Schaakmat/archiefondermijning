@@ -1,5 +1,43 @@
 [
  {
+  "id": "032fd5039c",
+  "datum": "2026-12-27",
+  "tijd": "21:23",
+  "nieuw": true,
+  "titel": "Autobrand onder viaduct • schoorsteenbrand geblust",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
+  "link": "https://www.gld.nl/nieuws/8562640/autobrand-onder-viaduct-schoorsteenbrand-geblust"
+ },
+ {
+  "id": "80d06e5169",
+  "datum": "2026-12-27",
+  "tijd": "21:15",
+  "nieuw": true,
+  "titel": "Politieachtervolging eindigt in harde crash tegen boom, bestuurder vlucht",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Trustkantoren & rechtspersonen"
+  ],
+  "tags": [
+   "bestuurder"
+  ],
+  "samenvatting": "Een politieachtervolging is zondagavond geëindigd in een flinke crash in de bossen tussen Nuenen en Stiphout. Een automobilist ging er met hoge snelheid vandoor nadat de politie de bestuurder een stopteken had gegeven. Na de crash sloeg de bestuurder op de vlucht. De achtervolging begon toen de bestuurder van een Volks",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041057/politieachtervolging-eindigt-in-harde-crash-tegen-boom-bestuurder-vlucht"
+ },
+ {
   "id": "7840877959",
   "datum": "2026-12-27",
   "tijd": "18:15",
@@ -337,7 +375,7 @@
   "id": "36140be309",
   "datum": "2026-12-26",
   "tijd": "18:08",
-  "nieuw": false,
+  "nieuw": true,
   "titel": "Man (39) rijdt onder invloed van drugs en wordt aangehouden in Breda",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -839,6 +877,25 @@
   ],
   "samenvatting": "Een ongeluk op de weg, een brand in een woning of een politieactie: in dit liveblog verzamelen we het actuele 112-nieuws uit Gelderland.",
   "link": "https://www.gld.nl/nieuws/8562257/man-voorkomt-autobrand-sloopauto-in-brand-gestoken"
+ },
+ {
+  "id": "1273cd095c",
+  "datum": "2026-12-24",
+  "tijd": "19:55",
+  "nieuw": false,
+  "titel": "Meta-bril, waarmee je stiekem kunt filmen, verboden door rechter: 'Heb er een bubbeltje op gedronken'",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging"
+  ],
+  "tags": [
+   "geweld"
+  ],
+  "samenvatting": "De verkoop van de camerabril van Meta wordt in Nederland verboden. Dat heeft de rechtbank vandaag beslist. Volgens de rechter maakt de camerabril het te makkelijk om mensen stiekem te filmen of te fotograferen. Stichting The Firewall, die opstaat tegen Big Tech, is dolblij: “Ik heb vanochtend een bubbeltje gedronken op",
+  "link": "https://www.rijnmond.nl/nieuws/2305550/meta-bril-waarmee-je-stiekem-kunt-filmen-verboden-door-rechter-heb-er-een-bubbeltje-op-gedronken"
  },
  {
   "id": "135c84ad9c",
@@ -38602,6 +38659,25 @@
   ],
   "samenvatting": "MOSaR-symposium 2026 - Ondermijning: verschillende perspectieven op een veelzijdig thema Maastricht University",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRkpTeXV6WGNYVkdDdWtsN3lqaFl2MFN0S1hRN1RKZTVRRFExQ3hPUEwzTXhtWUN1enB1YzZhRTJjekUwSDlGcnRJMTh5cWhESTVSYlR5Z0h5ZjE5UUo1X1pzRFNGYUVDRkRSUG12Y1VBSlJtQTYwTV9rWEJaaHdNNGhqRmRMeExmYkMzRFI1NEZjd3hkTmRmcE5ObmhmcnpxYm5xc2ZiRGVBM0QtOTlIZFBEMlVYUG5pZVVYRDlaSUNTM3FKaUtxeXROTQ?oc=5"
+ },
+ {
+  "id": "2bb2d41938",
+  "datum": "2026-11-05",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Man uit Landgraaf komt om het leven in Duits drugslab",
+  "bron": "L1",
+  "verzameld_via": "Nieuws — Drugsproductie & labs",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "drugslab"
+  ],
+  "samenvatting": "Man uit Landgraaf komt om het leven in Duits drugslab L1",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnl6VmJaNEZpRDRJRlhFU0tUQU5Bc1VLMDVwalhQRmN1TXZQUkNlQzF0TFRUNTBaeWdmVC1NMFFSOFY4R0R1OHNxU2RpanhnQTMyNnFLdm43b1VyX29zdmhJM2pfTTFDQkh3d0NRRVRiRi12bkJ2aTgzZlo4bkZXeFBQZjd6YTBobE1B?oc=5"
  },
  {
   "id": "714e7430a1",
@@ -123670,6 +123746,25 @@
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS08zR01qU1pER1MxT09rOG1xV1U2NUplWG52NU9jNzBtbHgycEVEMEtuUmRfSWgtUG5WRU5RX3U1OXBkdjRpa2M3ZFVPU1lneklwZWdzS2FzZ0N5dVdST1BTaXBmb1BMcUpqOVpHMWdqLTNvbElDU2ZKTUs3N29IQ1dPbzlDSUNqQllkTnczdnZQLTFCU1V1dndlT1MzLVFoUjE1ZFFhZGlfallKeVg5SQ?oc=5"
  },
  {
+  "id": "8dfff23503",
+  "datum": "2025-06-04",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "OM eist gevangenisstraffen in onderzoek naar georganiseerde vorm van synthetische drugshandel in Kiel-Windeweer - Openbaar Ministerie",
+  "bron": "Openbaar Ministerie",
+  "verzameld_via": "Openbaar Ministerie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "synthetische drugs"
+  ],
+  "samenvatting": "OM eist gevangenisstraffen in onderzoek naar georganiseerde vorm van synthetische drugshandel in Kiel-Windeweer Openbaar Ministerie",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZV96dGFBZ3R5VThud1dvdUVTRWZ3UGtBWVlackM1YkFnOTdKbXI2NWh1QzY2dERlaVBLNklDNGF4cWJEd1p0TldHcnkzQmVFSWVCWHg1SDZhaE1IRXVxM3FVUHhVbE9Rc0lZNTdsV1BzOHdad2l0QzUtZnpTdVhPM0J0WENDQjNkUG5qUFF2cy1XVE1NM0l5aDFRSjB4UFBfY0lnZXRrNGdLeFpyS1dlWDdJd1NqNUpXaWRhNXgzYXQ4clhPWjU0RjdraHpYVGlmaWJRaG5HQUdFdWJsUTV1a3pXRF9tbC1YcTRz?oc=5"
+ },
+ {
   "id": "a336c9993a",
   "datum": "2025-05-28",
   "tijd": "07:00",
@@ -132103,6 +132198,27 @@
   "tags": [],
   "samenvatting": "OM: ‘Er is maar één man betrokken bij dood van Jamario Schipper’ Openbaar Ministerie",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeld1VlVHMGtxR1Yzelp4aV95TWZLR0pGeGo2c2NvY3J0cDlMaW5SYTRrTFdEeG84Nlh1X2Y2SUl2bnNRM2dGaVJiYVlzMTFvYjJ4a1pSZFA2aDVKaGptdW1GSi1kTjN6ajlmc3R1QXVqUTJVWTVBRC1PbE9xdHRrOGE3RUNZeTZuTU9pS1BwZF9PYXd1MGVtbThtWXU1Wm1CSHJtVkVFSmM?oc=5"
+ },
+ {
+  "id": "d4c94e94fc",
+  "datum": "2024-01-23",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "OM eist 48 maanden celstraf, waarvan 18 maanden voorwaardelijk, voor betrokkenheid bij explosie drugslab in Haule - Openbaar Ministerie",
+  "bron": "Openbaar Ministerie",
+  "verzameld_via": "Openbaar Ministerie",
+  "soort": "Persbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Drugsproductie & labs",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "drugslab",
+   "explosie"
+  ],
+  "samenvatting": "OM eist 48 maanden celstraf, waarvan 18 maanden voorwaardelijk, voor betrokkenheid bij explosie drugslab in Haule Openbaar Ministerie",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KMVFQeVppWm5PaXZHY2dvVnY3VzdzdHVEck5NUlVXd2xVWlNKUnduQTRTT3E0bHU2TjRTZmJoVEdmb2xJaTlyRmlweExMeU0tWEFWMWVIMjVPUE96eFdFbnlrdl9aX2p6d25RVjJR?oc=5"
  },
  {
   "id": "42ecf640ba",
