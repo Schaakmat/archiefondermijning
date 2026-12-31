@@ -1,5 +1,52 @@
 [
  {
+  "id": "cfa64b6398",
+  "datum": "2026-12-31",
+  "tijd": "03:16",
+  "nieuw": true,
+  "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Buitengebied & recreatie",
+   "Drugsproductie & labs",
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "burgemeester",
+   "explosie",
+   "loods",
+   "pand",
+   "vuurwerk",
+   "woning"
+  ],
+  "samenvatting": "De politie heeft ruim 3000 kilo vuurwerk gevonden in een bedrijfspand in Wateringen. Een 68-jarige man uit Den Haag is aangehouden voor het bezitten en verhandelen van illegaal vuurwerk. In het pand werden onder meer siervuurwerk en F3-vuurwerk aangetroffen, meldt de politie. Dat is middelzwaar vuurwerk dat verboden is",
+  "link": "https://nos.nl/l/2645933"
+ },
+ {
+  "id": "61d357ba50",
+  "datum": "2026-12-30",
+  "tijd": "21:32",
+  "nieuw": true,
+  "titel": "Verdachte vlucht met buit na beroving, 'heeft mogelijk vuurwapen bij zich'",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "wapen"
+  ],
+  "samenvatting": "De politie is woensdagavond op zoek naar een verdachte van een beroving in de buurt van de Malvert in Nijmegen.",
+  "link": "https://www.gld.nl/nieuws/8563932/verdachte-vlucht-met-buit-na-beroving-heeft-mogelijk-vuurwapen-bij-zich"
+ },
+ {
   "id": "26807a16f9",
   "datum": "2026-12-30",
   "tijd": "20:55",
@@ -121,8 +168,6 @@
    "Vastgoed & huisvesting"
   ],
   "tags": [
-   "hennep",
-   "hennepkwekerij",
    "wietplantage",
    "woning"
   ],
@@ -218,15 +263,55 @@
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Criminele samenwerkingsverbanden",
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "organisatie",
    "vuurwerk"
   ],
   "samenvatting": "Een knallend begin van het nieuwe jaar. Dat belooft Patrick van der Voort van New Years EHVE. Op het Stadhuisplein in Eindhoven wordt alles uit de kast gehaald voor een spectaculaire oud-en-nieuwshow. En ja, daar hoort ook vuurwerk bij. Het lijkt toch verdacht veel op een ingewikkeld plan om alsnog vuurwerk af te mogen",
   "link": "https://www.omroepbrabant.nl/nieuws/6041527/patrick-pakt-groots-uit-met-oud-en-nieuw-meer-dan-alleen-vuurwerk"
+ },
+ {
+  "id": "c33107e554",
+  "datum": "2026-12-30",
+  "tijd": "16:59",
+  "nieuw": true,
+  "titel": "Hoe politie langs de grens naar illegaal vuurwerk speurt: 'Handhaven hoort erbij'",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "haven",
+   "vuurwerk"
+  ],
+  "samenvatting": "Geen kofferbakken vol met illegaal vuurwerk, maar in anderhalf uur tijd 'slechts' één bescheiden vangst bij een grenscontrole op de N35 bij Enschede vanmiddag. Op andere plekken nam de politie meer illegaal vuurwerk in beslag: alleen vandaag al bijna 700 kilo in Twente. We keken mee bij een controle.",
+  "link": "https://www.oost.nl/nieuws/3735938/hoe-politie-langs-de-grens-naar-illegaal-vuurwerk-speurt-handhaven-hoort-erbij"
+ },
+ {
+  "id": "d50b6ecaf6",
+  "datum": "2026-12-30",
+  "tijd": "16:51",
+  "nieuw": true,
+  "titel": "Agenten gewond, lachen om een 'inbreker' en moordenaar Kevin gezocht op 30 december",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Geweld, liquidaties & bedreiging",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "moord",
+   "vuurwerk"
+  ],
+  "samenvatting": "In de belangrijkste nieuwsberichten van deze woensdag komt de politie veelvuldig aan bod. Zo blijkt dat twee Arnhemse agenten mogelijk blijvende gehoorschade overhouden door zelfgemaakt vuurwerk dat dichtbij hen ontplofte. Daarnaast kwam een agent in het nieuws die door roekeloos rijgedrag een ongeluk veroorzaakte. Dat",
+  "link": "https://www.gld.nl/nieuws/8563902/agenten-gewond-lachen-om-een-inbreker-en-moordenaar-kevin-gezocht-op-30-december"
  },
  {
   "id": "7b3bb86621",
@@ -251,18 +336,16 @@
   "id": "fba37cb2dc",
   "datum": "2026-12-30",
   "tijd": "16:30",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politiechef ziet steun voor vuurwerkverbod: 'Veel burgers helpen ons'",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
   "soort": "Nieuwsbericht",
   "regio": "Noord-Brabant",
   "dossiers": [
-   "Geweld, liquidaties & bedreiging",
    "Wapens, explosieven & vuurwerk"
   ],
   "tags": [
-   "geweld",
    "vuurwerk"
   ],
   "samenvatting": "Oorverdovende knallen, gewonden, flinke schade en hulpverleners die tijdens de jaarwisseling hun werk niet veilig kunnen doen. Voor politiechef Sjoerd Top van de eenheid Oost-Brabant wegen de gevolgen van het vuurwerk niet meer op tegen de traditie. Hij steunt dan ook het vuurwerkverbod en is daarin naar eigen zeggen l",
@@ -272,7 +355,7 @@
   "id": "3564d0424a",
   "datum": "2026-12-30",
   "tijd": "16:15",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Snackbarbaas Marco filmde zijn personeel op de wc, zo werd hij gesnapt",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -291,7 +374,7 @@
   "id": "7fee83224e",
   "datum": "2026-12-30",
   "tijd": "16:03",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Eindhovenaar langer vast na beschieten man (70) bij spoor in Nuenen",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -307,10 +390,29 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6041549/eindhovenaar-langer-vast-na-beschieten-man-70-bij-spoor-in-nuenen"
  },
  {
+  "id": "4645c5ffa9",
+  "datum": "2026-12-30",
+  "tijd": "16:03",
+  "nieuw": false,
+  "titel": "Almelo erkent fout na inzet AI bij bijstand: 'Dit had absoluut anders gemoeten'",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "De gemeente Almelo had anders moeten omgaan met de aanvraag voor bijzondere bijstand van een inwoner. Dat erkent wethouder Margreet Overmeen-Bakhuis nadat de rechter de gemeente op de vingers heeft getikt. Met behulp van AI bepaalde Almelo welke spullen de man nodig had voor zijn woning.",
+  "link": "https://www.oost.nl/nieuws/3736065/almelo-erkent-fout-na-inzet-ai-bij-bijstand-dit-had-absoluut-anders-gemoeten"
+ },
+ {
   "id": "2fba8d2661",
   "datum": "2026-12-30",
   "tijd": "15:59",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Boksleraar Kevin America doodgeschoten: dit weten we over de zaak",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -331,7 +433,7 @@
   "id": "f3b0adddf0",
   "datum": "2026-12-30",
   "tijd": "15:55",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Dronten - Torenbosje in Dronten slachtoffer van spoofing: bankrekening van stichting leeggehaald door criminelen",
   "bron": "Omroep Flevoland",
   "verzameld_via": "Omroep Flevoland",
@@ -352,7 +454,7 @@
   "id": "f6efc91c8c",
   "datum": "2026-12-30",
   "tijd": "15:45",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Meer dan een ton vuurwerk onderschept bij grenscontroles",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -371,7 +473,7 @@
   "id": "3dfe354a0c",
   "datum": "2026-12-30",
   "tijd": "14:32",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie vraagt publiek om hulp na enorme afvaldumping",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -391,7 +493,7 @@
   "id": "6a65330e3f",
   "datum": "2026-12-30",
   "tijd": "14:26",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie vindt geen speld, maar 67 kilo vuurwerk in hooiberg in Vriezenveen",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -412,7 +514,7 @@
   "id": "7d2a16b8da",
   "datum": "2026-12-30",
   "tijd": "14:04",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Agenten lopen gehoorschade op bij huisbezoek: 'Echt niet te tolereren'",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -434,7 +536,7 @@
   "id": "abf626dd1e",
   "datum": "2026-12-30",
   "tijd": "13:42",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Cas (6) doodgereden in de nieuwjaarsnacht: 240 uur taakstraf",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -453,7 +555,7 @@
   "id": "782f3d87e9",
   "datum": "2026-12-30",
   "tijd": "13:40",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Ongeluk met motor en vrachtwagen, snelweg A4 dicht geweest",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -472,7 +574,7 @@
   "id": "a46f78df13",
   "datum": "2026-12-30",
   "tijd": "13:28",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Vrachtwagenchauffeur krijgt drie jaar cel voor mensensmokkel van inklimmers bij DFDS - Twee",
   "bron": "Het nieuws uit Vlaardingen en Schiedam",
   "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
@@ -493,7 +595,7 @@
   "id": "9f5b920301",
   "datum": "2026-12-30",
   "tijd": "12:36",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -1358,6 +1460,25 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0FJeWR6bXp0clN6ZnU4bFNISG52TERoRHhZV3NqdnQ2Z09ONUZNU1IxTktKdU9wa3lJMlBjTVkxSk5hNk1TS29CRk44UlZiNGdtSHJGY05GWnFIOERxM2FCVC1xeWpiN0lNQUdIdk96dDc3YUJvZ2dCUVZGdi0wRGIyTVpTV1AyMjZDZ1RkVl9OdE9NbllqaXJQUERLM29oaFJmNzhRWEJqcGk5QnhERkpoSQ?oc=5"
  },
  {
+  "id": "4cdb34d462",
+  "datum": "2026-12-29",
+  "tijd": "12:44",
+  "nieuw": false,
+  "titel": "Duitse politie ontdekt vermoedelijke mensensmokkel aan grens met België",
+  "bron": "Nieuwsblad",
+  "verzameld_via": "Nieuws — Arbeidsuitbuiting & mensenhandel",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Arbeidsuitbuiting & mensenhandel"
+  ],
+  "tags": [
+   "mensensmokkel"
+  ],
+  "samenvatting": "Duitse politie ontdekt vermoedelijke mensensmokkel aan grens met België Nieuwsblad",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWtvLXZCb1plRGJrZE5PM0NlaU1hc2kzMHdQSWlRaTY1ZWFja08taVJNZUpacllhNlYtQVZmWFUyR2NMeTFWWU9jbXN4VmNtYktVc0VWdG03d1c3MURRcktwV1B2bzNpc285QzRKaGhnSHZGVy0xMTVSZFhpZXVhcGdpZzJWS3BaSzI2ZmFCR0I1OHd5TG5HN3hIckNjSllDN2wtYW53a2NuaGxORFJJTk82aURqc1h5aDBF?oc=5"
+ },
+ {
   "id": "86725627eb",
   "datum": "2026-12-29",
   "tijd": "12:42",
@@ -1375,29 +1496,6 @@
   ],
   "samenvatting": "Het Openbaar Ministerie (OM) start geen strafrechtelijk onderzoek naar de Hengelose wapenfabrikant Destinus. Volgens het OM zijn er \"onvoldoende concrete feiten en omstandigheden\" om tot vervolging over te gaan. Er was aangifte gedaan over feiten die te maken hebben met de oorlog tussen Oekraïne en Rusland.",
   "link": "https://www.oost.nl/nieuws/3735682/om-begint-geen-onderzoek-naar-defensiebedrijf-destinus-in-hengelo"
- },
- {
-  "id": "e4aa324a8d",
-  "datum": "2026-12-29",
-  "tijd": "12:06",
-  "nieuw": false,
-  "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind? • Duitse burgemeester heeft antwoord op AfD",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Cocaine, haven & logistiek",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "burgemeester",
-   "haven",
-   "vuurwerk"
-  ],
-  "samenvatting": "Ambassadeur Cuba reageert De Cubaanse ambassadeur in Nederland, Eva Yelina Silva Walker, reageert op de situatie in haar thuisland na de Amerikaanse aanval op de haven van Havana. Wat betekent de aanval voor Cuba en hoe kijkt de Cubaanse regering naar de oplopende spanningen met de Verenigde Staten? Welke oudjaarstradi",
-  "link": "https://nos.nl/l/2645730"
  },
  {
   "id": "d972923c5c",
