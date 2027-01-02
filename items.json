@@ -1,5 +1,175 @@
 [
  {
+  "id": "5a93d5d8a4",
+  "datum": "2027-01-02",
+  "tijd": "17:34",
+  "nieuw": true,
+  "titel": "Man bedreigt winkelmedewerker met vuurwapen op Zuidplein",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "wapen"
+  ],
+  "samenvatting": "Een 31-jarige man is zaterdag aangehouden in winkelcentrum Zuidplein nadat hij in een winkel een medewerker met een vuurwapen had bedreigd. Het gaat om een man uit Dordrecht.",
+  "link": "https://www.rijnmond.nl/nieuws/2308840/man-bedreigt-winkelmedewerker-met-vuurwapen-op-zuidplein"
+ },
+ {
+  "id": "0c03facca5",
+  "datum": "2027-01-02",
+  "tijd": "17:17",
+  "nieuw": true,
+  "titel": "Gewapende overval op benzinestation in Berkel-Enschot",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "wapen"
+  ],
+  "samenvatting": "Bij een benzinestation aan de Durendaelweg in Berkel-Enschot is zaterdagavond een gewapende overval gepleegd. De dader is op de vlucht geslagen met de buit en de politie is met veel mensen naar hem op zoek. Dat gebeurde rond half zes. Er is niemand gewond geraakt, maar volgens de politie is er wel wat buit gemaakt. \"Wa",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041908/gewapende-overval-op-benzinestation-in-berkel-enschot"
+ },
+ {
+  "id": "283e46fbd4",
+  "datum": "2027-01-02",
+  "tijd": "15:42",
+  "nieuw": true,
+  "titel": "Inbraak bij juwelier 'net een filmscène': in meerdere panden gaten ontdekt",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Goudhandel & edelmetalen",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "juwelier",
+   "pand"
+  ],
+  "samenvatting": "De inbreker die vrijdagavond, op nieuwjaarsdag, toesloeg bij een juwelier in Etten-Leur, blijkt een spoor van vernieling te hebben achtergelaten in het winkelcentrum. Bij meerdere winkels zijn gaten in de muren geboord. Toen de politie arriveerde, dook de man zelfs uit een van die gaten op. \"Het is net een inbraak uit ",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041903/inbraak-bij-juwelier-net-een-filmscene-in-meerdere-panden-gaten-ontdekt"
+ },
+ {
+  "id": "cf176a6ce2",
+  "datum": "2027-01-02",
+  "tijd": "15:24",
+  "nieuw": true,
+  "titel": "2/1 in Nieuwsuur: Nieuwe aanvallen op Iran • De jaarwisseling voor politie en hulpverleners",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Criminele samenwerkingsverbanden",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "leider",
+   "vuurwerk"
+  ],
+  "samenvatting": "Oorlog tussen VS-Israël en Iran gaat door De Verenigde Staten en Israël hebben opnieuw aanvallen uitgevoerd op Iran. Er zouden in Iran nu bijna 100 doden zijn, inclusief hoge Iraanse functionarissen . Iran voert vergeldingsaanvallen uit, op Israël en Amerikaanse doelen in de regio . President Donald Trump liet na de aa",
+  "link": "https://nos.nl/l/2646185"
+ },
+ {
+  "id": "27db4530b1",
+  "datum": "2027-01-02",
+  "tijd": "14:56",
+  "nieuw": true,
+  "titel": "Gevolgen aanval op Iran snel merkbaar aan de pomp, ook gasprijs gaat stijgen",
+  "bron": "NOS — binnenland",
+  "verzameld_via": "NOS — binnenland",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Cocaine, haven & logistiek",
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "haven",
+   "stal",
+   "vaten"
+  ],
+  "samenvatting": "De afgelopen maanden betaalden automobilisten weer aanzienlijk minder aan de pomp, maar met de nieuwe reeks aanvallen van de VS en Israël op Iran komt aan die daling na dit weekend een einde. Dat zeggen deskundigen tegen de NOS. Ook de Europese gasprijs zal naar verwachting flink stijgen en dat zullen huishoudens met d",
+  "link": "https://nos.nl/l/2646179"
+ },
+ {
+  "id": "49ac4967c2",
+  "datum": "2027-01-02",
+  "tijd": "14:03",
+  "nieuw": true,
+  "titel": "Opnieuw juwelier doelwit van inbrekers, hier ging het eerder mis",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Cocaine, haven & logistiek",
+   "Geweld, liquidaties & bedreiging",
+   "Goudhandel & edelmetalen"
+  ],
+  "tags": [
+   "beveiliging",
+   "container",
+   "goud",
+   "juwelier",
+   "sieraden",
+   "stal"
+  ],
+  "samenvatting": "Het nieuwe jaar was nog geen dag oud of het was alweer raak bij een juwelier. Op nieuwjaarsdag werd ingebroken bij een juwelierszaak in Etten-Leur. De politie wist een verdachte met de buit op zak aan te houden. Het is al de zevende keer in nog geen twee maanden tijd dat een Brabantse juwelier het doelwit is van inbrek",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041901/opnieuw-juwelier-doelwit-van-inbrekers-hier-ging-het-eerder-mis"
+ },
+ {
+  "id": "05f2e87cc2",
+  "datum": "2027-01-02",
+  "tijd": "13:35",
+  "nieuw": true,
+  "titel": "Politie onderzoekt meldingen van aanranding door nepagent",
+  "bron": "Omroep Zeeland",
+  "verzameld_via": "Omroep Zeeland",
+  "soort": "Nieuwsbericht",
+  "regio": "Zeeland",
+  "dossiers": [
+   "Jeugd & jonge aanwas"
+  ],
+  "tags": [
+   "jongeren"
+  ],
+  "samenvatting": "De jongeren zeggen gefouilleerd te zijn door iemand die zich als politieagent voordeed.",
+  "link": "https://www.omroepzeeland.nl/nieuws/19080495/politie-onderzoekt-meldingen-van-aanranding-door-nepagent"
+ },
+ {
+  "id": "bd0a68170e",
+  "datum": "2027-01-02",
+  "tijd": "13:20",
+  "nieuw": true,
+  "titel": "Man (29) blijft langer vastzitten voor dood stel in Rotterdamse flatwoning",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "haven",
+   "woning"
+  ],
+  "samenvatting": "De 29-jarige man die vastzit voor betrokkenheid bij de dood van twee mensen in een flatwoning aan de Gijsinglaan in Rotterdam-Delfshaven moet langer in de cel blijven. Zijn voorarrest is met twee weken verlengd, meldt het Openbaar Ministerie (OM) zaterdag.",
+  "link": "https://www.rijnmond.nl/nieuws/2308825/man-29-blijft-langer-vastzitten-voor-dood-stel-in-rotterdamse-flatwoning"
+ },
+ {
   "id": "a4807bab0a",
   "datum": "2027-01-02",
   "tijd": "12:40",
@@ -18,6 +188,107 @@
   ],
   "samenvatting": "De website voor Almeerse woningzoekenden die op sociale huurwoningen willen reageren is sinds vrijdag niet meer bereikbaar. Wie de website Mijn Dak bezoekt, krijgt een melding te zien dat de site offline is gehaald. Mijn Dak (voorheen Woningnet) is de website waarop het woningaanbod van de sociale woningcorporaties in ",
   "link": "https://www.omroepflevoland.nl/nieuws/537463/website-voor-woningzoekenden-offline-na-'verdachte-activiteiten-en-meerdere-cyberaanvallen'"
+ },
+ {
+  "id": "85ab795bb0",
+  "datum": "2027-01-02",
+  "tijd": "12:40",
+  "nieuw": true,
+  "titel": "Flevoland - Websites voor woningzoekenden offline na 'verdachte activiteiten en meerdere cyberaanvallen'",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "huurwoning",
+   "uitkering",
+   "woning"
+  ],
+  "samenvatting": "Websites voor woningzoekenden die op sociale huurwoningen willen reageren, zijn sinds vrijdag niet meer bereikbaar. Wie de Almeerse website Mijn Dak bezoekt, krijgt een melding te zien dat de site offline is gehaald. Dat geldt ook voor de website van Woonpalet in Zeewolde. Mijn Dak (voorheen Woningnet) is de website wa",
+  "link": "https://www.omroepflevoland.nl/nieuws/537463/websites-voor-woningzoekenden-offline-na-'verdachte-activiteiten-en-meerdere-cyberaanvallen'"
+ },
+ {
+  "id": "4896f9be4e",
+  "datum": "2027-01-02",
+  "tijd": "12:27",
+  "nieuw": true,
+  "titel": "Juwelier op nieuwjaarsdag beroofd, verdachte (36) met buit aangehouden",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Goudhandel & edelmetalen"
+  ],
+  "tags": [
+   "juwelier",
+   "sieraden"
+  ],
+  "samenvatting": "Juwelier Wens in een winkelcentrum in Etten-Leur is op nieuwjaarsdag slachtoffer geworden van een inbraak. De politie trof korte tijd later een verdachte in de buurt aan. De 36-jarige man uit Etten-Leur had een grote hoeveelheid sieraden bij zich en werd aangehouden. Vrijdagavond 1 januari ging tegen half negen een inb",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041899/juwelier-op-nieuwjaarsdag-beroofd-verdachte-36-met-buit-aangehouden"
+ },
+ {
+  "id": "a39ecee3ac",
+  "datum": "2027-01-02",
+  "tijd": "11:38",
+  "nieuw": true,
+  "titel": "Burgemeester niet te spreken over jaarwisseling in Goes: 'Ik heb absurde dingen gehoord en gezien'",
+  "bron": "Omroep Zeeland",
+  "verzameld_via": "Omroep Zeeland",
+  "soort": "Nieuwsbericht",
+  "regio": "Zeeland",
+  "dossiers": [
+   "Bibob & bestuurlijke aanpak",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "burgemeester",
+   "vuurwerk"
+  ],
+  "samenvatting": "Politieagenten werden bekogeld met zwaar en illegaal vuurwerk. Een noodbevel werd afgegeven en de ME moest er aan te pas komen.",
+  "link": "https://www.omroepzeeland.nl/nieuws/19080363/burgemeester-niet-te-spreken-over-jaarwisseling-in-goes-ik-heb-absurde-dingen-gehoord-en-gezien"
+ },
+ {
+  "id": "ba5c46d4de",
+  "datum": "2027-01-02",
+  "tijd": "11:29",
+  "nieuw": true,
+  "titel": "Wethouder Simons mist Rotterdamse haven: 'Ik denk soms met weemoed terug'",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Cocaine, haven & logistiek"
+  ],
+  "tags": [
+   "haven"
+  ],
+  "samenvatting": "Hij keek jarenlang vanuit zijn werkkamer uit op de Coolsingel. Tegenwoordig ziet het uitzicht van Robert Simons er heel anders uit. Na twintig jaar Rotterdamse gemeentepolitiek is de oud-havenwethouder nu alweer een half jaar wethouder namens Leefbaar Maessluys. “Het is een overstap van multinational Rotterdam naar fam",
+  "link": "https://www.rijnmond.nl/nieuws/2308475/wethouder-simons-mist-rotterdamse-haven-ik-denk-soms-met-weemoed-terug"
+ },
+ {
+  "id": "61f2dd5857",
+  "datum": "2027-01-02",
+  "tijd": "09:25",
+  "nieuw": true,
+  "titel": "Schuur brandt volledig uit in Tilburg, vermoeden van brandstichting",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie"
+  ],
+  "tags": [
+   "stal"
+  ],
+  "samenvatting": "Een schuur achter een huis aan de Predikherenlaan in Tilburg is vanmorgen volledig uitgebrand. Buurtbewoners probeerden het vuur nog te blussen, maar de brand was daarvoor al te hevig. De brand zorgde voor veel rook in de buurt. De brandweer kwam met drie wagens en was lange tijd bezig met nablussen. Het dak van de sch",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041887/schuur-brandt-volledig-uit-in-tilburg-vermoeden-van-brandstichting"
  },
  {
   "id": "653e8cf675",
@@ -261,27 +532,6 @@
   ],
   "samenvatting": "De politie heeft vrijdag één persoon aangehouden in een woning aan de Gouvernestraat in Rotterdam-Centrum. Dit gebeurde na een ruzie die uitmondde in een steekpartij. Het slachtoffer van de steekpartij is nagekeken door ambulancepersoneel, maar hoefde niet naar het ziekenhuis.",
   "link": "https://www.rijnmond.nl/nieuws/2308713/aanhouding-na-steekpartij"
- },
- {
-  "id": "395ef57631",
-  "datum": "2027-01-01",
-  "tijd": "14:45",
-  "nieuw": true,
-  "titel": "Brand op basisschool Oss: helft van de leerlingen moet maandag thuisblijven",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Jeugd & jonge aanwas",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "school",
-   "vuurwerk"
-  ],
-  "samenvatting": "Door een brand op basisschool De Polderhof in Oss op oudjaarsavond kunnen leerlingen van groep 5 tot en met 8 maandag geen les krijgen. De helft van het gebouw aan de Kersenstraat heeft teveel schade opgelopen. \"Er hangt een te penetrante lucht om daar te kunnen zijn\", vertelt directeur Marjon Dorjee van de school. De ",
-  "link": "https://www.omroepbrabant.nl/nieuws/6041821/brand-op-basisschool-oss-helft-van-de-leerlingen-moet-maandag-thuisblijven"
  },
  {
   "id": "5130c3bc06",
@@ -567,35 +817,6 @@
   "link": "https://nos.nl/l/2646071"
  },
  {
-  "id": "088b55215e",
-  "datum": "2027-01-01",
-  "tijd": "09:28",
-  "nieuw": false,
-  "titel": "Urk - Urk moet mogelijk 154 hectare grond van NOP kopen om miljoenen te kunnen sparen voor randweg",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Arbeidsuitbuiting & mensenhandel",
-   "Bibob & bestuurlijke aanpak",
-   "Cocaine, haven & logistiek",
-   "Milieucriminaliteit & afval",
-   "Ondernemers & weerbaarheid",
-   "Vastgoed & huisvesting"
-  ],
-  "tags": [
-   "arbeidsmigranten",
-   "bedrijventerrein",
-   "gemeenteraad",
-   "grond",
-   "haven",
-   "woning"
-  ],
-  "samenvatting": "Veel gemeenten zijn er wellicht jaloers op: de stormachtige groei die de gemeente Urk doormaakt. Er is bijvoorbeeld een grote behoefte aan woningen en bedrijfsruimte. Het dorp staat niet stil, maar die groei komt met een prijs. Om bereikbaar te blijven is er een kostbare nieuwe randweg nodig die om Urk heen komt. De pr",
-  "link": "https://www.omroepflevoland.nl/nieuws/537337/urk-moet-mogelijk-154-hectare-grond-van-nop-kopen-om-miljoenen-te-kunnen-sparen-voor-randweg"
- },
- {
   "id": "9c1ddabca3",
   "datum": "2027-01-01",
   "tijd": "09:25",
@@ -682,6 +903,44 @@
   "link": "https://www.rijnmond.nl/nieuws/2308636/zo-verliep-nieuwjaarsnacht-in-de-regio-27-hulzen-op-een-schoolplein-woningbranden-en-politie-beschoten-met-vuurwerkmitrailleur"
  },
  {
+  "id": "9982a9bcc5",
+  "datum": "2027-01-01",
+  "tijd": "06:51",
+  "nieuw": false,
+  "titel": "Woningnet uit voorzorg offline na 'verdachte activiteiten' en 'cyberaanvallen' - AT5",
+  "bron": "AT5 / Amsterdam",
+  "verzameld_via": "AT5 / Amsterdam",
+  "soort": "Nieuwsbericht",
+  "regio": "Amsterdam",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "woning"
+  ],
+  "samenvatting": "Woningnet uit voorzorg offline na 'verdachte activiteiten' en 'cyberaanvallen' AT5",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWEtNzhLbzNuSUZnQ2xIeGhwSUY2Rm5XYWdPcGotXzEtYUlfRFBiVnhPZno0UzNsd3hoR2VqZW1Wbkx1UzRWT256VVBPeWduNzhTYXVyak1meW43dmExQ2xHbldMZDRPLWdzT2tyTnA3TEhJd2M2bGhWeWRKNDZ5UUQ3Y08?oc=5"
+ },
+ {
+  "id": "0d45a26b7e",
+  "datum": "2027-01-01",
+  "tijd": "06:11",
+  "nieuw": false,
+  "titel": "Politie over man die met vuurwerkbazooka op agenten schoot: \"Volstrekt onacceptabel\" - AT5",
+  "bron": "AT5 / Amsterdam",
+  "verzameld_via": "AT5 / Amsterdam",
+  "soort": "Nieuwsbericht",
+  "regio": "Amsterdam",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "vuurwerk"
+  ],
+  "samenvatting": "Politie over man die met vuurwerkbazooka op agenten schoot: \"Volstrekt onacceptabel\" AT5",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX1RDZUthWVVqUDFkSk9LdkktNkhyR0JUYkppaFJxbGk1dzF5MFhQTHp5UTNlcHpDYTJEbkJiLWloN1JfSVcwbXVWM1M5bmhOZFRqWnlxVnp3LTBrX0Z0TUVzZHlKSWtrV25PWkktcF9wTS1Lc1kxck8wUTIxekJ5NnF6bUtReFVUa1VfV3RHUzA1M0pwWndJbjNVdlNweV92RkE?oc=5"
+ },
+ {
   "id": "a1a208b17d",
   "datum": "2027-01-01",
   "tijd": "05:55",
@@ -746,34 +1005,6 @@
   ],
   "samenvatting": "Hulpverleners zijn in Almere oudjaarsnacht bekogeld met vuurwerk. Dat meldt de politie. Het incident was in de wijk Tussen de Vaarten. Rond 01.30 uur stak een groep mensen vuurwerk af. Toen de brandweer kwam werd de situatie grimmig en werden ook fietsen voor de brandweerwagen gegooid. De politie heeft de orde hersteld",
   "link": "https://www.omroepflevoland.nl/nieuws/537364/hulpverleners-bekogeld-met-vuurwerk-in-almere-meerdere-autobranden-en-ongelukken-in-de-provincie"
- },
- {
-  "id": "ddfa7741cc",
-  "datum": "2026-12-31",
-  "tijd": "23:18",
-  "nieuw": false,
-  "titel": "Flevoland - Meerdere autobranden en ongelukken, palletbrand mogelijk veroorzaakt door vuurpijl",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Buitengebied & recreatie",
-   "Jeugd & jonge aanwas",
-   "Milieucriminaliteit & afval",
-   "Trustkantoren & rechtspersonen",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "bestuurder",
-   "erf",
-   "grond",
-   "jongeren",
-   "school",
-   "vuurwerk"
-  ],
-  "samenvatting": "De Flevolandse brandweer heeft op oudejaarsavond en aan het begin van de nieuwjaarsnacht meerdere keren uit moeten rukken voor onder meer diverse autobranden. In de Almeerse wijk Tussen de Vaarten heeft een elektrakast in brand gestaan. Op Urk ging een stapel pallets in vlammen op die vlakbij een groot visbedrijf stond",
-  "link": "https://www.omroepflevoland.nl/nieuws/537364/meerdere-autobranden-en-ongelukken-palletbrand-mogelijk-veroorzaakt-door-vuurpijl"
  },
  {
   "id": "9660ef4c6c",
@@ -918,27 +1149,6 @@
   ],
   "samenvatting": "Honderden kilo’s vuurwerk in beslaggenomen in Stichtse Vecht en De Ronde Venen en hennepkwekerij in Pauwenkamp VARnws",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWEF0SWJUX0JpdnFXeGQ3OWtFTGREdlptTVkxem1HZjdiYko1aVBZQk85cHJuanlxQm5BX3NPYjJnOFhjSDl0a25BeWZJaVNtNVVfVDNaeEVydnRCekNsVFM0SUVEanZ2M3hRNzhfV3ZOaGo5Z25ISWlyVjBfT0luRktqTmowZm45VGFZcUFqaWlMMmZxOE5qdFQ1R3pPb0s5NTE1RUVyRFJ2MFNWSTQw?oc=5"
- },
- {
-  "id": "26ccc3c701",
-  "datum": "2026-12-31",
-  "tijd": "16:37",
-  "nieuw": false,
-  "titel": "Flevoland - Gesolliciteerd bij het waterschap? Mogelijk hebben hackers je gegevens in handen",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Milieucriminaliteit & afval",
-   "Zorgfraude & sociale zekerheid"
-  ],
-  "tags": [
-   "grond",
-   "uitkering"
-  ],
-  "samenvatting": "Hackers hebben mogelijk gegevens in handen van sollicitanten van Waterschap Zuiderzeeland. In het digitale systeem voor werving en selectie is een datalek ontdekt. Zuiderzeeland heeft de verbinding met het systeem verbroken. Onduidelijk is nog wat de omvang en de eventuele gevolgen van het lek zijn. Het gaat om een dat",
-  "link": "https://www.omroepflevoland.nl/nieuws/537340/gesolliciteerd-bij-het-waterschap-mogelijk-hebben-hackers-je-gegevens-in-handen"
  },
  {
   "id": "78be5b061d",
@@ -2699,6 +2909,25 @@
   "link": "https://www.gld.nl/nieuws/8563333/verdachten-gijzeling-en-bedreiging-in-pompekliniek-langer-vast"
  },
  {
+  "id": "e375ce4f83",
+  "datum": "2026-12-29",
+  "tijd": "10:58",
+  "nieuw": false,
+  "titel": "Agent van Tahirovic (Genk) aangeklaagd voor witwassen bij transfer middenvelder",
+  "bron": "VoetbalPrimeur",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "witwassen"
+  ],
+  "samenvatting": "Agent van Tahirovic (Genk) aangeklaagd voor witwassen bij transfer middenvelder VoetbalPrimeur",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGZLR2hiOWpRN3JzQmx4dVBsU205RnBmN2Q4ZXUwSDY1OC03LXV1dHFlaGl4WmYxbklPdUNmdDdycldTV3p5YmZHQzRzNVR1bVh2LVJfTTB0RHhyWDR5X19rbWdUaVU4UGNuOUZLaHJxNjNaTC1VWTQ3M01wYW1OQ3VZT0ZXdUxLM2t2MFRaU2pCMUpVcW5PeFhFdVJ6N2twZkQxenh1cld0LUZZUWNRN21DdzFzS0FMNVNsb2xCTUd4VGZlaWpweg?oc=5"
+ },
+ {
   "id": "6ca1230c98",
   "datum": "2026-12-29",
   "tijd": "10:29",
@@ -3111,6 +3340,34 @@
   ],
   "samenvatting": "Deense zaakwaarnemer aangeklaagd voor witwassen rond transfer Tahirovic naar Ajax Ajax Showtime",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT2V6UFJ4S3k2QzVFd195Z3VRdWpJbGJ4REZ1N1V1R2lnWFhpNnJNdVdaYy1KbkZTVGNveFV5NklUVWllbWtwQjVZT3VoTEpUTDdlc1lfVlMtLUlaX3RIVUNMa2xYZHlRVG0tQWphR2dZZE9KNjRsU1B3cFpBdkVtalF4U1pDaVVLOTIyYzRlai1pbEFNOElSdHdNWjZxVkhlVThqQWRua2R3UllsZWE2NkJ2MFJUUjRLMjBvaU9fU1NhTmYwNTRxYkpZbXI?oc=5"
+ },
+ {
+  "id": "6f8b53570b",
+  "datum": "2026-12-28",
+  "tijd": "16:30",
+  "nieuw": false,
+  "titel": "Meer loon, hogere kosten: dit merk je in 2027 in je portemonnee",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Jeugd & jonge aanwas",
+   "Milieucriminaliteit & afval",
+   "Vastgoed & huisvesting",
+   "Zorgfraude & sociale zekerheid"
+  ],
+  "tags": [
+   "afval",
+   "container",
+   "haven",
+   "huurwoning",
+   "jongeren",
+   "uitkering"
+  ],
+  "samenvatting": "Een hoger salaris, een duurdere zorgverzekering en flink omrijden op de A58. Het nieuwe jaar brengt voor Brabanders zowel meevallers als tegenvallers. We hebben de belangrijkste veranderingen van 2027 op een rijtje gezet. Eindhoven Airport en duurdere vluchten Brabanders die in 2027 op vakantie willen, moeten mogelijk ",
+  "link": "https://www.omroepbrabant.nl/nieuws/6040255/meer-loon-hogere-kosten-dit-merk-je-in-2027-in-je-portemonnee"
  },
  {
   "id": "5dd78b1a60",
@@ -6734,6 +6991,27 @@
   ],
   "samenvatting": "Zeven bewoners en recreanten van recreatiepark d’n Mastendol in Rijen konden van de ene op de andere dag niet meer het terrein op met de auto. Hierdoor konden zij niet meer bij hun eigen woning of kavel komen. De beheerder had hun kentekens geblokkeerd in het systeem nadat zij niet instemden met het parkreglement. Maan",
   "link": "https://www.omroepbrabant.nl/nieuws/6040215/parkbeheerder-blokkeert-kentekens-bewoners-stappen-naar-rechter"
+ },
+ {
+  "id": "a4cef2815d",
+  "datum": "2026-12-21",
+  "tijd": "18:35",
+  "nieuw": false,
+  "titel": "Leerling slaat docent naar de grond en komt terug met zijn vader",
+  "bron": "Omroep Gelderland",
+  "verzameld_via": "Omroep Gelderland",
+  "soort": "Nieuwsbericht",
+  "regio": "Gelderland",
+  "dossiers": [
+   "Jeugd & jonge aanwas",
+   "Milieucriminaliteit & afval"
+  ],
+  "tags": [
+   "grond",
+   "school"
+  ],
+  "samenvatting": "Zonder aarzeling trok biologiedocent Tim twee vechtende leerlingen voor middelbare school Pantarijn in Wageningen uit elkaar. Een andere leerling viel hem daarop aan en sloeg de docent met een stevige hoek naar de grond. Even later kwam hij terug met zijn vader, die de docent ook te lijf ging. Ruim anderhalf jaar later",
+  "link": "https://www.gld.nl/nieuws/8558757/leerling-slaat-docent-naar-de-grond-en-komt-terug-met-zijn-vader"
  },
  {
   "id": "b07ee72d01",
@@ -46165,6 +46443,27 @@
   ],
   "samenvatting": "Een politieauto is zaterdagavond op een andere auto gebotst op de Bredaseweg in Tilburg. De bestuurder van die auto wilde keren op de weg en stuurde naar links op het moment dat de politieauto, die onderweg was naar een melding, enkele auto's aan het inhalen was. De botsing vond plaats bij de kruising met de Roggestraa",
   "link": "https://www.omroepbrabant.nl/nieuws/6033197/flinke-schade-nadat-politieauto-inhaalt-en-op-kerende-auto-botst-in-tilburg"
+ },
+ {
+  "id": "d24d725d46",
+  "datum": "2026-11-01",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Hoge Raad vernietigt veroordeling voor medeplichtigheid aan witwassen door het ter beschikking stellen van een bankrekening omdat het opzet op het gronddelict niet uit de bewijsvoering volgt",
+  "bron": "BijzonderStrafrecht.nl",
+  "verzameld_via": "Nieuws — Witwassen & geldstromen",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Milieucriminaliteit & afval",
+   "Witwassen & geldstromen"
+  ],
+  "tags": [
+   "grond",
+   "witwassen"
+  ],
+  "samenvatting": "Hoge Raad vernietigt veroordeling voor medeplichtigheid aan witwassen door het ter beschikking stellen van een bankrekening omdat het opzet op het gronddelict niet uit de bewijsvoering volgt BijzonderStrafrecht.nl",
+  "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOaHFGRi1pX3V2TmVQS1M2ekZKV1NIRFZQRzBOcl9HbHZldkVsSVdQamNYdjNodjVqQko2RGZoQUt6NzVKalZ1QjJYRmdRR2hRN2dVZ1hWX21oVjU0MXRtdUhsTGhvNVIwaWN6Vlh0cVgzMUE1TktWRnhYdHNKVU1qeFNDc0ZmalFBREFxV0h2SGhTdk9Zbm5jNzFjdktsR1VxaVVVbmo1OFlPbGM3clJFb0ZzN3JKcmxrek1aVmdxa25OczRuVXZOTEllTG9rT2NncFZ2TDVPdEJwNXBxRDZ2Vzc3eUxoNVV2V0Zna01fRmE1YndYVy05cUtkS2w3NGdFazdJaDg4NVdpZXFJa0pqTmJnRURVZi1sU1FXcmVZTzN1Y0JqMDl0VzNIMnRjQ3Fyd2g2NTJtQkJ6UF9ZOWFCUHpBeVEtcGloQTJTTTc1aw?oc=5"
  },
  {
   "id": "3ed0aff999",
@@ -128498,6 +128797,26 @@
   ],
   "samenvatting": "Gemeenten tevreden over ACT-interventieteam tegen ondermijnende criminaliteit Heuvelland Vandaag",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDF4SkM1OFRMNmYwVG0tRzIzRjVyLWR0SW01ZnkzRWpqa1FBQUlVVU1zakxYUGFmaXQ2dWFKVVl6Tmx0aU1LaFVMaWxQMm5HQk4xZS14cVpYS2twWFBhcmYzRkEzbWg5RUlPaDdSZl9Bc0txSzJ1VWlYYkNzbm5HOVByOFFkY2df?oc=5"
+ },
+ {
+  "id": "e84c57b45e",
+  "datum": "2025-04-09",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Gemeenten tevreden over ACT-interventieteam tegen ondermijnende criminaliteit",
+  "bron": "www.zuidlimburgvandaag.nl",
+  "verzameld_via": "Nieuws — Vastgoed & huisvesting",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [
+   "ondermijnend",
+   "ondermijnende criminaliteit"
+  ],
+  "samenvatting": "Gemeenten tevreden over ACT-interventieteam tegen ondermijnende criminaliteit www.zuidlimburgvandaag.nl",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDAyYTBBRGJMX3BvTkpocnFHMjJYRk5Id0tndkVXd2NicVIyVzgxRzRaNm9HSjJ2d0dGb0tqLWNPbUQzUjU4QW9pRGpta0RZWjVUblZvWERlYUFFS0h6QzdXc0FzMUZkWHdHd2ZCeTg0YmZQT0sxTlVhWml2cHY5NlQ0c18xcVVTQ3dHblRVNXNVdGM?oc=5"
  },
  {
   "id": "56ae951607",
