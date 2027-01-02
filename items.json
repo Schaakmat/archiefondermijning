@@ -323,7 +323,7 @@
   "id": "25ca8d02b4",
   "datum": "2027-01-01",
   "tijd": "12:57",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Politie: ruim vijftig aanhoudingen rond jaarwisseling, Schouten woedend over geweld",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -346,7 +346,7 @@
   "id": "193b7cb318",
   "datum": "2027-01-01",
   "tijd": "12:14",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Hack bij sollicitatieplatform treft ook politie: onderzoek gestart",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -365,7 +365,7 @@
   "id": "abc6f5e1e1",
   "datum": "2027-01-01",
   "tijd": "12:07",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Dode vrouw in vakantiewoning Ameland, partner opgepakt",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -384,7 +384,7 @@
   "id": "68d2c56c6a",
   "datum": "2027-01-01",
   "tijd": "11:49",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Brandstichtingen en geweld richting hulpverleners in Culemborg: 'Dit gaat iedere grens te buiten'",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -405,7 +405,7 @@
   "id": "45f9aef929",
   "datum": "2027-01-01",
   "tijd": "11:14",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "15-jarige Hengeloër aangehouden voor bezit van zelf gemaakte vuurwerkbom",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -425,7 +425,7 @@
   "id": "e9d82ae942",
   "datum": "2027-01-01",
   "tijd": "10:38",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Buurt geschokt door vuurwerkdode: 'Was een enorm harde knal'",
   "bron": "RTV Oost",
   "verzameld_via": "RTV Oost",
@@ -63118,6 +63118,27 @@
   ],
   "samenvatting": "‘Amsterdammers’ veroordeeld voor grote wietplantage bij pannenkoekenrestaurant Buurse De Gelderlander",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZjVjSGcwY3EzNVUyR1lQYV80YlV6Q1ZWYTVfcHkwcWZDMlhHaHF4ZlQxS21palV4WGJYcnZQaVJOMVJxa0ZmSVdXdlJoU2xmTy1ISDRHMGMzWVBXS2JuNGcwbHhpdUpKU09ZZGpFUVVRUUdjZDV5MldGaVdoWTJ4WDV4bkpNZEdMVkpsdER3TXQ2aXN1SmhIVDhGeFY1Nnh5WDREQVJJSTVMYU9lc2lFN19pNkFqaFJUclVBcVJ0OFB1SDRMZVFwQmNB?oc=5"
+ },
+ {
+  "id": "07c807158c",
+  "datum": "2026-10-09",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Eigenaar verlaten fabriek in Breda weigert op te draaien voor drugslab en 380 kilo cocaïne: ‘Want wat had ik moeten doen?’",
+  "bron": "Brabants Dagblad",
+  "verzameld_via": "Regio — zuid & oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Regio",
+  "dossiers": [
+   "Cocaine, haven & logistiek",
+   "Drugsproductie & labs"
+  ],
+  "tags": [
+   "cocaïne",
+   "drugslab"
+  ],
+  "samenvatting": "Eigenaar verlaten fabriek in Breda weigert op te draaien voor drugslab en 380 kilo cocaïne: ‘Want wat had ik moeten doen?’ Brabants Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRUxvVjhnQjhxd2dyV1ZVSjF0VnhSbGFtVE5QeF9LQ2dyR1pQQWpZVUVZRndKSUNtRVMzajhBZlV2V3FTbUtCUUxLXzJhSWxMLXVfNl9NN2dKajY3ZEc1dm9tRExqaVJuQ3VITGh0cWhET0d6WHVEUkg3dWtrWGxYelc4SEx6TmNUTUZBTmkwRGpfV0NsdWlGSmp0VnhYSTAxeEYtbTJXMGJjeTJ1T0w2UkllU09ZS3ZMTzk3bUZRRXE0empPWm55V2FrNVlEdmlCZW92ZDVraDNtQk1nZndDU081MmtjMXM?oc=5"
  },
  {
   "id": "84b41d71c5",
@@ -152247,6 +152268,25 @@
   ],
   "samenvatting": "Het Mestcomplot NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iVS0yeXRWS0F2dkJ4eGhlY0FOVmxaN0pEb3FyRHhhUlhjYlA0bjF6VFNSWjktSkVCOC1HNTR2RTNBUUtuajRIT0tLakxKZzN4T3dtVjNuQndNVXJjVlBmcjc4Z3ZLeU0zTG02T0hR?oc=5"
+ },
+ {
+  "id": "948c154a8f",
+  "datum": "2017-11-08",
+  "tijd": "08:00",
+  "nieuw": false,
+  "titel": "Augusteijn praat met partijvoorzitters Heusden over verkiezingen en criminele ondermijning",
+  "bron": "Brabants Dagblad",
+  "verzameld_via": "Gemeenten & burgemeesters",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Beleid, wetgeving & toezicht"
+  ],
+  "tags": [
+   "ondermijning"
+  ],
+  "samenvatting": "Augusteijn praat met partijvoorzitters Heusden over verkiezingen en criminele ondermijning Brabants Dagblad",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9LQnNoc0UzNVFMZXczaHl5N1ZfTFBkS0VXMVFtNTlCenNmVjkzYVB3Y0szUEZGVldkSlFMbFZDdkFRZXFXTnFfeFpKN2lhZ2t6UDhvR18tT2lEWHNUSXVyeUtJSnNOMmg4bVJXNnVoTzhYSllJV3E1SmJNLXc2Z21oSXFoQ1YzcWRjZmRPcU15bzdZUFhlZUdRN1RkZXdHbm1uTjFjeWo0QXJkaUIzTW42RFgyeWVkNko2VjV5WEFqRk55?oc=5"
  },
  {
   "id": "8bc574cef5",
