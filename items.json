@@ -1,5 +1,89 @@
 [
  {
+  "id": "a4807bab0a",
+  "datum": "2027-01-02",
+  "tijd": "12:40",
+  "nieuw": true,
+  "titel": "Almere - Website voor woningzoekenden offline na 'verdachte activiteiten en meerdere cyberaanvallen'",
+  "bron": "Omroep Flevoland",
+  "verzameld_via": "Omroep Flevoland",
+  "soort": "Nieuwsbericht",
+  "regio": "Flevoland",
+  "dossiers": [
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "huurwoning",
+   "woning"
+  ],
+  "samenvatting": "De website voor Almeerse woningzoekenden die op sociale huurwoningen willen reageren is sinds vrijdag niet meer bereikbaar. Wie de website Mijn Dak bezoekt, krijgt een melding te zien dat de site offline is gehaald. Mijn Dak (voorheen Woningnet) is de website waarop het woningaanbod van de sociale woningcorporaties in ",
+  "link": "https://www.omroepflevoland.nl/nieuws/537463/website-voor-woningzoekenden-offline-na-'verdachte-activiteiten-en-meerdere-cyberaanvallen'"
+ },
+ {
+  "id": "653e8cf675",
+  "datum": "2027-01-02",
+  "tijd": "09:15",
+  "nieuw": true,
+  "titel": "Explosies richten schade aan bij café en woning, politie zoekt getuigen",
+  "bron": "Rijnmond",
+  "verzameld_via": "Rijnmond",
+  "soort": "Nieuwsbericht",
+  "regio": "Rotterdam",
+  "dossiers": [
+   "Vastgoed & huisvesting",
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie",
+   "woning"
+  ],
+  "samenvatting": "In Rotterdam zijn op twee plekken explosies geweest. In de nacht van vrijdag op zaterdag was een café het doelwit. Op zaterdagochtend was het raak bij een woning, waar een ruit sneuvelde. De politie zoekt getuigen.",
+  "link": "https://www.rijnmond.nl/nieuws/2308808/explosies-richten-schade-aan-bij-cafe-en-woning-politie-zoekt-getuigen"
+ },
+ {
+  "id": "caa4768f59",
+  "datum": "2027-01-02",
+  "tijd": "07:30",
+  "nieuw": true,
+  "titel": "Mike zag jaren geleden een roze beest en wil nu graag weten wat het was",
+  "bron": "Omroep Brabant",
+  "verzameld_via": "Omroep Brabant",
+  "soort": "Nieuwsbericht",
+  "regio": "Noord-Brabant",
+  "dossiers": [
+   "Buitengebied & recreatie",
+   "Milieucriminaliteit & afval",
+   "Vastgoed & huisvesting"
+  ],
+  "tags": [
+   "erf",
+   "grond",
+   "stal",
+   "woning"
+  ],
+  "samenvatting": "Boswachter Frans Kapteijns deelt wekelijks zijn kennis van de natuur. Iedereen kan vragen insturen via stuifmail@omroepbrabant.nl . Dit keer besteedt Frans onder meer aandacht aan een vreemde eend tussen ganzen, een bijzonder beest in Moelingen, een klein groen spinnetje en een afgebroken hoornaarnest. Deel twee van de",
+  "link": "https://www.omroepbrabant.nl/nieuws/6041713/mike-zag-jaren-geleden-een-roze-beest-en-wil-nu-graag-weten-wat-het-was"
+ },
+ {
+  "id": "70664eaace",
+  "datum": "2027-01-01",
+  "tijd": "22:04",
+  "nieuw": true,
+  "titel": "Explosie in Deventer, auto opgeblazen aan Prinses Margrietstraat",
+  "bron": "RTV Oost",
+  "verzameld_via": "RTV Oost",
+  "soort": "Nieuwsbericht",
+  "regio": "Overijssel",
+  "dossiers": [
+   "Wapens, explosieven & vuurwerk"
+  ],
+  "tags": [
+   "explosie"
+  ],
+  "samenvatting": "Een auto is vrijdagavond beschadigd tijdens een explosie aan de Margrietstraat in Deventer. De politie kwam met vier auto's ter plaatse om onderzoek te doen.",
+  "link": "https://www.oost.nl/nieuws/3736682/explosie-in-deventer-auto-opgeblazen-aan-prinses-margrietstraat"
+ },
+ {
   "id": "faf29399bb",
   "datum": "2027-01-01",
   "tijd": "21:50",
@@ -203,7 +287,7 @@
   "id": "5130c3bc06",
   "datum": "2027-01-01",
   "tijd": "14:40",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Burgemeester over agressie nieuwjaarsnacht: 'Gevaarlijk, maar beheersbaar'",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -224,7 +308,7 @@
   "id": "cb715e0f2c",
   "datum": "2027-01-01",
   "tijd": "14:14",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Belgische bestuurder (37) aangehouden na ongeval in centrum Sluis; vermist hondje terecht",
   "bron": "Omroep Zeeland",
   "verzameld_via": "Omroep Zeeland",
@@ -243,7 +327,7 @@
   "id": "47601dac3a",
   "datum": "2027-01-01",
   "tijd": "14:14",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Veel minder luchtvervuiling tijdens jaarwisseling",
   "bron": "Rijnmond",
   "verzameld_via": "Rijnmond",
@@ -262,7 +346,7 @@
   "id": "dc6fc2e7ec",
   "datum": "2027-01-01",
   "tijd": "13:45",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "Oud en nieuw: tientallen arrestaties in West- en Midden-Brabant, ME ingezet",
   "bron": "Omroep Brabant",
   "verzameld_via": "Omroep Brabant",
@@ -281,7 +365,7 @@
   "id": "133ec35f77",
   "datum": "2027-01-01",
   "tijd": "13:29",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "EOD opgeroepen na vondst zwaar vuurwerk",
   "bron": "Omroep Gelderland",
   "verzameld_via": "Omroep Gelderland",
@@ -300,7 +384,7 @@
   "id": "e113eccd9a",
   "datum": "2027-01-01",
   "tijd": "13:23",
-  "nieuw": true,
+  "nieuw": false,
   "titel": "'Jaarwisseling met twee gezichten': minder incidenten, meer arrestaties",
   "bron": "NOS — binnenland",
   "verzameld_via": "NOS — binnenland",
@@ -645,25 +729,6 @@
   "link": "https://www.gld.nl/nieuws/8564304/zo-verliep-de-jaarwisseling-in-gelderland"
  },
  {
-  "id": "d469c53493",
-  "datum": "2027-01-01",
-  "tijd": "01:46",
-  "nieuw": false,
-  "titel": "Auto eindigt ondersteboven na botsing tegen lantaarnpaal in Roosendaal",
-  "bron": "Omroep Brabant",
-  "verzameld_via": "Omroep Brabant",
-  "soort": "Nieuwsbericht",
-  "regio": "Noord-Brabant",
-  "dossiers": [
-   "Trustkantoren & rechtspersonen"
-  ],
-  "tags": [
-   "bestuurder"
-  ],
-  "samenvatting": "Een automobilist is tijdens de nieuwjaarsnacht met zijn auto tegen een lantaarnpaal gebotst op de Nelson Mandelaweg in Roosendaal. Door de klap eindigde de auto ondersteboven en om de lantaarnpaal gevouwen. De bestuurder kon zelf uit het wrak komen, maar is naar het ziekenhuis gebracht. Hoe het ongeluk kon gebeuren, wo",
-  "link": "https://www.omroepbrabant.nl/nieuws/6041790/auto-eindigt-ondersteboven-na-botsing-tegen-lantaarnpaal-in-roosendaal"
- },
- {
   "id": "0e175f2243",
   "datum": "2026-12-31",
   "tijd": "23:18",
@@ -788,33 +853,6 @@
   ],
   "samenvatting": "De jaarwisseling in Zeeland 2026-2027: Hier houden we je op de hoogte van oudjaarsdag en de jaarwisseling. Het is voor het eerst verboden om vuurwerk af te steken, toch houdt de politie rekening met een onrustige nacht. Heb je een nieuwstip? Stuur een appje: 0653289868 .",
   "link": "https://www.omroepzeeland.nl/nieuws/19073979/carbidknallen-en-brandjes-op-oudejaarsdag-kinderen-gooien-vuurwerk-naar-autos"
- },
- {
-  "id": "56e9af3d94",
-  "datum": "2026-12-31",
-  "tijd": "17:46",
-  "nieuw": false,
-  "titel": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist",
-  "bron": "NOS — binnenland",
-  "verzameld_via": "NOS — binnenland",
-  "soort": "Nieuwsbericht",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Buitengebied & recreatie",
-   "Criminele samenwerkingsverbanden",
-   "Horeca, winkels & dienstverlening",
-   "Ondernemers & weerbaarheid",
-   "Trustkantoren & rechtspersonen"
-  ],
-  "tags": [
-   "kamer van koophandel",
-   "kvk",
-   "organisatie",
-   "stal",
-   "supermarkt"
-  ],
-  "samenvatting": "Na een hack bij sollicitatieplatform Ubeeo zijn mogelijk gegevens van vele tienduizenden sollicitanten in handen gekomen van cybercriminelen. Volgens Ubeeo is de aanval opgeëist door iemand die lid zegt te zijn van hackersgroep ShinyHunters. Een woordvoerder zegt dat er losgeld is geëist en dat er wordt gedreigd om geg",
-  "link": "https://nos.nl/l/2646025"
  },
  {
   "id": "381aef73be",
@@ -1059,27 +1097,6 @@
   "link": "https://www.omroepbrabant.nl/nieuws/6041729/vuurwerkschade-of-overlast-dit-is-wanneer-je-112-moet-bellen"
  },
  {
-  "id": "b186d5f7ba",
-  "datum": "2026-12-31",
-  "tijd": "13:35",
-  "nieuw": false,
-  "titel": "Almere - Almeerder wil oudere vrouw oplichten, maar zij trapt er niet in",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Vastgoed & huisvesting",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "wapen",
-   "woning"
-  ],
-  "samenvatting": "Een 19-jarige man uit Almere is aangehouden, nadat hij een oudere vrouw in het Noord-Hollandse Warmenhuizen probeerde op te lichten. Het doel van hem en een ander was om de bankpas en pincode van de vrouw te bemachtigen. Zij trapte er niet in en belde de politie. De vrouw werd woensdagavond rond 22.00 uur gebeld door e",
-  "link": "https://www.omroepflevoland.nl/nieuws/537313/almeerder-wil-oudere-vrouw-oplichten-maar-zij-trapt-er-niet-in"
- },
- {
   "id": "e786ddd23c",
   "datum": "2026-12-31",
   "tijd": "13:28",
@@ -1119,31 +1136,6 @@
   ],
   "samenvatting": "Twee harde knallen hoorden medewerkers van Albert Heijn Voshol in Almelo gisteravond. Even later bleken er twee gaten in het dak van de supermarkt te zitten. Supermarktmanager Maurice Voshol vermoedt dat illegaal vuurwerk de oorzaak is. Hij schat de schade op zo'n tweeduizend euro.",
   "link": "https://www.oost.nl/nieuws/3736306/twee-gaten-in-dak-albert-heijn-almelo-manager-vermoedt-illegaal-vuurwerk"
- },
- {
-  "id": "7a34e858ac",
-  "datum": "2026-12-31",
-  "tijd": "12:59",
-  "nieuw": false,
-  "titel": "Almere - Explosie Roemeniëstraat Almere Poort leidt tot cameratoezicht, tweede keer in twee jaar tijd",
-  "bron": "Omroep Flevoland",
-  "verzameld_via": "Omroep Flevoland",
-  "soort": "Nieuwsbericht",
-  "regio": "Flevoland",
-  "dossiers": [
-   "Bibob & bestuurlijke aanpak",
-   "Jeugd & jonge aanwas",
-   "Vastgoed & huisvesting",
-   "Wapens, explosieven & vuurwerk"
-  ],
-  "tags": [
-   "burgemeester",
-   "drillrap",
-   "explosie",
-   "woning"
-  ],
-  "samenvatting": "In het nieuwe jaar komt er cameratoezicht in de Roemeniëstraat in Almere Poort. Dat heeft loco-burgemeester Jan-Bert Vroege van Almere besloten. Het is de tweede keer in twee jaar tijd dat er camera's in de straat komen te staan. Een explosie is opnieuw de aanleiding. De ontploffing was op dinsdagavond 15 december bij ",
-  "link": "https://www.omroepflevoland.nl/nieuws/537298/explosie-roemeniestraat-almere-poort-leidt-tot-cameratoezicht-tweede-keer-in-twee-jaar-tijd"
  },
  {
   "id": "5cb7e5f076",
@@ -4005,25 +3997,6 @@
   ],
   "samenvatting": "In dit liveblog houden we je op de hoogte van het belangrijkste en meest opvallende 112-nieuws van zaterdag 26 december.",
   "link": "https://www.rijnmond.nl/nieuws/2305774/man-gereanimeerd-na-brand-in-portiekwoning-politiehond-avicii-bijt-agressieve-man-bij-vechtpartij"
- },
- {
-  "id": "d23d10c881",
-  "datum": "2026-12-26",
-  "tijd": "06:00",
-  "nieuw": false,
-  "titel": "Hoe is het nu met... de oud-Euro­commissaris die geld zou hebben witgewassen via loterij­tickets",
-  "bron": "Follow the Money",
-  "verzameld_via": "Follow the Money",
-  "soort": "Onderzoek",
-  "regio": "Landelijk",
-  "dossiers": [
-   "Geweld, liquidaties & bedreiging"
-  ],
-  "tags": [
-   "moord"
-  ],
-  "samenvatting": "In België loopt nog steeds een strafonderzoek tegen Didier Reynders, de voormalige Eurocommissaris die geld zou hebben witgewassen door de aankoop van loterijtickets. Ondertussen eist Reynders’ tegenstrever de hoofdrol op. Deze voormalige agent van de Belgische staatsveiligheid die de politicus jarenlang op de hielen z",
-  "link": "https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-oud-euro-commissaris-die-geld-zou-hebben-witgewassen-via-loterij-tickets"
  },
  {
   "id": "af2dc89a90",
@@ -73506,6 +73479,25 @@
   ],
   "samenvatting": "Een explosie heeft in de nacht van woensdag op donderdag een flinke woningbrand veroorzaakt aan de Breehorn in Lelystad. De achterkant van de woning raakte daarbij zwaar beschadigd. De hulpdiensten kregen rond 00.55 uur een melding van een explosie. Kort daarna brak brand uit in de woning. De vlammen sloegen aan de ach",
   "link": "https://www.omroepflevoland.nl/nieuws/524951/uitgebrande-woning-in-lelystad-bewaakt-door-politieagenten-forensisch-onderzoek-naar-oorzaak"
+ },
+ {
+  "id": "46e630767d",
+  "datum": "2026-09-24",
+  "tijd": "07:00",
+  "nieuw": false,
+  "titel": "Eigenaar pannenkoekenrestaurant Buurse wist van grote hennepkwekerij, zeggen partners in crime",
+  "bron": "De Gelderlander",
+  "verzameld_via": "Nieuws — Hennep & wietteelt",
+  "soort": "Nieuwsbericht",
+  "regio": "Landelijk",
+  "dossiers": [
+   "Hennep & wietteelt"
+  ],
+  "tags": [
+   "hennepkwekerij"
+  ],
+  "samenvatting": "Eigenaar pannenkoekenrestaurant Buurse wist van grote hennepkwekerij, zeggen partners in crime De Gelderlander",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeS1jTXJFMExvZG5aVUZxWktnODNOTzdFUDBxYUoyU2h0ZzVGZEhKNnVzTE8xSGs5dUdyeWhHbGRVeTJ0aURZd2hvdmlGR2tFSG56SXJITEVCdmZuWkMzTVJzeklGOFQxSHZQSmVQM3AyU3NFbmdycEhxRm9kMGwwUkdrcENqbjZZWjFhcXV5QmtfTDBZdXYxN0JCc2MwWmlwc3ByazZOOXRBQzAzdEU1S1dxU3lmSG5wYldheV9mSmE4S09kTXhZWEVrYVpoSE53RVR5TWNGWXk3REJUd2sxaElZOWY?oc=5"
  },
  {
   "id": "1f1909a329",
